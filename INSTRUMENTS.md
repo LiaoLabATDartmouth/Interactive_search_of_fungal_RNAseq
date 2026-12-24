@@ -1,8 +1,8 @@
 # Platform and instrument reference
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261224-11) · December 24, 2026
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261224-12) · December 24, 2026
 
-Select **Platform** to narrow the instrument menu. Switch between **Families** and **Exact models** to choose a group or a specific model. The standardized names beneath **Additional information** drive the filters. The archive label can differ.
+Select **Platform** to narrow the instrument menu. Switch between **Families** and **Exact models** to choose a group or a specific model. Filters use the standardized labels in the two corrected displays. Select **SeqOut original values** to inspect the source labels for the same runs.
 
 The default view shows 153,272 SeqOut runs. Including additional ENA and duplicate records gives 157,279 accessions. Each instrument belongs to one platform and family.
 
@@ -34,7 +34,7 @@ The default view shows 153,272 SeqOut runs. Including additional ENA and duplica
 
 The audit compared the archive labels with available ENA, SRA and GSA metadata, duplicate links, run protocols and selected study methods. A model named for another experiment in the same paper does not establish the platform of a particular run. An ⓘ beside a model identifies an instrument note. Open the run for its evidence. If an archive and a paper disagree, the note records the discrepancy. Some conflicts leave the archive label in place. An unflagged model can still be inaccurate. No raw FASTQ files were examined.
 
-The **CSV** retains the original SeqOut fields, including each supplied platform and model. **Added platform** and **Added instrument** retain the earlier archive groupings. Use **Standardized platform**, **Standardized instrument model**, **Instrument family** and **Instrument note** to reproduce the current filters. Confirmed source corrections have a separate **SeqOut corrections** field. Other standardized assignments do not overwrite the original values.
+**Platform** and **Instrument model** each appear once. **Export CSV** writes the selected version to `instrument_platform` and `instrument_model`. The combined display also provides **Instrument family** and **Instrument note**. Hover over an amber cell or open a corrected run for the source value and the reason for the change.
 
 ## All instrument groups
 
