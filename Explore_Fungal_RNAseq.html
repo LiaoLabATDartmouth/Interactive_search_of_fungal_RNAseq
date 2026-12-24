@@ -183,7 +183,7 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 <dt>Outside criteria</dt><dd>Evidence points to a different sample or assay, such as insect RNA or a DNA marker survey.</dd>
 </dl>
 <p>To explore the full set of 160,226 records, start with <b>Reset filters</b>, then use <b>Clear</b> in both <b>Fungal RNA-seq check</b> and <b>Duplicate runs</b>. The CSV uses the original audit terms Supported, Mixed, Review and Out of scope in the order shown above.</p>
-<p>Each count in parentheses is for that option alone under your other filters. The total at the bottom of the menu combines your choices and counts each run once. Some records have missing values. Duplicate and review options can overlap.</p>
+<p>Menus offer only options with at least one matching run. They return when you broaden your search or filters. To remove a previous choice that no longer matches, click the selected count and uncheck it. Each count in parentheses is for that option alone under your other filters. The total at the bottom of the menu combines your choices and counts each run once. Some records have missing values. Duplicate and review options can overlap.</p>
 <h3>Which library method was used?</h3>
 <p><b>Assay type</b> describes what was sequenced. Strand-specific RNA-seq records the strand of origin. Small RNA-seq targets short RNA molecules. For 143 records labeled OTHER, the catalog uses the experiment title, sample title or library name. These describe RNA-seq (99), small RNA-seq (36) or tRNA-seq (8). The original label remains in <b>SeqOut fields</b>.</p>
 <p><b>Library source</b> describes the starting material. <b>Library selection</b> is the archive label for selection, priming or amplification. A label such as cDNA or PCR alone tells you little about enrichment. The menu combines alternate spellings of DNase and inverse rRNA selection.</p>
@@ -618,7 +618,7 @@ function renderCounts(f){
  const {node,counts,base,opts,value,badge,button}=f;
  for(let k=0;k<opts.length;k++){
   const o=opts[k],n=counts[k];if(o._n===n)continue;
-  o._n=n;o.textContent=base[k]+' ('+fmt(n)+')';
+  o._n=n;o.hidden=k>0&&!n;o.textContent=base[k]+' ('+fmt(n)+')';
  }
  const chosen=f.chosen,first=chosen[0]?.index||0,n=chosen.length;
  value.textContent=base[first];
@@ -703,17 +703,25 @@ function pickSummary(){
  el('pickSelected').setAttribute('aria-pressed',String(onlyChecked));
  el('pickSelected').title=onlyChecked?'Return to all options':'Review checked options';
  el('pickRuns').textContent=fmt(list.length)+(list.length===1?' run':' runs');
- el('pickNotice').hidden=!opened.peerFilter?.chosen.length;
- if(!el('pickNotice').hidden)el('pickNotice').textContent='Choosing here clears “'+opened.peerFilter.label+'”.';
+ const notice=el('pickNotice'),unavailable=opened.chosen.filter(o=>!opened.counts[o.index]).length;
+ notice.hidden=false;
+ if(unavailable){
+  const status=unavailable===1?'1 selection has no matches.':fmt(unavailable)+' selections have no matches.';
+  notice.textContent=status+(onlyChecked?' Uncheck to remove.':' Review with “'+fmt(n)+' selected”.');
+ }else if(opened.peerFilter?.chosen.length)notice.textContent='Choosing here clears “'+opened.peerFilter.label+'”.';
+ else notice.hidden=true;
 }
 function narrow(reset=true){
  if(!opened)return;
  const terms=finder.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
  const text=terms.join(' ');
- const top=text&&(rows.find(row=>row.label===text&&(!onlyChecked||row.input.checked))||
-   rows.find(row=>row.aliases?.some(a=>a.key===text)&&(!onlyChecked||row.input.checked)))||null;
+ // The normal list only offers positive counts. A previous selection
+ // that no longer matches can still be removed from the selected view.
+ const offered=row=>onlyChecked?row.input.checked:row.available;
+ const top=text&&(rows.find(row=>offered(row)&&row.label===text)||
+   rows.find(row=>offered(row)&&row.aliases?.some(a=>a.key===text)))||null;
  if(exact!==top){
-  if(exact)choices.insertBefore(exact.line,rows[exact.opt.index]?.line||null);
+  if(exact)choices.insertBefore(exact.line,rows[exact.position+1]?.line||null);
   exact=top;
   if(exact)choices.prepend(exact.line)
  }
@@ -721,7 +729,7 @@ function narrow(reset=true){
  for(const row of rows){
   const direct=terms.every(t=>row.key.includes(t));
   const alias=!direct&&row.aliases?.find(a=>terms.every(t=>a.key.includes(t)));
-  const match=(!onlyChecked||row.input.checked)&&(direct||!!alias);
+  const match=offered(row)&&(direct||!!alias);
   if(alias){
    if(!row.info){row.info=mk('small',null,'aka');row.caption.append(row.info)}
    row.info.textContent='Also called '+alias.display;row.info.hidden=false
@@ -733,6 +741,9 @@ function narrow(reset=true){
  el('pickMatches').textContent=fmt(n)+(n===1?' match':' matches');
  el('pickAdd').disabled=!unchecked;
  el('pickEmpty').hidden=!!n;choices.hidden=!n;
+ if(!n)el('pickEmpty').textContent=terms.length?
+   (onlyChecked?'No checked options match this search.':'No matching options for the current filters. Try another name or broaden the filters.'):
+   'No options available for these runs. Try clearing another filter or the main search.';
  if(reset)choices.scrollTop=0;
  positionPicker()
 }
@@ -754,15 +765,16 @@ function openPicker(f){
  finder.value='';finder.placeholder=f.id==='species'?'Search names and synonyms':'Search options';
  finder.setAttribute('aria-label','Search '+f.label.toLowerCase()+' options');
  const fragment=document.createDocumentFragment();
- rows=f.opts.slice(1).map(opt=>{
-  const i=opt.index,line=mk('label',null,'pickitem'),input=mk('input'),label=mk('span',f.base[i]),num=mk('span','('+fmt(f.counts[i])+')','optioncount');
+ rows=f.opts.slice(1).filter(opt=>f.counts[opt.index]>0||opt.selected).map((opt,position)=>{
+  const i=opt.index,line=mk('label',null,'pickitem'),input=mk('input'),label=mk('span',f.base[i]),available=f.counts[i]>0,
+   num=mk('span',available?'('+fmt(f.counts[i])+')':'No matches','optioncount');
   input.type='checkbox';input.value=opt.value;input.checked=opt.selected;
   input.onchange=()=>{
    opt.selected=input.checked;commitChoices();
    if(line.hidden)finder.focus({preventScroll:true});
   };
   line.append(input,label,num);fragment.append(line);
-  return {line,input,opt,caption:label,aliases:f.aliases?.[i],label:f.base[i].toLowerCase(),key:(f.base[i]+' '+opt.value).toLowerCase()}
+  return {line,input,opt,position,available,caption:label,aliases:f.aliases?.[i],label:f.base[i].toLowerCase(),key:(f.base[i]+' '+opt.value).toLowerCase()}
  });
  choices.replaceChildren(fragment);pickSummary();narrow();
  if(matchMedia('(pointer:coarse)').matches)el('pickDone').focus({preventScroll:true});
@@ -778,7 +790,7 @@ el('pickClear').onclick=()=>{
  finder.focus({preventScroll:true})
 };
 el('pickAdd').onclick=()=>{
- for(const {opt,input,line} of rows)if(!line.hidden){opt.selected=true;input.checked=true}
+ for(const {opt,input,line} of rows)if(!line.hidden&&opened.counts[opt.index]){opt.selected=true;input.checked=true}
  commitChoices();finder.focus({preventScroll:true});finder.select()
 };
 el('pickDone').onclick=()=>closePicker(true);
