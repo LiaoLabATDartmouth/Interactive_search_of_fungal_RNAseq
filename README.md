@@ -1,16 +1,16 @@
 # Fungal short-read RNA-seq browser
 
-**[Download the interactive browser](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html)** · One HTML file, about 96 MiB · Audited December 24, 2026
+**[Open the live browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/)** · [Download for offline use](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html) · About 96 MiB · Audited December 24, 2026
 
 Search **147,823 fungal short-read RNA-seq runs** in the default view. The collection covers 2,635 species-rank taxon IDs and includes 98,780 paired-end and 49,043 single-end runs. It includes Illumina and other short-read platforms and all library selections, including poly(A) enrichment.
 
 ## Open the browser
 
-1. Accept the repository invitation and sign in to GitHub with the invited account.
-2. Use the download link above. If GitHub shows a file page or says the file is too large to display, open [the HTML file page](./Explore_Fungal_RNAseq.html) and choose **Download raw file**. If the browser shows HTML text, save the file with the `.html` extension.
-3. Open `Explore_Fungal_RNAseq.html` from your Downloads folder in a recent desktop version of Chrome, Edge, Firefox or Safari. Allow a few seconds for the table to appear.
+**Online** — [Open the interactive catalog](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html) in a recent desktop browser. No GitHub account or installation is needed. The first visit loads the full catalog, so allow time for the table to appear.
 
-The viewer and metadata are bundled in this one file. Searches, filters and CSV exports work offline. Links to papers and archive records require internet access. No Excel installation, local server or other software is needed. GitHub's file preview does not run the interactive browser.
+**Offline** — [Save the HTML file](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html) and open `Explore_Fungal_RNAseq.html` in Chrome, Edge, Firefox or Safari. If GitHub opens a preview, select **Download raw file**.
+
+The viewer and metadata are bundled together. Searches, filters and CSV exports run in your browser. Links to papers and archive records require internet access.
 
 ## Search and export
 
@@ -55,4 +55,4 @@ Different accessions can contain the same sequencing data. The audit flagged 3,6
 
 The inventory combines SeqOut's SRA, ENA, DRA and GSA records with archive cross-checks and 415 additional ENA records. The full inventory includes the flagged records so collaborators can inspect the evidence.
 
-This is a dated snapshot. It does not refresh when SeqOut changes. For the next update, compare the SeqOut export date with the one above, repeat the archive and scope checks, reconcile run accessions and duplicate groups, and verify the new browser and CSV exports. Replace the HTML file under the same name and revise the dates and counts here. Collaborators can use the same download link to get the new version.
+This is a dated snapshot. It does not refresh when SeqOut changes. For the next update, compare the SeqOut export date with the one above, repeat the archive and scope checks, reconcile run accessions and duplicate groups, and verify the new browser and CSV exports. Replace the HTML file under the same name and revise the dates and counts here. GitHub Pages publishes updates from the root of `main`. Keep the HTML filename and the entry page in place so both links continue to work. Visitors can refresh the live page or save a fresh offline copy.
