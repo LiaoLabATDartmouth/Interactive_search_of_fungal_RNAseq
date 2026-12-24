@@ -6,7 +6,7 @@ Search **147,822 fungal short-read RNA-seq runs** in the default view. The colle
 
 ## Open the browser
 
-**Online** — [Open the interactive catalog](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261224-2) in a recent desktop browser. No GitHub account or installation is needed. The first visit loads the full catalog, so allow time for the table to appear.
+**Online** — [Open the interactive catalog](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261224-3) in a recent desktop browser. No GitHub account or installation is needed. The first visit loads the full catalog, so allow time for the table to appear.
 
 **Offline** — [Save the HTML file](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html) and open `Explore_Fungal_RNAseq.html` in Chrome, Edge, Firefox or Safari. If GitHub opens a preview, select **Download raw file**.
 
@@ -15,11 +15,18 @@ The viewer and metadata are bundled together. Searches, filters and CSV exports 
 ## Search and export
 
 - Search for a species, strain, accession or keyword. Use quotation marks for an exact phrase, such as `"Candida glabrata"`.
-- All filters are at the top. Each option in an open menu shows how many runs you would get with your current search and the other filters. Some fields have missing values. Duplicate and review options can overlap.
+- All 18 filter menus support multiple selections. Open a menu, check one or more options and choose **Done**. Results update immediately. A run can match **any** checked option in one filter and must satisfy **every** active filter.
+- Search inside a menu without losing previous choices. **Check matches** adds every option that matches the menu search. The species menu searches recorded synonyms, so *Candida glabrata* also finds *Nakaseomyces glabratus*.
+- A **+1** badge indicates one additional choice. In the open menu, select the checked count to review your choices. Uncheck individual items or use **Clear** to remove that filter.
+- Each option shows its own run count under the other active filters. The menu footer shows the combined number of matching runs. Some categories overlap, and some records have missing values. Each run ID appears once in the results and CSV.
 - Hover over a column heading or filter label for its definition. Open **Explanations → Column definitions** to search for a term on any device. Select a run ID to view its full record, library evidence and article links.
 - To find reviewed rRNA-depleted libraries, choose **Reset filters**, then **rRNA depleted** under **Reviewed library prep**. This snapshot returns 189 runs. Selecting a preparation clue from a paper clears the reviewed method, and vice versa.
-- **Reset filters** restores the default fungal short-read view and hides confirmed duplicate rows. For the complete audit inventory, reset first, then choose **All categories** under **Fungal RNA-seq check** and **Include duplicates** under **Duplicate runs**.
+- **Reset filters** restores the default fungal short-read view and hides confirmed duplicate rows. For the complete audit inventory, reset first, then use **Clear** in both **Fungal RNA-seq check** and **Duplicate runs**.
 - **Export CSV** saves all matching rows across all pages with all 108 fields. Filter first for a smaller file.
+
+### Example with two species and two library methods
+
+Starting from **Reset filters**, select *Candida albicans* and *Saccharomyces cerevisiae* in **Species or taxon**. In **Reviewed library prep**, check **rRNA depleted** and **Poly(A) selected**. This snapshot returns 3,823 runs across the two species and two preparation methods.
 
 ## How to read the filters
 

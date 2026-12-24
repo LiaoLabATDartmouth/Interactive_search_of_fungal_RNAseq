@@ -43,22 +43,21 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 .filters label>span:first-child{width:fit-content;font-size:12px;font-weight:590;color:#345454;cursor:help}
 .filters label.publication>span:first-child{color:#59427f}
 .filters .taxon{grid-column:span 2}
-.choice{display:flex;align-items:center;position:relative;min-width:0;border-radius:7px}
-.choice select,#min,#reset{height:35px;width:100%;font-size:13px}
-.choice select{appearance:none;-webkit-appearance:none;color:transparent;padding:0}
-.choice select option{color:var(--ink);background:white}
-.choice select:focus-visible{outline-offset:1px}
-.choice .current{pointer-events:none;position:absolute;inset:0;padding:0 9px 0 10px;display:flex;align-items:center;gap:5px;font-size:13px;letter-spacing:-.01em}
+.choice,#min,#reset{height:35px;width:100%;font-size:13px}
+.choice{min-width:0;justify-content:flex-start;padding:0;position:relative}
+.choice[aria-expanded="true"]{outline:2px solid #27857b;outline-offset:1px}
+.choice .current{width:100%;padding:0 9px 0 10px;display:flex;align-items:center;gap:6px;font-weight:400;letter-spacing:-.01em}
 .choice .current::after{content:"";flex:none;width:5px;height:5px;border:solid #466862;border-width:0 1.5px 1.5px 0;margin:0 2px 3px 5px;transform:rotate(45deg)}
-.current>span:first-child{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
-.current>span+span{font-size:11.5px;color:#5b706d;margin-left:auto;flex:none}
-.publication select{background:#fcfaff;border-color:#d6cce5}
-.publication .current>span+span{color:#6b5a82}
-.chosen select{background:#e2f3ed;border-color:#95c8ba}.chosen .current{color:#0a584c;font-weight:600}.chosen .current span+span{color:#23675a;font-weight:500}
-.chosen #duplicateFilter{background:#fff4de;border-color:#debf88}#duplicateFilter+.current{font-weight:550}
-.chosen #duplicateFilter+.current,.chosen #duplicateFilter+.current span+span{color:#79490b}
-.publication .chosen select{background:#eee6fc;border-color:#b69add}
-.publication .chosen .current,.publication .chosen .current span+span{color:#4b3177}
+.choice[aria-expanded="true"] .current::after{transform:rotate(-135deg);margin-top:5px}
+.current>span:first-child{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;text-align:left;flex:1}
+.current .morecount{border-radius:5px;background:#00665e;color:white;font-weight:650;font-size:11.5px;padding:2px 5px}
+.publication .choice{background:#fcfaff;border-color:#d6cce5}
+.choice.chosen{background:#e2f3ed;border-color:#95c8ba;color:#0a584c}
+.chosen .current{font-weight:600}
+#pick-duplicateFilter.chosen{background:#fff4de;border-color:#debf88;color:#79490b}
+#pick-duplicateFilter.chosen .morecount{background:#915910}
+.publication .choice.chosen{background:#eee6fc;border-color:#b69add;color:#4b3177}
+.publication .choice .morecount{background:#644690}
 #min{padding:0 10px}#min:not(:placeholder-shown){background:#e2f3ed;border-color:#95c8ba}
 #reset{border:1px solid #c9d5d1;background:#ffffff80}#reset:hover{background:#e5f0ea}.comparing label{opacity:.55}
 #tooltip{pointer-events:none;position:fixed;z-index:99;display:grid;gap:4px;width:max-content;max-width:min(325px,calc(100vw - 16px));background:#153937;color:white;font-size:13px;line-height:1.4;box-shadow:0 6px 22px #1429252b;border-radius:8px;padding:12px 14px;overflow-wrap:anywhere}
@@ -77,21 +76,40 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 @media(max-width:759px){body{padding:13px;gap:12px;min-height:980px}.filters{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 7px}.filters .taxon{grid-column:span 2}.filters label>span:first-child{font-size:11.5px}.choice .current{font-size:12px}.action>button{height:34px}#total span{white-space:nowrap}}
 @media(max-width:575px){body{padding:12px 10px;min-height:1100px;height:auto;gap:11px}.filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 7px}.filters .taxon{grid-column:auto}.card{height:74dvh;min-height:470px;flex:none}.view{overscroll-behavior-y:auto}.action{gap:6px}.action>button{padding:0 8px;font-size:12px}.action #download svg{display:none}h1{font-size:20px}.subtitle{font-size:11px}.prose{padding:4px 15px 18px}.prose .checklist{grid-template-columns:1fr;gap:2px}.checklist dd{margin-bottom:7px}#groupbar{gap:5px;flex-wrap:wrap}.legend,.side{font-size:11px}.row{gap:6px;padding:8px}.count{font-size:12px}.count span.dim{font-size:12px}#viewMode{max-width:145px}#reset{padding:0 6px}.choice .current{padding-left:7px}#min{font-size:14px}}
 @media(max-width:375px){body{padding:9px 6px}.action>button{padding:0 5px;font-size:11px}.count .dim{font-size:11px}.filters label>span:first-child{font-size:11px}.choice .current{font-size:11.5px;gap:3px}.current>span+span{font-size:10px}h1{font-size:18px}.subtitle{font-size:10px}.legend{font-size:10px;gap:4px}#viewMode{max-width:121px}}
-/* Always include counts in the menu. Give the closed control room for its full label. */
-.current span+span{display:none}
-.current>span:first-child{flex:1}
-.choice.has-room.chosen .current>span+span{display:block}
-.choice .current::after{margin-left:5px}
 @media(max-width:575px){.find input{font-size:14px}.filters label>span:first-child{font-size:11px}}
-@media(forced-colors:active){.choice select{appearance:auto;color:ButtonText}.choice .current{display:none}}
-/* Keep the native menu and its option colors. Only mask the closed selection. */
-.choice select{color:var(--ink)}
-.choice .current{inset:1px;border-radius:6px;background:white}
-.publication .current{background:#fcfaff}.chosen .current{background:#e2f3ed}
-.chosen #duplicateFilter+.current{background:#fff4de}.publication .chosen .current{background:#eee6fc}
-.choice{container-type:inline-size}
-@container(max-width:228px){.choice.has-room.chosen .current>span+span{display:none}}
-@media (forced-colors:active){.choice select{color:ButtonText}}
+#picker{--accent:#00665e;--tint:#e5f4ef;position:fixed;z-index:80;display:flex;flex-direction:column;min-height:0;background:white;color:var(--ink);box-shadow:0 7px 35px #0c342929,0 2px 6px #1c443314;border:1px solid #bacfc9;border-radius:12px;overflow:hidden;text-align:left;font-size:13px;overscroll-behavior:contain}
+#picker.paperPick{--accent:#654a8e;--tint:#f0eafb;border-color:#d2c4e7}
+#picker.floating{box-shadow:0 8px 40px #123c3240,0 0 0 300vmax #18372f38}
+#picker button{font-size:13px;padding:0 9px;height:30px;min-height:30px}
+#picker button.plain{color:var(--accent);font-weight:610}#picker button.plain:hover{background:var(--tint)}
+#picker button:focus-visible,#picker input:focus-visible{outline:2px solid var(--accent);outline-offset:0}
+#picker .picktop,#pickTools,.pickfoot{display:flex;align-items:center;gap:8px;justify-content:space-between;flex:none}
+.picktop{padding:9px 9px 0 15px}
+#pickTitle{font-size:16px;color:#173c39}
+#pickHint,#pickNotice{font-size:12px;color:#4a6462;padding:2px 15px 0;line-height:1.4}
+#pickNotice{color:#684591;font-weight:550}
+.pickquery{position:relative;flex:none;margin:11px 13px}
+#pickSearch{padding:0 10px 0 32px;height:34px;width:100%;font-size:14px}
+.pickquery svg{position:absolute;left:10px;top:9px;width:16px;color:#526d68}
+#pickTools{padding:0 8px 4px 15px;margin-top:-6px;font-size:12px;color:var(--quiet)}
+.picklist{flex:1 1 auto;overflow-y:auto;min-height:0;overscroll-behavior:contain;padding:5px 6px;scrollbar-width:thin;scrollbar-color:#b4c6c0 #fff;border-top:1px solid #e1e9e6}
+.pickitem{display:flex;gap:10px;min-height:36px;padding:8px 10px;align-items:center;cursor:pointer;line-height:1.34;border-radius:6px}
+.pickitem input{width:16px;height:16px;flex:none;margin:0;cursor:pointer;accent-color:var(--accent)}
+.pickitem span:first-of-type{overflow-wrap:anywhere;min-width:0}
+.pickitem .optioncount{margin-left:auto;flex:none;color:#56706b;font-variant-numeric:tabular-nums;font-size:12px}
+.pickitem:hover,.pickitem:focus-within{background:#f1f6f4}
+.pickitem:has(input:checked){background:var(--tint);color:var(--accent);font-weight:570}
+.pickitem:has(input:checked) .optioncount{color:var(--accent)}
+#pickEmpty{border-top:1px solid var(--line);padding:24px 14px;text-align:center;color:#536f6b}
+.pickfoot{border-top:1px solid var(--line);background:#fafcfb;padding:10px 13px}
+#picker #pickSelected{background:transparent;color:var(--accent);border:0;border-bottom:1px dotted currentColor;border-radius:0;font-size:12px;padding:0;height:auto;min-height:18px}
+#picker #pickSelected:disabled{border:none;color:#526c68;opacity:1}
+#pickRuns{color:var(--ink);font-size:13px;font-weight:600}
+#picker #pickDone{color:#fff;background:var(--accent);border-color:var(--accent);padding:0 16px}#picker #pickDone:hover{filter:brightness(.9)}
+@media(max-width:575px),(pointer:coarse){#pickSearch{font-size:16px;height:38px}.pickitem{min-height:43px}.pickitem input{width:18px;height:18px}.pickquery svg{top:11px}#picker button{height:34px}}
+@media(max-height:445px){#pickHint{display:none}.picktop{padding-top:3px}.pickquery{margin-top:4px;margin-bottom:5px}.pickfoot{padding-block:5px}.pickitem{min-height:34px}#pickTools{margin:0}}
+
+.pickitem small.aka{display:block;font-size:11.5px;line-height:1.45;font-weight:400;color:#546c6b}
 </style></head>
 <body>
 <header><div class="meta">
@@ -122,6 +140,23 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 <label><span>Review notes</span><select id="review"><option value="">All runs</option><option value="none">No review notes</option><option value="any">With review notes</option></select></label>
 <button id="reset" class="plain" title="Restore the default fungal short-read view and hide duplicates"><svg viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a7 7 0 1 1 .8 6M3 3v5h5"/></svg>Reset filters</button>
 </section>
+<section id="picker" role="dialog" aria-labelledby="pickTitle" aria-describedby="pickHint" hidden>
+  <div class="picktop"><h2 id="pickTitle"></h2><button type="button" id="pickClear" class="plain">Clear</button></div>
+  <div id="pickHint">Check one or more options. Runs can match any of them.</div>
+  <div id="pickNotice" hidden></div>
+  <div class="pickquery">
+    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
+    <input type="search" id="pickSearch" autocomplete="off" spellcheck="false" aria-label="Find options" placeholder="Find options" aria-controls="pickChoices">
+  </div>
+  <div id="pickTools" hidden><span id="pickMatches"></span><button type="button" class="plain" id="pickAdd">Check matches</button></div>
+  <div class="picklist" id="pickChoices" role="group" aria-labelledby="pickTitle"></div>
+  <p id="pickEmpty" hidden>No matching options. Try a different name.</p>
+  <div class="pickfoot">
+    <button type="button" id="pickSelected" aria-pressed="false" title="Review checked options"></button>
+    <span id="pickRuns" role="status"></span>
+    <button type="button" class="main" id="pickDone">Done</button>
+  </div>
+</section>
 <div id="groupbar" hidden><span id="groupmsg"></span><button class="plain" id="closegroup">Back to results</button></div><main class="card">
 <div class="row"><div id="total" class="count" role="status" aria-live="polite">Opening the run table…</div>
 <div class="legend"><span><i></i>SeqOut</span><span><i></i>Added</span><span class="lilac"><i></i>Papers</span></div><div class="side"><span class="hint">Hover over a heading for its meaning</span><select id="viewMode" aria-label="Column view"><option value="0">Run overview</option><option value="1">SeqOut fields</option><option value="2">Library details</option><option value="3">Study details</option><option value="4">Duplicate audit</option><option value="5">Paper evidence</option><option value="6">Run checks &amp; depth</option></select></div></div>
@@ -136,6 +171,9 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 <dialog id="sources"><div class="dhead"><h2>Explanations</h2><button class="close" aria-label="Close">×</button></div>
 <div class="prose">
 <p>Each row is one sequencing run. Open a run ID for the complete record. Hover over a filter label or a column heading to see its meaning. Select a heading to sort.</p>
+<h3>How do I choose multiple options?</h3>
+<p>Open any filter and check as many options as you want. Use the search box to find another option without losing your earlier choices. The species menu also searches recorded synonyms. For example, searching for <i>Candida glabrata</i> finds <i>Nakaseomyces glabratus</i>. <b>Check matches</b> adds every option matching that search. Use the selected count to review your choices, <b>Clear</b> to remove this filter or <b>Done</b> to close the menu.</p>
+<p>A run can match <b>any</b> checked option within one filter. Different filters apply together. For example, choose two species and two reviewed library methods to find runs from either species prepared by either method. Each run appears once.</p>
 <h3>Which runs are in the table?</h3>
 <p>The default view shows <b>147,822 fungal short-read RNA-seq runs</b> after hiding confirmed duplicates. The <b>Fungal RNA-seq check</b> uses archive metadata and available paper evidence. It cannot establish sample purity.</p>
 <dl class="checklist">
@@ -144,8 +182,8 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 <dt>Needs review</dt><dd>Incomplete or contradictory information makes the classification uncertain.</dd>
 <dt>Outside criteria</dt><dd>Evidence points to a different sample or assay, such as insect RNA or a DNA marker survey.</dd>
 </dl>
-<p>To explore the full set of 160,226 records, start with <b>Reset filters</b>, then choose <b>All categories</b> and <b>Include duplicates</b>. The CSV uses the original audit terms Supported, Mixed, Review and Out of scope in the order shown above.</p>
-<p>Counts in parentheses show how many runs you would get by choosing that option with your current search and other filters. Some records have missing values. Duplicate and review options can overlap.</p>
+<p>To explore the full set of 160,226 records, start with <b>Reset filters</b>, then use <b>Clear</b> in both <b>Fungal RNA-seq check</b> and <b>Duplicate runs</b>. The CSV uses the original audit terms Supported, Mixed, Review and Out of scope in the order shown above.</p>
+<p>Each count in parentheses is for that option alone under your other filters. The total at the bottom of the menu combines your choices and counts each run once. Some records have missing values. Duplicate and review options can overlap.</p>
 <h3>Which library method was used?</h3>
 <p><b>Assay type</b> describes what was sequenced. Strand-specific RNA-seq records the strand of origin. Small RNA-seq targets short RNA molecules. For 143 records labeled OTHER, the catalog uses the experiment title, sample title or library name. These describe RNA-seq (99), small RNA-seq (36) or tRNA-seq (8). The original label remains in <b>SeqOut fields</b>.</p>
 <p><b>Library source</b> describes the starting material. <b>Library selection</b> is the archive label for selection, priming or amplification. A label such as cDNA or PCR alone tells you little about enrichment. The menu combines alternate spellings of DNase and inverse rRNA selection.</p>
@@ -544,10 +582,24 @@ function createFilters(){
   const codes=Uint16Array.from(all,r=>keys[col.i?col.i[r]:r]);
   const label=node.parentElement.firstElementChild.textContent;
   node.setAttribute('aria-label',label);
-  const box=mk('span',null,'choice'),mirror=mk('span',null,'current'),value=mk('span'),count=mk('span');
-  mirror.setAttribute('aria-hidden','true');mirror.append(value,count);
-  node.replaceWith(box);box.append(node,mirror);
-  const facet={id,node,opts,base,codes,index,counts:new Uint32Array(opts.length),value,count,box,bit:1<<facets.length};
+  node.multiple=true;node.hidden=true;node.selectedIndex=-1;
+  const button=mk('button',null,'choice'),mirror=mk('span',null,'current'),value=mk('span'),badge=mk('span',null,'morecount');
+  button.type='button';button.id='pick-'+id;
+  button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls','picker');
+  button.setAttribute('aria-haspopup','dialog');node.parentElement.htmlFor=button.id;
+  mirror.append(value,badge);button.append(mirror);node.after(button);
+  const facet={id,label,node,opts,base,codes,index,counts:new Uint32Array(opts.length),button,value,badge,bit:1<<facets.length};
+  if(id==='species'){
+   // Only use synonyms already associated with this taxon in the audited index.
+   const synonyms=opts.map(()=>new Set());
+   for(const r of all){
+    const aliases=v(34,r);if(!aliases)continue;
+    for(const alias of aliases.split(' | '))synonyms[codes[r]].add(alias)
+   }
+   facet.aliases=synonyms.map(names=>Array.from(names,display=>({display,key:display.toLowerCase()})));
+  }
+  button.onclick=()=>openPicker(facet);
+  button.onkeydown=e=>{if(e.key==='ArrowDown'){e.preventDefault();openPicker(facet)}};
   if(id==='duplicateFilter'||id==='review'){
    // These menus include overlapping groups as well as individual archive values.
    facet.extra=id==='duplicateFilter'?{
@@ -559,40 +611,50 @@ function createFilters(){
  }
  for(const f of facets){
   const peer=facets.find(g=>g.id===({manual:'studySignal',studySignal:'manual'})[f.id]);
-  f.peer=peer?.bit||0;
+  f.peer=peer?.bit||0;f.peerFilter=peer;
  }
 }
-function fitSelection(f){
- const show=f.node.value&&f.box.clientWidth>=230;
- f.box.classList.toggle('has-room',!!show);
- if(show&&f.value.scrollWidth>f.value.clientWidth)f.box.classList.remove('has-room')
-}
-window.addEventListener('resize',()=>facets.forEach(fitSelection));
 function renderCounts(f){
- const {node,counts,base,opts,value,count,box}=f,i=node.selectedIndex;
+ const {node,counts,base,opts,value,badge,button}=f;
  for(let k=0;k<opts.length;k++){
   const o=opts[k],n=counts[k];if(o._n===n)continue;
   o._n=n;o.textContent=base[k]+' ('+fmt(n)+')';
  }
- value.textContent=base[i];count.textContent='('+fmt(counts[i])+')';
- box.classList.toggle('chosen',!!node.value);
- node.title=opts[i].textContent;
+ const chosen=f.chosen,first=chosen[0]?.index||0,n=chosen.length;
+ value.textContent=base[first];
+ badge.hidden=n<2;badge.textContent=n>1?'+'+fmt(n-1):'';
+ const names=chosen.slice(0,12).map(o=>base[o.index]).join(', ')+(n>12?' …':'');
+ button.title=names||base[0];button.classList.toggle('chosen',!!n);
+ button.setAttribute('aria-label',f.label+', '+(n>1?fmt(n)+' selected, ':'')+(names||base[0]));
 }
 function selected(){
  const comparing=!!groupFocus;
- for(const node of document.querySelectorAll('.filters input,.filters select,#q'))node.disabled=comparing;
+ for(const node of document.querySelectorAll('.filters input,.filters button.choice,#q'))node.disabled=comparing;
  document.querySelector('.filters').classList.toggle('comparing',comparing);
  if(comparing)return all.filter(r=>v(56,r)===groupFocus);
  const min=Number(el('min').value)*1e9;
  const pool=searchRows(min>0?all.filter(r=>v(7,r)>=min):all);
- // A bit records which filters rejected a run. Ignore the current menu’s
- // own bit when counting its options, so every option forecasts the result.
+ // A run only passes when every active filter accepts it. Multiple
+ // checked choices within one field allow any of the matching rows.
  const rejected=new Uint32Array(data.count);
  for(const f of facets){
-  const k=f.node.selectedIndex;if(!k)continue;
-  const match=f.extra?.[f.node.value],codes=match||f.codes,want=match?1:k;
-  for(let j=0;j<pool.length;j++){const r=pool[j];if(codes[r]!==want)rejected[r]|=f.bit}
+  const chosen=f.chosen=Array.from(f.node.selectedOptions).filter(o=>o.value);
+  if(!chosen.length)continue;
+  const allowed=new Uint8Array(f.opts.length),extra=[];
+  for(const o of chosen){
+   if(f.extra?.[o.value])extra.push(f.extra[o.value]);
+   else allowed[o.index]=1;
+  }
+  const codes=f.codes;
+  for(let j=0;j<pool.length;j++){
+   const r=pool[j];
+   if(allowed[codes[r]])continue;
+   let matched=false;
+   for(let t=0;t<extra.length;t++)if(extra[t][r]){matched=true;break}
+   if(!matched)rejected[r]|=f.bit
+  }
  }
+ // Count each category separately under the other filters.
  for(const f of facets){
   const {counts,bit,codes,peer}=f;counts.fill(0);
   const extra=f.extra?Object.entries(f.extra).map(([name,flags])=>[f.index.get(name),flags]):[];
@@ -606,15 +668,163 @@ function selected(){
   }
   renderCounts(f)
  }
- facets.forEach(fitSelection);
+
  return pool.filter(r=>rejected[r]===0)
 }
+// Only the open menu needs a checkbox list. The multiple select behind
+// each trigger keeps its choices across searches and table view changes.
+let opened=null,rows=[],onlyChecked=false,exact=null;
+const picker=el('picker'),finder=el('pickSearch'),choices=el('pickChoices');
+function closePicker(returnFocus=false){
+ if(!opened)return;
+ const f=opened;opened=null;f.button.setAttribute('aria-expanded','false');
+ picker.hidden=true;choices.replaceChildren();rows=[];exact=null;
+ if(returnFocus)f.button.focus({preventScroll:true})
+}
+function positionPicker(){
+ if(!opened)return;
+ const b=opened.button.getBoundingClientRect(),vv=window.visualViewport;
+ const w=vv?.width||innerWidth,h=vv?.height||innerHeight,left=vv?.offsetLeft||0,top=vv?.offsetTop||0;
+ const width=Math.min(Math.max(372,b.width),w-20);
+ const above=b.top-top-16,below=h+top-b.bottom-16,overlay=w<580||Math.max(above,below)<325;
+ const belowButton=below>=430||below>=above;
+ picker.classList.toggle('floating',overlay);
+ picker.style.width=width+'px';
+ picker.style.maxHeight=Math.max(160,Math.min(470,overlay?h-22:belowButton?below:above))+'px';
+ picker.style.left=(overlay?left+(w-width)/2:Math.max(left+10,Math.min(b.left,left+w-width-10)))+'px';
+ picker.style.top=(overlay?top+Math.max(8,(h-picker.offsetHeight)/2):belowButton?b.bottom+6:b.top-picker.offsetHeight-6)+'px';
+}
+function pickSummary(){
+ if(!opened)return;
+ const n=opened.chosen.length;
+ el('pickClear').disabled=!n;
+ el('pickSelected').textContent=onlyChecked?'All options':fmt(n)+' selected';
+ el('pickSelected').disabled=!n&&!onlyChecked;
+ el('pickSelected').setAttribute('aria-pressed',String(onlyChecked));
+ el('pickSelected').title=onlyChecked?'Return to all options':'Review checked options';
+ el('pickRuns').textContent=fmt(list.length)+(list.length===1?' run':' runs');
+ el('pickNotice').hidden=!opened.peerFilter?.chosen.length;
+ if(!el('pickNotice').hidden)el('pickNotice').textContent='Choosing here clears “'+opened.peerFilter.label+'”.';
+}
+function narrow(reset=true){
+ if(!opened)return;
+ const terms=finder.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ const text=terms.join(' ');
+ const top=text&&(rows.find(row=>row.label===text&&(!onlyChecked||row.input.checked))||
+   rows.find(row=>row.aliases?.some(a=>a.key===text)&&(!onlyChecked||row.input.checked)))||null;
+ if(exact!==top){
+  if(exact)choices.insertBefore(exact.line,rows[exact.opt.index]?.line||null);
+  exact=top;
+  if(exact)choices.prepend(exact.line)
+ }
+ let n=0,unchecked=0;
+ for(const row of rows){
+  const direct=terms.every(t=>row.key.includes(t));
+  const alias=!direct&&row.aliases?.find(a=>terms.every(t=>a.key.includes(t)));
+  const match=(!onlyChecked||row.input.checked)&&(direct||!!alias);
+  if(alias){
+   if(!row.info){row.info=mk('small',null,'aka');row.caption.append(row.info)}
+   row.info.textContent='Also called '+alias.display;row.info.hidden=false
+  }else if(row.info)row.info.hidden=true;
+  if(match===row.line.hidden)row.line.hidden=!match;
+  if(match){n++;if(!row.input.checked)unchecked++}
+ }
+ el('pickTools').hidden=!terms.length||onlyChecked||!n;
+ el('pickMatches').textContent=fmt(n)+(n===1?' match':' matches');
+ el('pickAdd').disabled=!unchecked;
+ el('pickEmpty').hidden=!!n;choices.hidden=!n;
+ if(reset)choices.scrollTop=0;
+ positionPicker()
+}
+function commitChoices(){
+ const f=opened;
+ f.node.dispatchEvent(new Event('change',{bubbles:true}));
+ if(onlyChecked&&!f.chosen.length){onlyChecked=false;finder.value=''}
+ pickSummary();narrow(false);
+}
+function openPicker(f){
+ if(f===opened){closePicker(true);return}
+ closePicker();
+ if(groupFocus)return;
+ if(timer){refresh();timer=null}
+ opened=f;onlyChecked=false;
+ f.button.setAttribute('aria-expanded','true');picker.hidden=false;
+ picker.classList.toggle('paperPick',f.button.closest('label').classList.contains('publication'));
+ el('pickTitle').textContent=f.label;
+ finder.value='';finder.placeholder=f.id==='species'?'Search names and synonyms':'Search options';
+ finder.setAttribute('aria-label','Search '+f.label.toLowerCase()+' options');
+ const fragment=document.createDocumentFragment();
+ rows=f.opts.slice(1).map(opt=>{
+  const i=opt.index,line=mk('label',null,'pickitem'),input=mk('input'),label=mk('span',f.base[i]),num=mk('span','('+fmt(f.counts[i])+')','optioncount');
+  input.type='checkbox';input.value=opt.value;input.checked=opt.selected;
+  input.onchange=()=>{
+   opt.selected=input.checked;commitChoices();
+   if(line.hidden)finder.focus({preventScroll:true});
+  };
+  line.append(input,label,num);fragment.append(line);
+  return {line,input,opt,caption:label,aliases:f.aliases?.[i],label:f.base[i].toLowerCase(),key:(f.base[i]+' '+opt.value).toLowerCase()}
+ });
+ choices.replaceChildren(fragment);pickSummary();narrow();
+ if(matchMedia('(pointer:coarse)').matches)el('pickDone').focus({preventScroll:true});
+ else finder.focus({preventScroll:true})
+}
+finder.oninput=()=>narrow();
+el('pickSelected').onclick=()=>{
+ onlyChecked=!onlyChecked;finder.value='';pickSummary();narrow();
+};
+el('pickClear').onclick=()=>{
+ for(const {opt,input} of rows){opt.selected=false;input.checked=false}
+ onlyChecked=false;finder.value='';choices.scrollTop=0;commitChoices();
+ finder.focus({preventScroll:true})
+};
+el('pickAdd').onclick=()=>{
+ for(const {opt,input,line} of rows)if(!line.hidden){opt.selected=true;input.checked=true}
+ commitChoices();finder.focus({preventScroll:true});finder.select()
+};
+el('pickDone').onclick=()=>closePicker(true);
+document.addEventListener('pointerdown',e=>{
+ if(opened&&!picker.contains(e.target)&&!opened.button.contains(e.target))closePicker();
+});
+document.addEventListener('focusin',e=>{
+ if(opened&&!picker.contains(e.target)&&!opened.button.contains(e.target))closePicker()
+});
+document.addEventListener('keydown',e=>{
+ if(!opened||e.isComposing)return;
+ if(e.key==='Escape'){e.preventDefault();closePicker(true);return}
+ if(!picker.contains(e.target))return;
+ const visible=()=>Array.from(choices.querySelectorAll('label:not([hidden]) input'));
+ if(e.key==='Tab'){
+  // Keep the long checklist to one tab stop. Arrow keys navigate its rows.
+  const first=choices.querySelector('label:not([hidden]) input');
+  const sequence=[el('pickClear'),finder,el('pickAdd'),first,el('pickSelected'),el('pickDone')]
+   .filter(n=>n&&!n.disabled&&!n.closest('[hidden]'));
+  const pos=sequence.indexOf(choices.contains(e.target)?first:e.target);
+  e.preventDefault();sequence[(pos+(e.shiftKey?-1:1)+sequence.length)%sequence.length]?.focus();return
+ }
+ if(e.target!==finder&&!choices.contains(e.target))return;
+ if(e.key==='Enter'){
+  e.preventDefault();
+  if(e.target===finder){
+   const available=visible();
+   if(exact||available.length===1){available[0].click();finder.select()}
+   else available[0]?.focus();
+  }else e.target.click();
+ }else if(['ArrowUp','ArrowDown'].includes(e.key)){
+  e.preventDefault();const options=visible(),i=options.indexOf(e.target);
+  if(i<0)(e.key==='ArrowUp'?options.at(-1):options[0])?.focus();
+  else (options[i+(e.key==='ArrowUp'?-1:1)]||finder).focus()
+ }
+});
+window.addEventListener('resize',positionPicker);
+window.addEventListener('scroll',positionPicker,{passive:true});
+window.visualViewport?.addEventListener('resize',positionPicker);
+window.visualViewport?.addEventListener('scroll',positionPicker);
 
 const fieldNames={0:'Run accession',2:'Read layout',3:'Reported platform',5:'Assay type',7:'Bases (Gb)',10:'Instrument model',29:'Why included',55:'Duplicate status',61:'Fungal RNA-seq check',62:'Reason for classification',69:'Prep clues in archive',72:'Paper review status',73:'Reviewed library prep',78:'Platforms in paper',79:'Paper vs. archive',80:'Prep clues in paper'};
 const heading=c=>fieldNames[c]||labels[c];
 const explain=[
  'A unique archive ID for a sequencing run. Open it to see the full record and links. Different IDs can contain the same data.',
- 'The fungal organism assigned in the catalog after matching the archive record to taxonomy. Some records name a group above species level.',
+ 'The fungal organism assigned in the catalog after matching the archive record to taxonomy. Some records name a group above species level. Search the species menu by its listed name or a recorded synonym.',
  'Single-end reads cover one end of each fragment. Paired-end reads cover both ends.',
  'The platform family reported in the archive. It may be a company name, such as Complete Genomics. Check Instrument model for the machine when available.',
  'The archive’s library selection field describes how material was selected, primed or amplified. A label such as cDNA or PCR alone cannot establish rRNA depletion or poly(A) selection.',
@@ -736,7 +946,7 @@ function helpFor(node,description){
 function initHelp(){
  for(const control of document.querySelectorAll('.filters select,.filters input,#q')){
   const description=tips[control.id]||explain[binds[control.id]];
-  control.setAttribute('aria-description',description);
+  (el('pick-'+control.id)||control).setAttribute('aria-description',description);
   if(control.id!=='q')helpFor(control.closest('label').firstElementChild,description);
  }
  const tip=el('tooltip');let active=null;
@@ -918,7 +1128,7 @@ function leaveGroup(){
 }
 el('closegroup').onclick=leaveGroup;
 function refresh(){
- clearTimeout(timer);list=selected();page=0;sortRows();
+ clearTimeout(timer);timer=null;list=selected();page=0;sortRows();
  const species=new Set(),studies=new Set();for(const r of list){const tax=v(26,r);if(tax)species.add(tax);studies.add(v(14,r)||v(8,r))}
  const summary=el('total');summary.replaceChildren(mk('b',fmt(list.length)),document.createTextNode((list.length!==data.count?' of '+fmt(data.count):'')+' runs'));
  for(const [n,unit] of [[studies.size,studies.size===1?'study':'studies'],[species.size,'species']])summary.append(mk('span','·','sep'),mk('span',fmt(n)+' '+unit,'dim'));
@@ -952,17 +1162,31 @@ async function start(){
  data=await new Response(stream).json();cols=data.values;labels=data.labels;
  all=Array.from({length:data.count},(_,i)=>i);
  createFilters();initHelp();
- for(const id of [...Object.keys(binds),'year','review'])el(id).onchange=()=>{groupFocus=null;el('groupbar').hidden=true;
- const key=el(id).value;if(key&&id==='manual')el('studySignal').value='';if(key&&id==='studySignal')el('manual').value='';if(key&&['manual','evidence','studySignal','compare','archive','depth','scope'].includes(id)){mode=['depth','scope'].includes(id)?6:5;el('viewMode').value=mode;el('scroll').scrollLeft=0}refresh()};
- el('duplicateFilter').onchange=()=>{
-   groupFocus=null;el('groupbar').hidden=true;
-   const d=el('duplicateFilter').value;
-   if(d==='groups'||d==='Duplicate'||d==='Representative'||d==='Review'){mode=4;order=d==='Review'?7:56;dir=d==='Review'?-1:1}
-   else if(mode===4){mode=0;order=7;dir=-1}
-   el('viewMode').value=mode;el('scroll').scrollLeft=0;refresh()
+ for(const f of facets)f.node.onchange=()=>{
+  const {node,id,peerFilter}=f;
+  groupFocus=null;el('groupbar').hidden=true;
+  node.options[0].selected=false;
+  const choices=[...node.selectedOptions].map(o=>o.value);
+  if(choices.length&&peerFilter)peerFilter.node.selectedIndex=-1;
+  if(id==='duplicateFilter'){
+   if(choices.some(k=>['groups','Duplicate','Representative','Review'].includes(k))){
+    const reviewOnly=choices.length===1&&choices[0]==='Review';
+    mode=4;order=reviewOnly?7:56;dir=reviewOnly?-1:1
+   }else if(mode===4){mode=0;order=7;dir=-1}
+   el('viewMode').value=mode;el('scroll').scrollLeft=0
+  }else if(choices.length&&['manual','evidence','studySignal','compare','archive','depth','scope'].includes(id)){
+   mode=['depth','scope'].includes(id)?6:5;
+   el('viewMode').value=mode;el('scroll').scrollLeft=0
+  }
+  refresh()
  };
  for(const id of ['q','min']){el(id).oninput=()=>{groupFocus=null;el('groupbar').hidden=true;clearTimeout(timer);timer=setTimeout(refresh,165)};el(id).onkeydown=e=>{if(e.key==='Enter')refresh()}}
- el('reset').onclick=()=>{groupFocus=null;el('groupbar').hidden=true;mode=0;el('viewMode').value=0;for(const id of ['duplicateFilter',...Object.keys(binds),'year','review','q','min'])el(id).value='';el('scope').value='Supported';el('duplicateFilter').value='keep';order=7;dir=-1;el('scroll').scrollLeft=0;refresh()};
+ el('reset').onclick=()=>{
+  closePicker();groupFocus=null;el('groupbar').hidden=true;
+  for(const f of facets)f.node.selectedIndex=-1;
+  el('q').value=el('min').value='';el('scope').value='Supported';el('duplicateFilter').value='keep';
+  mode=0;el('viewMode').value=0;order=7;dir=-1;el('scroll').scrollLeft=0;refresh()
+ };
  el('viewMode').onchange=()=>{mode=Number(el('viewMode').value);el('scroll').scrollLeft=0;paint()};
  el('per').onchange=()=>{const n=Number(el('per').value);page=Math.floor(page*per/n);per=n;paint()};
  el('first').onclick=()=>{page=0;paint()};el('prev').onclick=()=>{page--;paint()};el('next').onclick=()=>{page++;paint()};el('last').onclick=()=>{page=lastPage();paint()};
