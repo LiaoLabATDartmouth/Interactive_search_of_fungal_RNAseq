@@ -44,26 +44,31 @@ The default view has **5,701 runs** with multiple named species and **5,767 runs
 
 ## Browse and export
 
-- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261224-13) in a recent desktop browser. The first load is about 75 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
+- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261224-16) in a recent desktop browser. The first load is about 75 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
 - Search by run, BioProject, species, strain or keyword. Multiple choices within one filter match any selected value. Different filters apply together. Taxonomic rank selections must match the same organism. See the [instrument reference](INSTRUMENTS.md) for standardized names.
 - **Cellular resolution** indicates the 3,120 supported single-cell libraries and 1,000 documented bulk libraries. Unspecified means cellular resolution is unresolved. **Assay type**, **Strandedness** and **RNA enrichment** are separate attributes.
-- **Reset filters** restores the default SeqOut view and hides duplicate copies. Clear **Record source** to include the 411 additional ENA runs. Clear **Duplicate runs** as well to see all 157,279 accessions. Ambiguous duplicate matches stay visible.
+- **Reset filters** restores the default run filters and hides duplicate copies. It keeps your column choices. Clear **Record source** to include the 411 additional ENA runs. Clear **Duplicate runs** as well to see all 157,279 accessions. Ambiguous duplicate matches stay visible.
 
-### Choose a display
+### Choose columns and SeqOut values
 
-| Display | What you see and export |
-|---|---|
-| SeqOut original values | The 54 source fields, including missing values and the original archive labels. |
-| SeqOut corrected values | The same 54 fields with supported corrections, fills and standardized labels. |
-| SeqOut corrected values + additional information | The default. The corrected fields come first, followed by 88 fields for sample composition, preparation, publication evidence, archive links, quality checks, taxonomy and duplicates. |
+The browser opens in **Compact view** with nine columns. The two menus above Taxonomy control the table and CSV independently of the run filters.
 
-Switching displays preserves the selected runs. Filters use audited classifications in every display. **Jump to columns** moves to a section, and **Additional information →** skips the source fields. Open a run for details in the selected display.
+| Column menu | Available | Shown by default |
+|---|---:|---|
+| **SeqOut** | 54 | Run accession, scientific name, layout, platform, read count, base count |
+| **Additional information** | 88 | Sample composition, strandedness, RNA enrichment |
+
+- Search either menu and check as many columns as you want. **Select all** and **Select none** apply to the entire open menu, even during a search. The counter shows selected and available columns.
+- Under **SeqOut values**, choose **Original** for the source values, including blanks, or **Corrected** (the default) for supported corrections, fills and standardized labels. This keeps your columns, additional information and run filters in place.
+- **Compact view** restores the nine default columns. Filters and the choice of SeqOut values stay in place. **Jump to columns** lists visible sections. Click a row to read the full record, including hidden fields and their evidence.
+- **Export CSV** includes all matching runs and only the selected columns. SeqOut fields come first in source order, followed by the selected additional fields. For all 54 original fields alone, choose **Original**, **Select all** in SeqOut and **Select none** in Additional information. Spreadsheet-sensitive strings are escaped.
+
+### Reading the values
 
 - **Platform** and **Instrument model** each appear once. Corrections use the same field as the submitted value. A standardized label can also reflect formatting or grouping.
 - Teal cells indicate confirmation, gray indicates incomplete verification and amber indicates a correction or supported fill. Hover over an amber cell or open the run to see the original value and reason. Blue identifies additional information.
-- Independent archive evidence filled **4,803 missing scientific names** across the full SeqOut snapshot. For [SRR37634021](https://www.ncbi.nlm.nih.gov/sra/SRR37634021), the [project](https://www.ncbi.nlm.nih.gov/bioproject/1432457) and archive identify *Schizosaccharomyces pombe* (TaxID 4896). The original display and its CSV retain the blank. Both corrected displays and their CSVs contain the name.
-- Corrected views use verified positive depth values where available. Unresolved zero or negative placeholders appear as missing. SRA spots have a distinct unit and remain separate from the read count. ENA-only runs have no SeqOut row. If you include them, the original display provides just the run identifier.
-- **Export CSV** includes all filtered runs and the fields in the selected display. The first 54 column names and their order are the same in all three exports. Spreadsheet-sensitive strings are escaped.
+- Independent archive evidence filled **4,803 missing scientific names** across the full SeqOut snapshot. For [SRR37634021](https://www.ncbi.nlm.nih.gov/sra/SRR37634021), the [project](https://www.ncbi.nlm.nih.gov/bioproject/1432457) and archive identify *Schizosaccharomyces pombe* (TaxID 4896). The original display and its CSV retain the blank. The corrected view includes the name in the table and CSV when **Scientific name** is selected.
+- Corrected values use verified positive depth values where available. Unresolved zero or negative placeholders appear as missing. SRA spots have a distinct unit and remain separate from the read count. ENA-only runs have no SeqOut row. If you include them, only the run identifier is available in the original SeqOut columns.
 
 ## Snapshot and future updates
 

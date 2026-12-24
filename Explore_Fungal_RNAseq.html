@@ -212,14 +212,68 @@ th.add,th.add button{background:#dbe7f6;color:#284568}
 @media(min-width:740px) and (max-width:959px){.filters{grid-template-columns:repeat(4,minmax(0,1fr))}body{min-height:960px}}
 .filters label:has(#enrichment),.filters .instrumentSpan{grid-column:span 1}
 @media(max-width:575px){h1{font-size:17px}header .logo{width:32px;height:32px}}
-.displaybar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:9px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.displaybar{display:grid;grid-template-columns:auto minmax(175px,1fr) minmax(250px,1.25fr) auto auto;gap:12px;align-items:center;padding:10px 0;border-block:1px solid var(--line)}
 .displaybar strong{font-size:13px;color:#294844}
-.displayoptions{display:flex;gap:3px;background:#e7eeeb;border-radius:9px;padding:3px}
-.displayoptions button{font-size:13px;font-weight:550;height:31px;background:transparent;border:1px solid transparent;color:#345951;border-radius:7px;padding:0 14px;outline-offset:1px}
+.columnTrigger,#columnMenu{--accent:#086358;--tint:#e2f2ec;--edge:#9dc9bd}
+#extraColumns,#columnMenu[data-source=extra]{--accent:#35567e;--tint:#e9f0fa;--edge:#abc3df}
+.columnTrigger{font-size:14px;justify-content:flex-start;color:var(--accent);font-weight:625;border-color:var(--edge);gap:10px;height:39px;text-align:left;padding:0 13px}
+.columnTrigger:after{content:'';border:solid currentColor;border-width:0 1.7px 1.7px 0;transform:translateY(-2px) rotate(45deg);width:6px;height:6px;flex:none;margin:0 2px}
+.columnTrigger[aria-expanded=true]:after{transform:translateY(2px) rotate(-135deg)}
+.fieldCount{margin-left:auto;line-height:1.7;border-radius:5px;background:var(--tint);font-size:12px;padding:0 7px;font-weight:570}
+.columnTrigger:is(:hover,[aria-expanded=true]){border-color:var(--accent);background:var(--tint)}
+.columnTrigger:is(:hover,[aria-expanded=true]) .fieldCount{background:white}
+.editionBox,.displayoptions,.columnFoot,.columnActions{display:flex;align-items:center}
+.editionBox{gap:10px;margin-left:12px}
+.displayoptions{gap:3px;background:#e5ede9;border-radius:9px;padding:3px}
+.displayoptions button{font-size:13px;font-weight:550;height:33px;background:transparent;border:1px solid transparent;color:#345951;border-radius:7px;padding:0 14px;outline-offset:1px}
 .displayoptions button:hover{color:#004c47;background:#f7fffd}
 .displayoptions button[aria-pressed=true]{background:#00665e;color:white;box-shadow:0 1px 2px #114c4828}
-.displayoptions button:disabled{opacity:.7}
-#displayHint{font-size:12px;color:#425f59;margin-left:auto}
+#compactView{font-size:13px;height:38px;color:#30524f;font-weight:560}
+#displayHint{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+#columnMenu{position:fixed;z-index:90;display:flex;flex-direction:column;color:var(--ink);background:white;border:1px solid var(--edge);box-shadow:0 12px 35px #18383427,0 2px 6px #0b33220a;border-radius:12px;overflow:hidden}
+.columnTop{padding:14px 16px 0;border-bottom:1px solid var(--line)}
+#columnTitle{color:var(--accent);font-size:17px;margin-bottom:10px}
+#columnSearch{width:100%;height:35px;padding:0 10px;font-size:14px}
+#columnMenu :focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.columnActions{gap:14px;font-size:13px}
+.columnActions button{padding:0;border:0;color:var(--accent);font-weight:600;background:transparent}
+.columnActions button:hover{text-decoration:underline}
+#columnSummary{font-size:12px;margin-left:auto;color:var(--quiet)}
+#columnList{min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:4px 8px 8px}
+#columnList h3{color:var(--accent);font-size:12px;letter-spacing:.02em;margin:12px 8px 5px;font-weight:650}
+#columnList label{padding:8px 10px;display:flex;align-items:center;gap:10px;cursor:pointer;border-radius:6px;line-height:1.25;overflow-wrap:anywhere}
+#columnList label:has(:checked){background:var(--tint);color:var(--accent);font-weight:550}
+#columnList label:hover{box-shadow:inset 0 0 0 1px var(--edge)}
+#columnList input{margin:0;width:16px;height:16px;accent-color:var(--accent);flex:none;cursor:pointer}
+#columnList p{padding:14px 8px;color:var(--quiet)}
+.columnFoot{border-top:1px solid var(--line);padding:10px 15px;justify-content:space-between;color:var(--quiet);font-size:12px;gap:8px}
+#columnDone{background:var(--accent);border-color:var(--accent);font-size:14px;height:33px;padding:0 18px}
+#columnDone:hover{filter:brightness(.89)}
+#empty button{margin:10px auto}
+body[data-has-extra=false] :is(#jumpExtra,.legend .extra),body[data-has-seq=false] :is(#jumpExtra,.legend .seq,.legend .flags),body[data-edition=original] .legend .changed,body[data-has-extra=false][data-has-seq=false] :is(.legend,.side){display:none}
+body[data-pin=false] #head tr:not(.bands)>th:first-child{left:auto;box-shadow:none}
+body[data-pin=false] #body td:first-child{position:static;box-shadow:none}
+#body tr:focus-visible td{outline:1px solid var(--teal);outline-offset:-1px}
+@media(max-width:1120px){
+ .displaybar{gap:8px;grid-template-columns:minmax(145px,1fr) minmax(240px,1.35fr) auto auto}.displayTitle{display:none}
+ .editionBox{margin:0;gap:7px}.columnTrigger{font-size:13px;padding:0 9px;gap:7px}.displayoptions button,#compactView{font-size:12px;padding:0 9px}
+}
+@media(max-width:890px){
+ .displaybar{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:7px}
+ .columnTrigger{grid-row:1}.editionBox{grid-row:2;grid-column:1/-1;justify-self:start}
+ #compactView{grid-row:2;grid-column:2;justify-self:end}
+}
+@media(max-width:575px){
+ .displaybar{grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr)}
+ .columnTrigger{height:45px;padding:0 7px;gap:5px;font-size:12px}
+ .columnTrigger span:first-child{white-space:normal;line-height:1.15}
+ .fieldCount{padding:0 4px;font-size:11px}
+ .displayoptions button{height:30px}#compactView{height:35px}
+ #columnSearch{font-size:16px}.side{flex-wrap:wrap}
+}
+@media(max-width:460px){#displayLabel{display:none}.columnFoot{padding:8px 10px}.displaybar{gap:6px}#compactView{padding:0 7px}}
+@media(max-width:354px){#compactView svg{display:none}.columnTrigger{padding:0 4px;gap:4px}.fieldCount{padding:0 2px}.columnActions{gap:9px}}
+@media(max-height:420px){.columnTop{padding-top:6px}#columnTitle{margin-bottom:5px;font-size:14px}#columnSearch{height:28px}.columnActions button{height:29px}.columnFoot{padding-block:5px}}
 body{gap:11px}
 #rankbar{border-top:none;padding-top:0}
 #jump,#jumpExtra{font-size:12px;height:31px;padding:0 8px}
@@ -228,13 +282,9 @@ body{gap:11px}
 #jump{max-width:162px}
 #body td.orig,#body td.add{max-width:340px}
 #body td.sci{max-width:320px}
-body:not([data-edition=combined]) :is(#jumpExtra,.legend .extra),body[data-edition=original] .legend .changed{display:none}
 #head .bands .seqoutBand span{font-weight:630;font-size:12px;padding:0 7px}
 #head tr:not(.bands)>th:first-child{min-width:129px}
 #body td.orig[data-verification=confirmed]:after{content:none}
-@media(max-width:1170px){.displaybar{gap:8px}.displayoptions button{padding:0 9px;font-size:12px}#displayHint{font-size:11.5px}}
-@media(max-width:915px){#displayHint{display:none}.displaybar{gap:8px}.displayoptions{flex:auto}.displayoptions button{flex:auto;height:auto;min-height:34px;padding:4px 8px;white-space:normal;line-height:1.2}}
-@media(max-width:680px){.displaybar{gap:5px}.displayoptions{display:grid;grid-template-columns:1fr 1fr 1.45fr}.displayoptions button{font-size:11.8px;padding:5px 2px}.displaybar strong{width:100%}.side{flex-wrap:wrap}body{gap:10px}}
 </style></head>
 <body>
 <header><div class="meta">
@@ -243,15 +293,29 @@ body:not([data-edition=combined]) :is(#jumpExtra,.legend .extra),body[data-editi
 <label class="find"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" placeholder="Search species, strain, accession or keyword" aria-label="Search all run metadata" autocomplete="off"></label>
 <div class="action"><button id="about"><span>Explanations</span></button><button id="download" class="main" disabled><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10 2v11M5 8l5 5 5-5M3 13v4h14v-4"/></svg><span id="exportText">Export CSV</span></button></div>
 </header>
-<div class="displaybar">
-<strong id="displayLabel">Display</strong>
-<div class="displayoptions" role="group" aria-labelledby="displayLabel">
-<button disabled type="button" data-edition-choice="original" aria-pressed="false">SeqOut original values</button>
-<button disabled type="button" data-edition-choice="corrected" aria-pressed="false">SeqOut corrected values</button>
-<button disabled type="button" data-edition-choice="combined" aria-pressed="true">SeqOut corrected values + additional information</button>
+<div class="displaybar" role="group" aria-label="Table display">
+ <strong class="displayTitle">Columns</strong>
+ <button type="button" id="seqColumns" class="columnTrigger" aria-haspopup="dialog" aria-expanded="false" aria-controls="columnMenu" disabled><span>SeqOut</span><span class="fieldCount" id="seqCount"></span></button>
+ <button type="button" id="extraColumns" class="columnTrigger" aria-haspopup="dialog" aria-expanded="false" aria-controls="columnMenu" disabled><span>Additional information</span><span class="fieldCount" id="extraCount"></span></button>
+ <div class="editionBox">
+  <strong id="displayLabel">SeqOut values</strong>
+  <div class="displayoptions" role="group" aria-labelledby="displayLabel">
+   <button type="button" data-edition-choice="original" disabled aria-pressed="false" title="Show the values supplied by SeqOut">Original</button>
+   <button type="button" data-edition-choice="corrected" disabled aria-pressed="true" title="Show supported corrections and standardized labels">Corrected</button>
+  </div>
+ </div>
+ <button type="button" id="compactView" disabled title="Restore the default columns and keep the current filters and SeqOut values"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M7 3v14m6-14v14"/></svg>Compact view</button>
+ <span id="displayHint" aria-live="polite"></span>
 </div>
-<span id="displayHint" aria-live="polite"></span>
-</div>
+<section id="columnMenu" role="dialog" aria-labelledby="columnTitle" hidden>
+ <div class="columnTop">
+  <h2 id="columnTitle"></h2>
+  <input type="search" id="columnSearch" placeholder="Find a column" aria-label="Find a column" autocomplete="off">
+  <div class="columnActions"><button type="button" id="columnAll">Select all</button><button type="button" id="columnNone">Select none</button><span id="columnSummary" role="status"></span></div>
+ </div>
+ <div id="columnList"></div>
+ <div class="columnFoot"><span>Changes apply to the table and CSV</span><button type="button" id="columnDone" class="main">Done</button></div>
+</section>
 
 <section class="filters" aria-label="Filter runs">
 <div id="rankbar" role="group" aria-label="Filter by NCBI taxonomic rank"><strong>Taxonomy</strong></div>
@@ -319,10 +383,12 @@ body:not([data-edition=combined]) :is(#jumpExtra,.legend .extra),body[data-editi
 <dialog id="details"><div class="dhead"><h2 id="runTitle"></h2><button class="close" aria-label="Close">×</button></div><dl class="fields" id="fields"></dl></dialog>
 <dialog id="sources"><div class="dhead"><h2>Explanations</h2><button class="close" aria-label="Close">×</button></div>
 <div class="prose">
-<p>Each row is one sequencing run. Open a run ID to see details for the selected display. Hover over a filter label or a column heading to see its meaning. Select a heading to sort. Complete run and BioProject accessions match exactly.</p>
+<p>Each row is one sequencing run. Click a row for its full record, including hidden fields. Hover over a filter label or a column heading to see its meaning. Select a heading to sort. Complete run and BioProject accessions match exactly.</p>
 <h3>Display options and colors</h3>
-<p>Use <b>Display</b> to select a version. <b>SeqOut original values</b> shows the 54 fields as received, including blanks. <b>SeqOut corrected values</b> keeps those same fields, fills supported gaps and uses the standardized platform, model and library labels. <b>SeqOut corrected values + additional information</b> adds sample composition, papers, taxonomy, preparation evidence and other distinct attributes to the right.</p>
-<p>Use <b>Jump to columns</b> to reach any section. Switching versions keeps the same run selection. Filters use the audited classifications in every version. The default hides duplicate copies and ENA-only records. If you include the ENA supplement, only its run ID is available in the original view. Supplementary archive fields appear in blue in the corrected views.</p>
+<p>Choose columns from <b>SeqOut</b> (54 fields) and <b>Additional information</b> (88 fields). Search by name and check any combination. <b>Select all</b> and <b>Select none</b> apply to the entire open menu, even during a search. The selected columns appear in the table and CSV. Click a row to see the full record.</p>
+<p><b>Compact view</b> restores nine fields covering the run, organism, layout, platform, read and base counts, sample composition, strandedness and RNA enrichment. It keeps your filters and choice of SeqOut values.</p>
+<p><b>Original</b> shows the submitted SeqOut values, including blanks. <b>Corrected</b> is the default and applies supported corrections, fills and standardized labels. Switching leaves additional fields and filters unchanged. Filters always use audited classifications. <b>Jump to columns</b> moves to a visible section.</p>
+<p>Duplicate copies and ENA-only records are hidden by default. ENA-only runs have just a run ID in the original SeqOut columns. Their supplementary archive values appear in blue in the corrected view.</p>
 <dl class="checklist"><dt>Teal · Confirmed</dt><dd>The field agrees with a separately checked archive record or a linked article. This checks agreement between records. The experiment itself may still be mislabeled.</dd>
 <dt>Gray · Unconfirmed</dt><dd>The field was missing, lacked independent confirmation or had conflicting evidence. Gray alone does not mean the value is wrong.</dd>
 <dt>Amber · Corrected ↺</dt><dd>A correction or supported fill. Hover or focus for the original value and reason. Routine formatting and grouping of equivalent labels retain their verification color. A label change alone does not establish a source error. Choose the original view to see the source text.</dd></dl>
@@ -363,12 +429,12 @@ body:not([data-edition=combined]) :is(#jumpExtra,.legend .extra),body[data-editi
 <p><b>Reviewed library prep</b> uses the paper for the relevant run, sample or study arm. Choose <b>rRNA depleted</b> here to find matching reviewed runs. Prep clues from the archive or paper are less specific. A paper may describe several libraries. Selecting a paper clue clears the reviewed method and vice versa.</p>
 <h3>How do Platform and Instrument work?</h3>
 <p><b>Platform</b> is the standardized group used by the filters. <b>Instrument</b> lets you switch between families and individual models. A family selection includes all its models. Each model belongs to one family within a single platform. The platform count equals the sum of its model counts under the same filters.</p>
-<p>Platform and instrument model each appear once. The corrected displays use the same standardized labels as the filters. Select the original display to see the submitted labels. The combined display includes an <b>Instrument note</b> when a name differs or a model is uncertain. Evidence may come from a run protocol, a linked archive or a paper covering that library.</p>
+<p>Platform and instrument model each appear once. The corrected values use the same standardized labels as the filters. Select the original display to see the submitted labels. The <b>Additional information</b> menu includes an <b>Instrument note</b> when a name differs or a model is uncertain. Evidence may come from a run protocol, a linked archive or a paper covering that library.</p>
 <dl class="checklist">
 <dt>Illumina NovaSeq</dt><dd><a href="https://www.illumina.com/content/dam/illumina-marketing/documents/company/investor-relations/Q317_Illumina_Summary_of_PreparedRemarks.pdf#page=2" target="_blank" rel="noopener">Illumina canceled the NovaSeq 5000</a> before launch. The model is resolved to NovaSeq 6000 only when linked records support that change. Otherwise the family is retained with the model unspecified.</dd>
 <dt>ABI SOLiD</dt><dd>The 2, 3 and 4 series are followed by the <a href="https://documents.thermofisher.com/TFS-Assets%2FLSG%2Fbrochures%2F5500-discontinuance-letter.pdf" target="_blank" rel="noopener">5500 series</a>. The 5500 and 5500xl are model names. The 3 series includes 3.0 and 3 Plus. Generic or conflicting version labels remain unspecified unless a run-specific source identifies the version.</dd>
 <dt>MGISEQ</dt><dd>The <a href="https://github.com/enasequence/webin-xml/blob/master/src/main/resources/uk/ac/ebi/ena/sra/schema/SRA.common.xsd#L981-L985" target="_blank" rel="noopener">ENA model list</a> allows MGISEQ-2000RS under BGISEQ. For browsing, all explicit 2000RS models appear under MGISEQ, together with 2000 in the 2000 series. BGISEQ and DNBSEQ keep their own model groups. A BGISEQ-2000 label by itself does not establish MGISEQ-2000RS.</dd>
-<dt>Unspecified</dt><dd>A missing or conflicting version leaves the exact model unresolved. When the series is known, its name is retained. Select SeqOut original values to export the source fields.</dd>
+<dt>Unspecified</dt><dd>A missing or conflicting version leaves the exact model unresolved. When the series is known, its name is retained. Choose Original under SeqOut values to export the source fields.</dd>
 </dl>
 <details><summary>Column definitions</summary>
 <input type="search" id="lookup" placeholder="Find a column or term" aria-label="Search column definitions">
@@ -388,7 +454,7 @@ body:not([data-edition=combined]) :is(#jumpExtra,.legend .extra),body[data-editi
 <p><b>Libraries.</b> The table includes RNA-Seq, ssRNA-seq, miRNA-Seq and ncRNA-Seq, plus transcriptomic FL-cDNA and records with explicit RNA-seq descriptions filed under OTHER. The archive selection labels of retained runs remain available. A generic label such as cDNA cannot establish how the RNA was enriched. Archive prep signals use selection labels, ENA protocols, sample enrichment attributes and, where the ENA protocol is absent, SRA or DRA design descriptions. These are text clues. An explicit sample enrichment field takes priority. Oligo(dT) priming alone cannot prove separate bead selection. Extracting total RNA does not tell you what entered the library.</p>
 <p><b>Short reads.</b> Both single-end and paired-end runs were screened by platform, model and available depth. PacBio, Nanopore and capillary runs are excluded. The initial screen checked for unusually long reads by dividing bases by the archive count and expected ends, with a 500-base ceiling. The audit also checked NCBI spots where reported. These estimates are sensitive to mate counting. Legacy 454 runs also require reported lengths. A platform alone cannot guarantee compatibility with a particular pipeline.</p>
 <p><b>Depth.</b> Counts are in individual bases and reported reads. SRA spots have a separate column because a paired spot may contain two reads. The minimum depth filter uses billions of bases. Empty cells indicate missing values. Corrected views show a zero or negative placeholder as missing if the archive has no verified positive value. The original view preserves these placeholders.</p>
-<p><b>Search and export.</b> Use quotation marks for an exact phrase. Export CSV follows the active display and filters. Both SeqOut-only versions export 54 fields in their original order. The combined version appends distinct additional fields. Choose the original version for the source values. Text that could be interpreted as a spreadsheet formula is escaped.</p>
+<p><b>Search and export.</b> Use quotation marks for an exact phrase. Export CSV follows the active display and filters. Only selected columns are exported. To export just the 54 original SeqOut fields, choose Original, select all SeqOut columns and select none under Additional information. Text that could be interpreted as a spreadsheet formula is escaped.</p>
 </details></div></dialog>
 <div id="tooltip" role="tooltip" hidden></div>
 <noscript>Enable JavaScript to view this offline table.</noscript>
@@ -766,7 +832,7 @@ async function initChecks(){
  }
  if(patches.size!==Object.keys(loaded.corrections).length)throw Error('Correction key mismatch')
 }
-let edition='combined',baseColumns=[],extras=[],groups=[],joinedCols;
+let edition='corrected',baseColumns=[],extras=[],groups=[],joinedCols;
 const originalHelps=new Map();
 const supplemented={1:r=>v(filled11,r),2:r=>v(2,r),3:r=>catalogLabel(4,r),4:r=>catalogLabel(5,r),5:r=>catalogLabel(11,r),6:r=>v(3,r),7:r=>v(10,r),8:r=>v(63,r)==='ENA read_count'?v(6,r):null,9:r=>v(7,r),10:r=>v(8,r)||v(14,r),11:r=>v(12,r),12:r=>v(13,r),13:r=>v(20,r),14:r=>v(21,r),15:r=>v(18,r),16:r=>v(28,r),17:r=>v(23,r),18:r=>v(17,r),31:r=>v(19,r)};
 const canonical={2:2,3:4,4:5,5:11,6:3,7:10};
@@ -834,7 +900,7 @@ function resolved(c,r,version=edition,row=null){
  if(rawcol(c))return primary(field,r,raw,version);
  if(c===8||c===12||c===14||c===15||c===27){
   if(!raw)return null;
-  if([46,47,49].some(sc=>primary(rawIndex(sc),r,v(sc,r),version)===raw))return null;
+  if([46,47,49].some(sc=>primary(rawIndex(sc),r,v(sc,r),"corrected")===raw))return null;
   if(c===27&&v(12,r)===raw)return null
  }
  if(c===72||c===79)return pretty(c===72?'evidence':'compare',raw)||raw;
@@ -887,19 +953,21 @@ async function moreProof(){
 const rawGroups=()=>[['Run & sequencing',baseColumns.slice(0,13)],['Sample & experiment',baseColumns.slice(13,29)],['Study & publication',baseColumns.slice(29,44)],['Archive records',baseColumns.slice(44)]];
 function jumps(){
  const menu=el('jump');menu.replaceChildren(new Option('Jump to columns…',''));
- for(const [title,arr] of [...rawGroups(),...(mode===8?groups:[])]){
-  const opt=new Option(title,String(arr[0]));menu.add(opt)
+ for(const [title,arr] of [...rawGroups(),...groups]){
+  const first=arr.find(c=>selectedColumns.has(c));
+  if(first!==undefined)menu.add(new Option(title,String(first)))
  }
+ menu.disabled=menu.length<2
 }
 function jump(c){
  const th=el('head').querySelector('button[data-col="'+c+'"]')?.parentElement;
  const viewport=el('scroll'),first=el('head').querySelector('[scope=col]');
- if(th&&first)viewport.scrollLeft=c===0?0:Math.max(0,Math.round(th.getBoundingClientRect().left-viewport.getBoundingClientRect().left+viewport.scrollLeft-first.offsetWidth));
+ if(th&&first)viewport.scrollLeft=c===0?0:Math.max(0,Math.round(th.getBoundingClientRect().left-viewport.getBoundingClientRect().left+viewport.scrollLeft-(selectedColumns.has(0)?first.offsetWidth:0)));
  el('jump').selectedIndex=0
 }
 function setEdition(ver,initial=false){
- if(!['original','corrected','combined'].includes(ver))throw Error('Unknown display');
- const previous=edition;edition=ver;mode=ver==='combined'?8:1;
+ if(!['original','corrected'].includes(ver))throw Error('Unknown display');
+ const previous=edition;edition=ver;
  document.body.dataset.edition=edition;
  for(const b of document.querySelectorAll('[data-edition-choice]'))b.setAttribute('aria-pressed',String(b.dataset.editionChoice===ver));
  for(const c of baseColumns){
@@ -920,26 +988,163 @@ function setEdition(ver,initial=false){
   const hint=i in canonical?explain[canonical[i]]:changedHelp[i]||originalHelps.get(c);
   explain[c]=(ver==='original'?originalHelps.get(c):hint)+' SeqOut field “'+data.raw[data.idx[i]]+'”.';
  }
- el('exportText').textContent='Export CSV';
- el('download').title='Export '+views[mode].length+' columns in the selected display';
- el('displayHint').textContent=views[mode].length+' columns · CSV matches this view';
- jumps();
  if(initial)return;
  const sc=el('scroll'),sx=sc.scrollLeft,sy=sc.scrollTop;
- const backToStart=previous==='combined'&&mode!==8&&(el('head').querySelector('[data-col="61"]')?.getBoundingClientRect().left??Infinity)<sc.getBoundingClientRect().right;
- const lost=mode!==8&&!baseColumns.includes(order)&&order!==7;
- if(lost){order=7;dir=-1}
  if(rawViewFields.has(order)&&previous!==ver&&!rawRanks.has(sortKey(order))) {order=7;dir=-1}
- sortRows();paint();
- sc.scrollLeft=(lost||backToStart)?0:sx;sc.scrollTop=sy
+ sortRows();paint();sc.scrollLeft=sx;sc.scrollTop=sy
+}
+const selectedColumns=new Set();
+const menuColumns=el('columnMenu'),searchColumns=el('columnSearch'),checklist=el('columnList');
+let columnSource=null;
+const defaultColumns=()=>[...[0,1,2,6,8,9].map(i=>baseColumns[i]),61,strandColumn,enrichmentColumn];
+const columnGroups=source=>source==='seq'?rawGroups():groups;
+const columnFields=source=>source==='seq'?baseColumns:extras;
+const menuButton=source=>el(source+'Columns');
+const columnName=source=>source==='seq'?'SeqOut':'Additional information';
+function resetColumns(initial=false){
+ selectedColumns.clear();
+ for(const c of defaultColumns())selectedColumns.add(c);
+ updateColumns(initial,true)
+}
+function updateColumns(initial=false,reset=false){
+ const selected=c=>selectedColumns.has(c);
+ views[mode]=joinedCols.filter(selected);
+ for(const source of ['seq','extra']){
+  const pool=columnFields(source),count=pool.filter(selected).length;
+  el(source+'Count').textContent=count+' / '+pool.length;
+  menuButton(source).setAttribute('aria-label',columnName(source)+' columns, '+count+' of '+pool.length+' selected');
+  document.body.dataset[source==='seq'?'hasSeq':'hasExtra']=String(count>0);
+  if(source===columnSource)el('columnSummary').textContent=count+' of '+pool.length+' selected'
+ }
+ document.body.dataset.pin=String(selected(0));
+ el('displayHint').textContent=views[mode].length+' columns selected for the table and CSV.';
+ jumps();
+ if(initial)return;
+ const sc=el('scroll'),x=sc.scrollLeft,y=sc.scrollTop;
+ paint();sc.scrollLeft=reset?0:x;sc.scrollTop=y
+}
+function positionColumnMenu(){
+ if(!columnSource)return;
+ const r=menuButton(columnSource).getBoundingClientRect(),vv=window.visualViewport;
+ const w=vv?.width||innerWidth,h=vv?.height||innerHeight,x=vv?.offsetLeft||0,y=vv?.offsetTop||0;
+ const width=Math.min(Math.max(375,r.width),w-18);
+ const below=y+h-r.bottom-16,above=r.top-y-16,overlay=Math.max(below,above)<335;
+ const space=overlay?h-18:Math.max(below,above);
+ menuColumns.style.width=width+'px';
+ menuColumns.style.maxHeight=Math.min(530,Math.max(155,space))+'px';
+ menuColumns.style.left=Math.max(x+9,Math.min(r.left,x+w-width-9))+'px';
+ const top=overlay?y+(h-menuColumns.offsetHeight)/2:below>=above?r.bottom+6:r.top-menuColumns.offsetHeight-6;
+ menuColumns.style.top=Math.max(y+6,top)+'px'
+}
+function closeColumns(focus=false){
+ if(!columnSource)return;
+ const button=menuButton(columnSource);
+ columnSource=null;menuColumns.hidden=true;button.setAttribute('aria-expanded','false');
+ if(focus)button.focus({preventScroll:true})
+}
+function filterColumns(){
+ const words=searchColumns.value.toLowerCase().trim().split(/\s+/);
+ let total=0;
+ for(const section of checklist.querySelectorAll('section')){
+  let n=0;
+  for(const option of section.querySelectorAll('label')){
+   option.hidden=!words.every(word=>option.dataset.terms.includes(word));
+   if(!option.hidden)n++
+  }
+  section.hidden=n===0;total+=n
+ }
+ el('columnEmpty').hidden=total>0;checklist.scrollTop=0;positionColumnMenu()
+}
+function openColumns(source){
+ if(exporting)return;
+ if(columnSource===source){closeColumns(true);return}
+ closePicker();closeColumns();
+ columnSource=source;
+ menuButton(source).setAttribute('aria-expanded','true');
+ menuColumns.dataset.source=source;
+ el('columnTitle').textContent=columnName(source)+' columns';
+ const fields=columnFields(source);
+ el('columnSummary').textContent=fields.filter(c=>selectedColumns.has(c)).length+' of '+fields.length+' selected';
+ for(const action of ['All','None'])el('column'+action).title=(action==='All'?'Show':'Hide')+' all '+fields.length+' '+columnName(source)+' columns, including those outside this search';
+ searchColumns.value='';checklist.replaceChildren();
+ for(const [title,arr] of columnGroups(source)){
+  const section=mk('section');section.append(mk('h3',title));
+  for(const c of arr){
+   const line=mk('label'),box=mk('input');
+   box.type='checkbox';box.value=c;box.checked=selectedColumns.has(c);
+   line.title=explain[c]||heading(c);
+   line.dataset.terms=[heading(c),title,rawcol(c)?data.raw[data.idx[rawIndex(c)]]:''].join(' ').toLowerCase();
+   line.append(box,mk('span',heading(c)));section.append(line)
+  }
+  checklist.append(section)
+ }
+ const empty=mk('p','No matching columns. Try another term.');
+ empty.id='columnEmpty';empty.hidden=true;checklist.append(empty);
+ menuColumns.hidden=false;checklist.scrollTop=0;positionColumnMenu();
+ if(!matchMedia('(pointer: coarse)').matches)searchColumns.focus({preventScroll:true})
+}
+function changeGroup(all){
+ for(const c of columnFields(columnSource)){
+  if(all)selectedColumns.add(c);else selectedColumns.delete(c)
+ }
+ for(const input of checklist.querySelectorAll('input'))input.checked=all;
+ searchColumns.value='';filterColumns();updateColumns()
 }
 function bindEditions(){
- for(const b of document.querySelectorAll('[data-edition-choice]')){
-  b.disabled=false;b.onclick=()=>{closePicker();if(!exporting)setEdition(b.dataset.editionChoice)}
+ for(const button of document.querySelectorAll('[data-edition-choice]')){
+  button.disabled=false;button.onclick=()=>{
+   closePicker();closeColumns();
+   if(!exporting&&button.dataset.editionChoice!==edition)setEdition(button.dataset.editionChoice)
+  }
+ }
+ for(const source of ['seq','extra']){
+  const trigger=menuButton(source);
+  trigger.disabled=false;trigger.onclick=()=>openColumns(source);
+  trigger.onkeydown=e=>{if(e.key==='ArrowDown'){e.preventDefault();openColumns(source)}}
+ }
+ el('compactView').disabled=false;
+ el('compactView').onclick=()=>{closePicker();closeColumns();resetColumns()};
+ el('columnDone').onclick=()=>closeColumns(true);
+ el('columnAll').onclick=()=>changeGroup(true);
+ el('columnNone').onclick=()=>changeGroup(false);
+ checklist.onchange=e=>{
+  const box=e.target,c=Number(box.value);
+  if(box.checked)selectedColumns.add(c);else selectedColumns.delete(c);
+  updateColumns()
+ };
+ searchColumns.oninput=filterColumns;
+ for(const ev of ['focusin','pointerdown'])document.addEventListener(ev,e=>{
+  if(columnSource&&!menuColumns.contains(e.target)&&!menuButton(columnSource).contains(e.target))closeColumns()
+ });
+ document.addEventListener('keydown',e=>{
+  if(!columnSource||e.isComposing)return;
+  if(e.key==='Escape'){e.preventDefault();closeColumns(true);return}
+  if(!menuColumns.contains(e.target))return;
+  const items=Array.from(checklist.querySelectorAll('label:not([hidden]) input'));
+  if(e.key==='Tab'){
+   const stops=[searchColumns,el('columnAll'),el('columnNone'),items[0],el('columnDone')].filter(Boolean);
+   const i=stops.indexOf(checklist.contains(e.target)?items[0]:e.target);
+   e.preventDefault();stops[(i+stops.length+(e.shiftKey?-1:1))%stops.length].focus();return
+  }
+  if(!items.length||(e.target!==searchColumns&&!checklist.contains(e.target)))return;
+  if(e.key==='Enter'){
+   e.preventDefault();
+   if(e.target!==searchColumns)e.target.click();
+   else if(items.length===1){items[0].click();searchColumns.select()}
+   else items[0].focus()
+  }
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+   e.preventDefault();
+   const i=items.indexOf(e.target),next=e.key==='ArrowDown'?i+1:i<0?items.length-1:i-1;
+   (items[next]||searchColumns).focus()
+  }
+ });
+ for(const node of [window,window.visualViewport].filter(Boolean)){
+  node.addEventListener('resize',positionColumnMenu);node.addEventListener('scroll',positionColumnMenu)
  }
  el('jump').onchange=()=>{if(el('jump').value)jump(+el('jump').value)};
- el('jumpExtra').onclick=()=>jump(61);
- setEdition('combined',true)
+ el('jumpExtra').onclick=()=>jump(extras.find(c=>selectedColumns.has(c)));
+ resetColumns(true);setEdition('corrected',true)
 }
 const sortKey=c=>c+'-'+(edition==='original'?'before':'after');
 
@@ -1843,7 +2048,7 @@ async function details(r,locate=null){
   f.append(g)
  }
  for(const [i,[title,arr]] of rawGroups().entries())group((supp?'ENA':'SeqOut')+' · '+title,arr,i===0);
- if(edition==='combined'){
+ {
   for(const [title,arr]of groups)group('Additional information · '+title,arr,arr===groups[0][1]||title==='Duplicates'&&!!v(56,r));
   if(v(56,r)){
    const btn=mk('button','Compare matched runs');
@@ -1859,7 +2064,7 @@ async function details(r,locate=null){
 }
 const sizeBands=new ResizeObserver(()=>{
  const table=el('head'),first=table.querySelector('[scope=col]'),band=table.querySelector('.seqoutBand');
- if(!first||!band)return;
+ if(!first||!band||!selectedColumns.has(0))return;
  const width=first.getBoundingClientRect().width;
  table.style.setProperty('--pinWidth',width+'px');
  table.style.setProperty('--pinOffset',(width-band.getBoundingClientRect().width)+'px')
@@ -1992,7 +2197,12 @@ function head(){
  }
  sizeBands.disconnect();
  el('head').replaceChildren(sectionRow(views[mode]),tr);
- sizeBands.observe(tr.firstChild);sizeBands.observe(el('head').querySelector('.seqoutBand'))
+ const band=el('head').querySelector('.seqoutBand');
+ el('head').style.setProperty('--pinWidth','0px');
+ el('head').style.setProperty('--pinOffset','auto');
+ if(tr.firstChild&&band&&selectedColumns.has(0)){
+  sizeBands.observe(tr.firstChild);sizeBands.observe(band)
+ }
 }
 function sortRows(){
  if(rawViewFields.has(order)){
@@ -2021,13 +2231,19 @@ function paint(){
  el('tooltip').hidden=true;
  page=Math.max(0,Math.min(lastPage(),page));head();
  const start=page*per,end=Math.min(start+per,list.length),frag=document.createDocumentFragment();
- for(let j=start;j<end;j++){
+ const hasColumns=views[mode].length>0;
+ for(let j=start;hasColumns&&j<end;j++){
   const r=list[j],tr=mk('tr');
+  if(!selectedColumns.has(0)){
+   tr.tabIndex=0;tr.setAttribute('aria-label','Open details for '+v(0,r));
+   tr.onkeydown=e=>{if(e.target===tr&&e.key==='Enter')details(r)}
+  }
   tr.onclick=e=>{if(!e.target.closest('a'))details(r,e.target.closest('td')?.dataset.rawIndex)};
   for(const c of views[mode]){
    if(rawViewFields.has(c)){
     const cell=mk('td','…','empty');
-    cell.dataset.rawIndex=rawIndex(c);
+    if(rawcol(c))cell.dataset.rawIndex=rawIndex(c);
+    else if(tr.children.length&&rawcol(views[mode][tr.children.length-1]))cell.classList.add('divider');
     cell.classList.add(originalField(c,r)!=null?'orig':'add');
     cell.setAttribute('aria-busy','true');
     tr.append(cell);continue
@@ -2056,7 +2272,7 @@ function paint(){
    if(c===strandColumn)td.title=v(strandEvidence,r)||explain[strandColumn];
    if(c===4&&v(basisColumn,r))td.title+=' Archive label “other”. '+v(basisColumn,r);
    styleCell(td,c,r);
-   if(!rawcol(c)&&rawcol(views[mode][tr.children.length-1]))td.classList.add('divider');
+   if(tr.children.length&&!rawcol(c)&&rawcol(views[mode][tr.children.length-1]))td.classList.add('divider');
    if(c===37)td.classList.add('sci');
    if(c===0&&v(54,r)==='ENA supplement'){td.classList.add('ena');td.firstChild.title='Additional ENA run. No SeqOut record was available.'}
    if(c===pubCheck11)td.title=v(pubNote11,r);if(c===member11)td.title=x+(v(memberNote11,r)?' · '+v(memberNote11,r):'');if(c===assayColumn||c===11)td.title=v(assayWhy,r);
@@ -2066,8 +2282,13 @@ function paint(){
   frag.append(tr)
  }
  el('body').replaceChildren(frag);
- if(mode===1||mode===8)fillRawPage(rawEpoch,start,end);else el('body').removeAttribute('aria-busy');el('empty').hidden=list.length>0;
- if(!list.length){
+ if(hasColumns&&views[mode].some(c=>rawViewFields.has(c)))fillRawPage(rawEpoch,start,end);
+ else el('body').removeAttribute('aria-busy');
+ el('empty').hidden=hasColumns&&list.length>0;
+ if(!hasColumns){
+  const reset=mk('button','Restore compact view');reset.onclick=()=>resetColumns();
+  el('empty').replaceChildren(mk('p','No columns selected. Choose columns from either menu above.'),reset)
+ }else if(!list.length){
   const empty=el('empty'),query=el('q').value.trim().toUpperCase();
   const r=/^(?:[SDEC]RR)\d+$/.test(query)?all.find(i=>v(0,i)===query):null;
   empty.textContent='No runs match these filters. Change a filter or reset the table.';
@@ -2081,8 +2302,8 @@ function paint(){
  el('range').textContent=list.length?fmt(start+1)+'–'+fmt(end)+' of '+fmt(list.length)+' runs':'0 runs';
  el('prev').disabled=el('first').disabled=page===0;el('next').disabled=el('last').disabled=page===lastPage();
  el('page').value=page+1;el('pages').textContent='of '+fmt(lastPage()+1);
- el('page').disabled=!list.length;el('download').disabled=exporting||!list.length;
- el('download').title='Export all '+fmt(list.length)+' matching runs with all 153 fields'
+ el('page').disabled=!list.length;el('download').disabled=exporting||!list.length||!hasColumns;
+ el('download').title=hasColumns?'Export '+fmt(list.length)+' matching runs with '+views[mode].length+' selected columns':'Choose a column to enable export'
 }
 function searchRows(subset){
  const words=el('q').value.toLowerCase().match(/"[^"]+"|[^\s"]+/g)||[];
@@ -2138,12 +2359,13 @@ function csv(x){
 async function download(){
  if(exporting)return;
  if(timer)refresh();
- if(!list.length)return;
+ if(!list.length||!views[mode].length)return;
+ closeColumns();
  const version=edition,take=list.slice().sort((a,b)=>a-b),visible=views[mode].slice();
  const titles=visible.map(c=>rawcol(c)?data.raw[data.idx[rawIndex(c)]]:heading(c));
  const pieces=['\ufeff',titles.map(csv).join(',')+'\r\n'];
  exporting=true;el('download').disabled=true;
- const controls=document.querySelectorAll('[data-edition-choice]');
+ const controls=document.querySelectorAll('[data-edition-choice],#seqColumns,#extraColumns,#compactView');
  for(const btn of controls)btn.disabled=true;
  try{
   const enc=new TextEncoder();let i=0;
