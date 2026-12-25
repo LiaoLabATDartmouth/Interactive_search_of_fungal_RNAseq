@@ -6,32 +6,58 @@ The default view contains **153,109 SeqOut runs** across **18,321 studies**, inc
 
 **Unknown** indicates that the available evidence cannot establish a catalog assessment. Missing archive labels and instrument models retain **Unspecified**. Original SeqOut values are unchanged. The method review includes a table mapping previous field labels to their current names.
 
+## Where did the fungus come from before RNA extraction?
+
+**Fungal sample source** describes the final collection condition. Choose **Culture** if researchers grew the fungus in the lab before collecting it for RNA, even if they first isolated the strain from a host. For a single fungus grown separately, combine **Culture** with **Sample composition → One fungus grown in culture**. That gives 38,419 runs. Culture alone includes separately grown material combined later, co-cultures and records where the number of fungi is unclear.
+
+| Fungal sample source | Default runs | What it means |
+|---|---:|---|
+| Culture | 42,650 | The fungus was grown in the lab before sampling. This includes regrowth after isolation and cultures grown together or pooled later. |
+| Plant material | 2,810 | RNA came from plant material containing the fungus, such as an infected leaf. |
+| Host cells | 597 | Researchers sampled individual host cells or a preparation of host cells with the fungus. |
+| Wood | 317 | The sample came from wood colonized by the fungus. |
+| Animal tissue | 257 | RNA came from animal or human tissue containing the fungus, such as an infected lung. |
+| Spores | 223 | Researchers sampled spores or germinating spores. A final culture step was not established. |
+| Fruiting bodies | 176 | The sampled tissue came from a fungal fruiting structure. |
+| Fungal cells directly from host | 62 | Researchers collected fungal cells from a host or after host cell contact and used them for RNA without regrowing them. |
+| Intestinal contents | 37 | The sample was collected from the contents of the gut. |
+| Body fluid | 26 | Researchers used a fluid sample containing the fungus. |
+| Experimental habitat | 18 | Researchers collected material from a small experimental ecosystem. |
+| Fungal bladders | 1 | The sample came from the swollen, bladder-shaped structures of a fungus. |
+| Unknown | 105,935 | The record does not establish how the fungus was collected or whether it was grown again before RNA extraction. |
+
+An example is [GSE171092](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171092). The [human fluid sample](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5218594) is in the direct collection group. The same study also has [laboratory cultures](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA718309). Each run follows its own experimental group.
+
+In the previous catalog, 196 runs were described as fungal material recovered from a host. Of these, 62 have evidence of direct collection without regrowth. The other 134 have an unclear final condition. These remain searchable under **Fungal sample after host contact** in Sample composition. Select **Fungal cells directly from host** in Fungal sample source for the 62 direct collections. This filter does not guarantee freedom from host RNA.
+
+A source can be known even when sample composition is unknown. For example, a cell culture label does not establish which species grew together. Conversely, identifying a single fungus does not establish how it was collected. A host name alone cannot settle either question. The original SeqOut host field is unchanged.
+
 ## What was sequenced?
 
-Open **Sample composition**. Choose **One fungus grown in culture** to find separately grown cultures. Select **Host sample with fungus** for infected tissue, cells or fluids. If researchers separated fungal material from the host before RNA extraction, select **Fungus separated from host**.
+Open **Sample composition** to identify which material was analyzed together. Select **Host sample with fungus** for tissue, cells or fluid containing the fungus.
 
-Each choice has a short explanation. Select multiple sample types to see their combined results. Within the same menu, **From paper** limits the result to samples linked to a publication’s experimental group. **From sample record** uses a description submitted by the researcher to a sequencing database. **Unknown** means the available information cannot establish the sample material.
+Each choice has a short explanation. Select multiple sample types to see their combined results. Within the same menu, **From paper** limits the result to samples linked to a publication’s experimental group. **From sample record** uses a description submitted to a sequencing database. **Unknown** means the available information cannot establish the composition.
 
 | Sample composition | Default runs | What it means |
 |---|---:|---|
-| One fungus grown in culture | 31,704 | Researchers grew one fungus separately in the lab. This includes cultures of a single hybrid strain. |
+| One fungus grown in culture | 38,419 | Researchers grew one fungus separately in the lab. This includes cultures of a single hybrid strain. |
+| One fungus, unknown if cultured | 5,163 | Researchers identified one fungus in the sample. The available evidence does not establish a separate culture. |
 | Host sample with fungus | 3,824 | RNA came from tissue, fluid or cells of a plant, animal or person, and the sample included a fungus. |
 | Multiple fungal species or strains | 2,365 | Researchers combined two or more fungal species or strains in one sample. |
 | Several organisms, some unidentified | 1,700 | Several organisms were sampled together. The record does not identify all of them. |
 | Samples mixed in the lab | 1,471 | Researchers deliberately added cells or RNA, often as a reference for comparison. |
 | Fungus growing on wood | 314 | Researchers extracted RNA from wood where a fungus was growing. |
-| Fungus separated from host | 196 | Researchers collected the fungus from a host before extracting RNA. |
+| Fungal sample after host contact | 196 | Researchers collected fungal material after contact with a host. See Fungal sample source to check for direct collection or regrowth. |
 | Fungus grown with another organism | 121 | A fungus lived or grew with a partner such as a bacterium. The run may capture only one partner. |
-| One fungus, unknown if cultured | 11,878 | Researchers sampled one fungus. We could not verify whether they grew it in the lab. |
 | Unknown | 99,536 | The available information does not establish what was sampled. A species name alone is insufficient. |
 
-**Fungal species listed** counts the fungal species identified in the evidence. One species is listed for 144,069 runs, multiple species for 3,339 and the number is unknown for 5,701. Naming a fungus does not establish that it was sequenced alone. Open a run to see the experimental group, host or partner, and evidence. The classification describes reported material. No read-level purity check was performed.
+**Fungal species listed** counts the fungal species identified in the evidence. One species is listed for 144,069 runs, multiple species for 3,339 and the number is unknown for 5,701. Naming a fungus does not establish that it was sequenced alone. Open a run to see the experimental group, sample source and supporting evidence. The classification describes reported material. No read-level purity check was performed.
 
 [Download sample and library evidence](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Sample_evidence.zip) for every retained accession, the 54 full-length cDNA decisions and the cellular assessments. See Guide.md in the download for table definitions and limitations.
 
 ### Example of fungal RNA capture from mouse lung
 
-[Open SRR6503046 and its evidence](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-21&run=SRR6503046). Its filters are **Host sample with fungus**, **1 species** and **Mouse (Mus musculus)**. The [sample description](https://www.ncbi.nlm.nih.gov/biosample/SAMN08133245) and [published methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6127098/#Par10) identify infected mouse lung as the source of the RNA and *Aspergillus fumigatus* Af293 as the fungus studied. The submitted host field says Homo sapiens. The specimen description and methods identify the experimental host more precisely.
+[Open SRR6503046 and its evidence](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-22&run=SRR6503046). Its filters are **Host sample with fungus**, **1 species** and **Animal tissue**. The [sample description](https://www.ncbi.nlm.nih.gov/biosample/SAMN08133245) and [published methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6127098/#Par10) identify infected mouse lung as the source of the RNA and *Aspergillus fumigatus* Af293 as the fungus studied. The submitted host field says Homo sapiens. The specimen description and methods identify the experimental host more precisely.
 
 [SRR6503045](https://www.ncbi.nlm.nih.gov/sra/SRR6503045) and [SRR6503046](https://www.ncbi.nlm.nih.gov/sra/SRR6503046) share library IL100073468. Their combined 1,188,035,380 reads agree exactly with the sample group, replicate and total in [Supplementary Dataset 2, cells B1–B6](https://pmc-oa-opendata.s3.amazonaws.com/PMC6127098.1/41598_2018_31420_MOESM3_ESM.xlsx). This links the two runs to the fungal capture arm after poly(A) selection. The table reports 3,720,790 fungal alignments (0.31%) for the entire library. The run-specific percentage and the mouse fraction are unknown. The broad RNA enrichment filter retains the poly(A) step. Composition evidence records the additional capture.
 
@@ -46,7 +72,7 @@ Each choice has a short explanation. Select multiple sample types to see their c
 
 This update integrates 10,200 earlier run-level assessments. A further ten bulk runs were identified in the cDNA review. Another 28,529 runs had only indirect hints of bulk preparation and remain Unknown. Single-nucleus RNA-seq can be displayed when supported at run level. No such assignment was verified in this review. A study-wide label cannot establish which samples came from a particular arm.
 
-For example, [GSM3038582](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3038582) is from the [macrophage study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6453965/). Open [SRR6827228](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-21&run=SRR6827228) to see the host-cell assignment. The resolution audit identifies 42 cases where the submitted source label and the population-level methods disagree. The original values are preserved.
+For example, [GSM3038582](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3038582) is from the [macrophage study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6453965/). Open [SRR6827228](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-22&run=SRR6827228) to see the host-cell assignment. The resolution audit identifies 42 cases where the submitted source label and the population-level methods disagree. The original values are preserved.
 
 ## Full-length cDNA review
 
@@ -83,7 +109,7 @@ The December 24 review started with the two groups below. It retained the earlie
 
 ## Counting species
 
-**Taxonomy covers fungal lineages only.** All 3,194 original primary TaxIDs were checked against the December 24 NCBI fungal taxonomy. The only domain is Eukaryota and the only kingdom is Fungi. See **Host or partner** and the source records for other organisms.
+**Taxonomy covers fungal lineages only.** All 3,194 original primary TaxIDs were checked against the December 24 NCBI fungal taxonomy. The only domain is Eukaryota and the only kingdom is Fungi. See **Fungal sample source** for collection conditions. Organism associations are preserved in the evidence records.
 
 After the earlier 83 plant control exclusions, we set aside 48 further runs without established fungal input. The audit preserves these accessions and the reasons for exclusion.
 
@@ -156,7 +182,9 @@ The December 25 follow-up screened the **116,135** runs previously labeled Unkno
 
 ## Browse and export
 
-- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-21) in a recent desktop browser. The first load is about 76 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
+Every filter menu explains what its values mean. The same explanations appear on hover. Within one field, runs can match any selected option. Different fields apply together. The two preparation menus that describe alternative types of article evidence warn before one replaces the other.
+
+- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-22) in a recent desktop browser. The first load is about 76 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
 - Search by run, BioProject, species, strain or keyword. Multiple choices within one filter match any selected value. Different filters apply together. Taxonomic rank selections must match the same organism. See the [instrument reference](INSTRUMENTS.md) for standardized names.
 - **Cellular resolution** identifies the unit used to measure RNA. Open Run assay evidence for the sample-specific assessment.
 - **Reset filters** restores the default run filters and hides duplicate copies. It keeps your column choices. Clear **Record source** to include the 411 additional ENA runs. Clear **Duplicate runs** as well to see all 157,116 accessions. Ambiguous duplicate matches stay visible.
