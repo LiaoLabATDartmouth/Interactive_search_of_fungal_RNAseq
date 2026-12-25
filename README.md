@@ -2,23 +2,58 @@
 
 **[Open the live browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/)** · [Download for offline use](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html) · About 76 MiB · Last updated December 25, 2026
 
-The default view contains **153,189 SeqOut runs** across **18,323 studies**, including 102,985 paired-end and 50,204 single-end runs. This catalog covers short-read RNA sequencing associated with fungi, including single-cell, bulk and mixed samples. All primary TaxIDs fall under Fungi. Mixed runs stay in the catalog when they include a fungal source. Selecting a run opens its evidence, source links and archive fields.
+The default view contains **153,141 SeqOut runs** across **18,323 studies**, including 102,940 paired-end and 50,201 single-end runs. This catalog covers short-read RNA sequencing associated with fungi, including single-cell, bulk and mixed samples. All primary TaxIDs fall under Fungi. The evidence for a fungal contribution varies by sample. Selecting a run opens its evidence, source links and archive fields.
 
-## Which runs should I use?
+## Finding the right biological material
 
-For published evidence, choose **Paper supports single fungus** in **Composition paper check**. This returns **34,987 runs** in the default view. To include direct archive evidence, choose **Confirmed single fungus** in **Sample composition**. Select a run to see what supports its classification.
+For a fungal culture or specimen with support for one fungal source, choose **Single fungal source** under **Sample composition**. This gives 42,930 runs, including 34,924 supported by a paper and 8,006 supported by archive evidence. To restrict the result to the first group, select **Paper supports one fungal source** under **Composition paper check**.
 
-| Sample composition | Runs | Interpretation |
+Use these three filters together to answer different questions.
+
+- **Sample composition** identifies the sample material or experimental setting. Each run has one principal label. For an in vivo study, distinguish tissue, cells, fluid and recovered fungal material. When only the host setting is known, choose **Host association · input unclear**.
+- **Fungal species reported** counts the named fungi. One species is named for 144,101 runs, several for 3,339, and the species is unspecified for 5,701. One named species can occur in a library made from tissue containing host RNA.
+- **Host or partner** identifies a supported nonfungal participant. A host field can refer to the original isolate. It alone cannot establish which tissue was sequenced.
+
+Open a run to read **Composition evidence**. **Composition source** distinguishes a linked paper and sample, an archive record, a name alone, experimental context alone and unclear evidence. The review used programmatic checks of all 157,196 previous accessions, existing publication assessments and targeted new paper reviews. Some runs have no linked methods. These assignments describe reported inputs. They cannot establish read purity or exclude unreported organisms.
+
+### Example of fungal RNA capture from mouse lung
+
+[Open SRR6503046 and its evidence](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-19&run=SRR6503046). Its filters are **Fungus in animal tissue**, **One species named** and **Mouse (Mus musculus)**. The [sample description](https://www.ncbi.nlm.nih.gov/biosample/SAMN08133245) and [published methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6127098/#Par10) identify infected mouse lung as the source of the RNA and *Aspergillus fumigatus* Af293 as the fungus studied. The submitted host field says Homo sapiens. The specimen description and methods identify the experimental host more precisely.
+
+[SRR6503045](https://www.ncbi.nlm.nih.gov/sra/SRR6503045) and [SRR6503046](https://www.ncbi.nlm.nih.gov/sra/SRR6503046) share library IL100073468. Their combined 1,188,035,380 reads agree exactly with the sample group, replicate and total in [Supplementary Dataset 2, cells B1–B6](https://pmc-oa-opendata.s3.amazonaws.com/PMC6127098.1/41598_2018_31420_MOESM3_ESM.xlsx). This links the two runs to the fungal capture arm after poly(A) selection. The table reports 3,720,790 fungal alignments (0.31%) for the entire library. The run-specific percentage and the mouse fraction are unknown. The broad RNA enrichment filter retains the poly(A) step. Composition evidence records the additional capture.
+
+### What changed
+
+[Download the composition audit](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Composition_audit.zip) for all previous and current labels, exclusions, article evidence and the 41-run PRJNA421149 comparison. For 78 previously confirmed single-fungus runs the evidence indicated a biological spike-in (69) or co-culture or interaction (9). Fungal species assignments changed for 535 retained default-view runs. The original SeqOut fields are preserved.
+
+| Sample composition | Default runs | Interpretation |
 |---|---:|---|
-| Confirmed single fungus | 42,945 | The paper or a direct culture, cell or sample record supports one fungal source. |
-| Single fungus reported | 83,117 | The record names one fungus. Whether the library came from that fungus alone is unresolved. |
-| Mixed or genuinely uncertain | 27,127 | Includes documented mixtures, pooled strains, host samples and records with insufficient or conflicting evidence. |
-
-These labels describe the reported biological inputs. They do not establish sequence purity, exclude incidental contamination or confirm a particular library preparation. Some studies have specialized RNA assays. Check the assay and methods for your intended use.
+| Fungus listed · source unclear | 82,720 | One fungal name, with insufficient information about the specimen. |
+| Single fungal source | 42,930 | Culture, cells or specimen supported as one fungal source. |
+| Unclear | 10,364 | Insufficient or conflicting evidence about the sample. |
+| Host association · input unclear | 2,982 | A host setting is described. Which material was sequenced is unclear. |
+| Possible mixture | 2,832 | Evidence suggests a mixture but does not establish it. |
+| Fungus in plant material | 2,808 | Sample described as fungal material in a plant specimen. |
+| Multiple fungal species | 1,999 | Multiple named fungal species are indicated. |
+| Biological spike-in | 1,315 | A biological reference was deliberately added. |
+| Community sample | 894 | A community or environmental mixture is described. |
+| Mixed sample | 806 | A mixture is reported without enough detail for a more specific class. |
+| Co-culture or interaction | 767 | A partner is involved. Both organisms need not contribute reads. |
+| Fungal hybrid | 644 | A hybrid can be a single isolate with different parental lineages. |
+| Fungus with host cells | 597 | Host cells were part of the experimental sample. |
+| Multiple fungal strains | 363 | Several strains are reported, potentially within one species. |
+| Colonized substrate | 314 | Material associated with a substrate colonized by fungi. |
+| Fungus in animal tissue | 257 | An animal or human tissue specimen containing the reported fungus. |
+| Fungus recovered from host | 196 | Fungal material was separated or recovered after host association. |
+| Prepared host–fungus mixture | 156 | Host and fungal material deliberately combined. |
+| Host and fungal RNA | 97 | Both RNA sources are reported. |
+| Host-associated material | 42 | Host material indicated with limited specimen detail. |
+| Mixed fungal material | 32 | More than one fungal input indicated with limited identification. |
+| Animal fluid sample | 26 | An animal or human fluid specimen. |
 
 ## Publication audit
 
-The publication audit below is a **December 24 snapshot**. It includes 83 controls later excluded from the searchable catalog. The current counts appear above. The historical links and evidence are preserved for comparison.
+The publication audit below is a **December 24 snapshot**. The searchable catalog now excludes 131 controls from this snapshot. The current counts appear above. The historical links and evidence are preserved for comparison.
 
 [Download the six audit tables and guide](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Publication_audit.zip) to review candidate articles, run-to-paper links, individual evidence and the new assignments. The archive contains metadata and assessments. It does not include copies of the papers.
 
@@ -40,18 +75,38 @@ The December 24 review started with the two groups below. It retained the earlie
 
 ## Counting species
 
-**Taxonomy covers fungal lineages only.** The only domain is Eukaryota and the only kingdom is Fungi. All 3,194 original primary TaxIDs were checked against the December 24 NCBI fungal taxonomy. Older menus included 43 non-fungal partners in mixed samples. Among the default runs, 2,897 name such partners, including 89 with bacteria. The catalog retains these organisms in **Species evidence** and source records for context.
+**Taxonomy covers fungal lineages only.** All 3,194 original primary TaxIDs were checked against the December 24 NCBI fungal taxonomy. The only domain is Eukaryota and the only kingdom is Fungi. See **Host or partner** and the source records for other organisms.
 
-We excluded **83 plant controls** where fungal input was absent or could not be established. This includes 45 controls already flagged, 23 further likely host-only controls and 15 ambiguous mock controls. Labels and protocols distinguish controls from inoculated samples in the same project. The filter is based on records and cannot establish the contents of individual reads.
+After the earlier 83 plant control exclusions, we set aside 48 further runs without established fungal input. The audit preserves these accessions and the reasons for exclusion.
 
-- The **Species** filter includes 2,237 fungal species names in the default view. A run contributes once to each supported fungus and once to the total for any combination of filters. There are 2,813 runs with multiple identified fungi.
-- For 5,704 runs the fungal evidence supports no specific species count. Search by a broader rank or the archive name. **Species counted** lists the assigned fungi. The taxonomy columns retain the submitted lineage.
+- The archive identifies 12 mock plant samples in [PRJNA1279063](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1279063) and three uninfected silkworm samples in [PRJNA1273716](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1273716).
+- The [silkworm study](https://link.springer.com/article/10.1186/s12864-025-11762-z) and library groups support treating 27 runs as uninfected controls in PRJNA549766.
+- Sample titles and the [epithelial cell study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13309572/#Par60) identify six host-only controls in PRJNA1460316. The fungal treatment groups remain searchable.
+
+- The **Species** filter includes 2,237 fungal species names in the default view. A run contributes once to each supported fungus and once to the total for any combination of filters. There are 3,339 runs with multiple identified fungi.
+- For 5,701 runs the fungal evidence supports no specific species count. Search by a broader rank or the archive name. **Species counted** lists the assigned fungi. The taxonomy columns retain the submitted lineage.
 
 ## RNA enrichment
 
+The default view after the control review has the following counts. The review preserved the enrichment classification of every retained run.
+
+| RNA enrichment | Runs |
+|---|---:|
+| Poly(A) selection | 38,532 |
+| rRNA depletion | 8,663 |
+| Targeted fraction + rRNA depletion | 1,331 |
+| Targeted fraction or control | 1,139 |
+| Unenriched total RNA | 105 |
+| Poly(A) selection + rRNA depletion | 89 |
+| Unknown | 103,282 |
+
+### Previous enrichment audit (v18)
+
+The figures and downloadable audit below refer to the 153,189 runs before the 48 additional controls were set aside.
+
 The December 25 follow-up screened the **116,135** runs previously labeled Unknown in the default SeqOut view. We assigned **12,847** of them to existing categories. The original SeqOut fields and all previously assigned enrichment methods remain unchanged. Open a run and look under **Library preparation** for **Enrichment source** and **Enrichment evidence**.
 
-| RNA enrichment | Previous runs | Change | Current runs | Interpretation |
+| RNA enrichment | Previous runs | Change | Runs at v18 | Interpretation |
 |---|---:|---:|---:|---|
 | Poly(A) selection | 30,165 | +8,406 | 38,571 | Physical capture or purification of polyadenylated transcripts. |
 | rRNA depletion | 6,354 | +2,312 | 8,666 | Ribosomal RNA removed without another documented selection step. |
@@ -81,10 +136,10 @@ The December 25 follow-up screened the **116,135** runs previously labeled Unkno
 
 ## Browse and export
 
-- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-18) in a recent desktop browser. The first load is about 76 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
+- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-19) in a recent desktop browser. The first load is about 76 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
 - Search by run, BioProject, species, strain or keyword. Multiple choices within one filter match any selected value. Different filters apply together. Taxonomic rank selections must match the same organism. See the [instrument reference](INSTRUMENTS.md) for standardized names.
 - **Cellular resolution** indicates the 3,120 supported single-cell libraries and 1,000 documented bulk libraries. Unspecified means cellular resolution is unresolved. **Assay type**, **Strandedness** and **RNA enrichment** are separate attributes.
-- **Reset filters** restores the default run filters and hides duplicate copies. It keeps your column choices. Clear **Record source** to include the 411 additional ENA runs. Clear **Duplicate runs** as well to see all 157,196 accessions. Ambiguous duplicate matches stay visible.
+- **Reset filters** restores the default run filters and hides duplicate copies. It keeps your column choices. Clear **Record source** to include the 411 additional ENA runs. Clear **Duplicate runs** as well to see all 157,148 accessions. Ambiguous duplicate matches stay visible.
 
 ### Choose columns and SeqOut values
 
@@ -93,7 +148,7 @@ The browser opens in **Compact view** with nine columns. The two menus above Tax
 | Column menu | Available | Shown by default |
 |---|---:|---|
 | **SeqOut** | 54 | Run accession, scientific name, layout, platform, read count, base count |
-| **Additional information** | 88 | Sample composition, strandedness, RNA enrichment |
+| **Additional information** | 90 | Sample composition, strandedness, RNA enrichment |
 
 - Search either menu and check as many columns as you want. **Select all** and **Select none** apply to the entire open menu, even during a search. The counter shows selected and available columns.
 - Under **SeqOut values**, choose **Original** for the source values, including blanks, or **Corrected** (the default) for supported corrections, fills and standardized labels. This keeps your columns, additional information and run filters in place.
@@ -115,6 +170,6 @@ The browser opens in **Compact view** with nine columns. The two menus above Tax
 | SeqOut queried and bulk tables retrieved | December 23, 2026 Eastern time, corresponding to December 24 UTC |
 | Bulk retrieval window | December 24, 2026, 04:19–04:34 UTC |
 | Archive, taxonomy, duplicate and publication review snapshot | December 24, 2026 UTC |
-| Fungal membership and RNA enrichment review | December 25, 2026 Eastern time |
+| Fungal membership, sample composition and RNA enrichment reviews | December 25, 2026 Eastern time |
 
-The evidence audit covered all 160,226 candidate accessions, including the separate ENA supplement. The initial catalog screen omitted 2,947 records with unsupported assays, DNA experiments, synthetic inputs or insufficient fungal evidence. The December 25 review removed a further 83 controls, leaving 157,196 accessions before display filters. Refreshes should repeat the source, composition, article, duplicate and species audits before updating the counts.
+The evidence audit covered all 160,226 candidate accessions, including the separate ENA supplement. The initial catalog screen omitted 2,947 records with unsupported assays, DNA experiments, synthetic inputs or insufficient fungal evidence. The two December 25 reviews set aside a further 131 controls, leaving 157,148 accessions before display filters. Refreshes should repeat the source, composition, article, duplicate and species audits before updating the counts.
