@@ -8,26 +8,24 @@ The default view contains **153,109 SeqOut runs** across **18,321 studies**, inc
 
 ## Where did the fungus come from before RNA extraction?
 
-**Fungal sample source** describes the material collected for RNA extraction. **Culture** includes fungi grown alone and co-cultures, where different strains or species grow together. Combining separately grown material later can also yield a mixed sample. Use **Sample composition** to check how many fungal strains and species contributed. Selecting **Culture** and **Single species, single strain** gives 84,222 runs.
+**Fungal sample source** describes the material collected for RNA extraction. Each run has one label. Yeast cells harvested from a growing culture go under **Culture**. Spores collected separately from the same culture go under **Spores or fungal tissue**. Use **Sample composition** to check how many fungal species and strains contributed. Selecting **Culture** and **Single species, single strain** gives 84,222 runs.
 
 | Fungal sample source | Default runs | What it means |
 |---|---:|---|
-| Culture | 94,138 | RNA came from fungi grown in the lab, either alone or in a shared culture. |
+| Culture | 94,138 | RNA came from fungi grown alone or in a co-culture. Examples include yeast cells and mycelium. |
 | Host material with fungi | 4,608 | RNA came from a host sample containing fungi, such as a leaf, lung or body fluid. The host sample itself was processed. |
-| Spores or fungal tissue | 2,069 | RNA came from spores or fungal structures such as mushroom caps. These can be collected in the field or grown in culture. |
+| Spores or fungal tissue | 2,069 | RNA came from spores or fungal tissue, such as a mushroom cap, even if the fungus grew in culture. |
 | Environmental sample | 971 | RNA came from material in the environment or an experimental habitat, such as colonized wood or soil. |
 | Fungi recovered from host material | 80 | RNA came from fungal cells collected from host material or after contact with host cells, without further growth in culture. |
-| Unknown | 138,779 | The records do not indicate whether the cells were measured individually or together. |
+| Unknown | 51,243 | RNA came from a sample whose collection conditions could not be verified. |
 
-For host samples, the distinction is what went into the extraction. Researchers might process lung tissue containing fungi or first recover fungal cells from the lung. Either approach can yield host RNA.
+### Can spores or fungal tissue come from a culture?
 
-### Do spores and fungal tissue require culture?
-
-No. A [field study](https://journals.asm.org/doi/10.1128/msystems.00544-21) analyzed mushroom tissue collected in a woodlot. A [shiitake study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8026754/) used fruiting bodies produced in a cultivation trial. A [fission yeast study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7062879/) analyzed dormant spores, germinating spores and vegetative cells separately. The archive identifies 12 vegetative-cell runs in that study, now assigned to **Culture**. Its 72 spore runs retain the material label.
+Yes. Researchers can also collect them in the field. A [field study](https://journals.asm.org/doi/10.1128/msystems.00544-21) analyzed mushroom tissue collected in a woodlot. A [shiitake study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8026754/) used fruiting bodies produced in a cultivation trial. A [fission yeast study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7062879/) analyzed dormant spores, germinating spores and vegetative cells separately. The archive identifies 12 vegetative-cell runs in that study, now assigned to **Culture**. Its 72 spore runs retain the material label.
 
 The source review screened the archived records for all 2,081 previously listed spore and tissue runs in the default view and checked selected articles against the experimental groups. It did not cover every paper. Among the remaining 2,069 runs, cultivation is documented for 334, field collection for 70, and the growth setting was not established for 1,665. Field collection alone cannot establish whether a specimen grew wild. Use **Sample source evidence** for run-specific details.
 
-The filter keeps one label for each run. **Spores or fungal tissue** identifies the sampled material, even when a paper also documents cultivation. The **Culture** count therefore cannot measure every use of cultivation in the catalog. These checks cover the group previously labeled **Spores or fungal tissue**. The evidence download includes Source_review34.tsv, with one assessment per run, and Source_observations34.tsv, with individual source records. Both include the 84 additional runs outside the default view.
+A mushroom cap belongs under **Spores or fungal tissue** whether it grew in the lab or in the field. To find cultivated specimens in that category, check **Sample source evidence**. These checks cover the group previously labeled **Spores or fungal tissue**. The evidence download includes Source_review34.tsv, with one assessment per run, and Source_observations34.tsv, with individual source records. Both include the 84 additional runs outside the default view.
 
 An example is [GSE171092](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171092). The [human fluid sample](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5218594) is in the direct collection group. The same study also has [laboratory cultures](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA718309). Each run follows its own experimental group.
 
@@ -53,11 +51,11 @@ A source can be known even when sample composition is unknown. For example, a ce
 
 ### Paper and supplement review
 
-[Download the run-level review](./Composition_review_v40.zip) for **59,485 runs** with a linked publication that previously had only archive evidence or no usable composition evidence. Search **Review40.tsv** for a run accession. **Observations40.tsv** gives the relevant passage or table as a paraphrase, its location, the sample match and the limits of that match. The browser shows those notes in the run details.
+[Download the run-level review](./Composition_review_v40.zip) for **59,485 runs** with a linked publication that previously had only archive evidence or no evidence for the number of fungal species. Search **Review40.tsv** for a run accession. **Observations40.tsv** gives the relevant passage or table as a paraphrase, its location, the sample match and the limits of that match. The browser shows those notes in the run details.
 
 - Of 53,788 archive-only runs, 6,592 gained paper support. For 105 of them, the paper also clarified that the sample contained one strain. Six day-zero plant controls returned to Unverified because fungal input was uncertain.
 - Of 5,697 unverified runs, 932 gained paper support alone, 32 gained support from both sources and 32 gained archive evidence alone. This leaves 4,701 of the original group unverified.
-- The current default view contains 7,542 unverified runs. Of these, 4,707 have a publication link and 2,835 have no linked paper.
+- The current default view contains 7,542 unverified runs. We found no linked paper for 2,835 runs. For 230 runs, we found a paper but couldn’t locate the RNA-seq methods for that sample. For the other 4,477, the methods review left the fungal species count unclear.
 
 We used automated text searches to find relevant methods and tables. We then assessed specific sample groups for 8,257 runs and reviewed methods passages against strain IDs for 2,928 more. A matching strain can confirm the fungal background while the archive supplies the count per library. An accession used solely to link a run to a paper does not count as independent archive evidence. Files with incomplete text, inaccessible papers, citation mismatches and unreviewed matches are marked in the download. This review did not cover every full paper or supplement.
 
@@ -71,13 +69,13 @@ The review also flagged possible DNA assays, long reads and RNA controls. Those 
 - Of the previously classified default runs, **138** returned to Unverified. These include 114 with a hybrid designation, 15 host controls with uncertain fungal input and 9 nutrient-bag metatranscriptomes where a collection code had been treated as a strain ID. Another **3** changed from one strain to multiple species.
 - **8,532** remained unverified under the five categories. Open a run for the reason and use the audit files for traceable source records.
 
-For example, the [dual RNA-seq study](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1473721) distinguishes pure cultures and their interaction zone. The [mixed mycelium record](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-40&run=SRR38967828) has a single strain field, but the library and harvest identify both fungi. The pure cultures keep their original labels. A [hybrid line](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-40&run=SRR948556) has a different issue. Its parental species describe ancestry. Counting it as a mixture of two organisms would require separate evidence.
+For example, the [dual RNA-seq study](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1473721) distinguishes pure cultures and their interaction zone. The [mixed mycelium record](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-41&run=SRR38967828) has a single strain field, but the library and harvest identify both fungi. The pure cultures keep their original labels. A [hybrid line](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-41&run=SRR948556) has a different issue. Its parental species describe ancestry. Counting it as a mixture of two organisms would require separate evidence.
 
 ### Reasons recorded in version 31
 
 These counts describe the earlier release. The current filter incorporates the paper and supplement review above.
 
-| Main reason | No linked paper found | No usable methods for this sample | Methods checked, species count still unclear | Total |
+| Main reason | No linked paper found | Couldn’t find RNA-seq methods for this sample | Methods checked, fungal species count unclear | Total |
 |---|---:|---:|---:|---:|
 | No clear link from the study or organism label to all inputs in this library | 1,833 | 117 | 2,390 | 4,340 |
 | Fungal membership unclear in a community or sample | 871 | 131 | 634 | 1,636 |
@@ -88,7 +86,7 @@ These counts describe the earlier release. The current filter incorporates the p
 | Host control with unclear fungal input | 0 | 0 | 15 | 15 |
 | **Total** | **2,835** | **274** | **5,423** | **8,532** |
 
-The evidence review used automated field and text screening across the catalog and closer reading of selected sample records and publications. Some papers could not be linked or had no usable methods available for the sample. A methods screen can find a study without establishing which organisms contributed to a particular run. An archive name, a project-wide list of strains or a reference to a control may be insufficient. Unverified means the current evidence or the five categories do not settle the count. It does not establish that the information can never be recovered. A supported label describes the reported material, with no guarantee about read purity.
+The evidence review used automated field and text screening across the catalog and closer reading of selected sample records and publications. Sometimes we couldn’t find a linked paper or match its RNA-seq methods to the sample. A methods screen can find a study without establishing which organisms contributed to a particular run. An archive name, a project-wide list of strains or a reference to a control may be insufficient. Unverified means the current evidence or the five categories do not settle the count. It does not establish that the information can never be recovered. A supported label describes the reported material, with no guarantee about read purity.
 
 The [preceding review](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Composition_review_v30.zip?v=20261225-30) documents how the catalog reached 9,161 unverified default runs. New decisions preserve the earlier values and their sources.
 
@@ -111,16 +109,16 @@ For example, [GSE51809](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE51
 
 ### Previous review of species counts
 
-[Download the composition audit](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Composition_review_v28.zip?v=20261225-28) to inspect every run reviewed, the source evidence, inconclusive checks, and the assay flags. The December 25 follow-up reviewed all 30,550 runs previously labeled **Unknown number of fungal species** in the default view. Of those, 10,870 lacked a linked paper, 2,376 had citations without usable methods text in the earlier screen and 17,304 had methods available with the fungal inputs still undetermined.
+[Download the composition audit](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Composition_review_v28.zip?v=20261225-28) to inspect every run reviewed, the source evidence, inconclusive checks, and the assay flags. The December 25 follow-up reviewed all 30,550 runs previously labeled **Unknown number of fungal species** in the default view. Of those, 10,870 lacked a linked paper, 2,376 had a linked paper whose RNA-seq methods we couldn’t match to the sample in the earlier review and 17,304 had methods available with the fungal inputs still undetermined.
 
 That earlier review supported a more specific classification for **13,726 runs**. These included 10,231 with one strain, 80 with several strains of one species, 3,294 with one species and an uncertain strain count and 121 with several fungal species. The 16,824 then remaining included samples with incomplete metadata, ambiguous mixtures and interspecies hybrids. A hybrid can have two parental species while contributing just one cell line. An organism name alone cannot determine the sample composition.
 
 Archive checks included sample genotypes, growth and harvest descriptions, project designs and matched GEO records. Targeted paper checks for 8,030 default runs covered 256 publications, including inconclusive findings. These checks used matched passages from original methods, results or data availability statements. Broader automated text searches helped find possible mixtures. Screening alone cannot establish the biological inputs.
 
-- [SRR3721324](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-40&run=SRR3721324) is one of 16 libraries from a [Fusarium study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5082872/#sec003). Each population combined ten isolates. The wheat host adds no fungal species.
-- [SRR5295944](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-40&run=SRR5295944) belongs to a [two-species project](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE95479). The sample title identifies just the G1 line.
-- [SRR13554868](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-40&run=SRR13554868) represents a [hybrid yeast line](https://pmc.ncbi.nlm.nih.gov/articles/PMC8367379/). Its two parental species do not establish mixed RNA.
-- [ERR1530362](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-40&run=ERR1530362) belongs to a [barley study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8570322/) with both inoculated and control plants. All 324 accessions share one BioSample. The inspected records did not link individual libraries to those groups.
+- [SRR3721324](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-41&run=SRR3721324) is one of 16 libraries from a [Fusarium study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5082872/#sec003). Each population combined ten isolates. The wheat host adds no fungal species.
+- [SRR5295944](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-41&run=SRR5295944) belongs to a [two-species project](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE95479). The sample title identifies just the G1 line.
+- [SRR13554868](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-41&run=SRR13554868) represents a [hybrid yeast line](https://pmc.ncbi.nlm.nih.gov/articles/PMC8367379/). Its two parental species do not establish mixed RNA.
+- [ERR1530362](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-41&run=ERR1530362) belongs to a [barley study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8570322/) with both inoculated and control plants. All 324 accessions share one BioSample. The inspected records did not link individual libraries to those groups.
 
 **Assay review pending.** The methods linked to 193 default runs across four projects describe DNA marker sequencing. Some studies include multiple assays. The composition review retained these records as uncertain and marked their evidence for follow-up. See Assay_flags.tsv in the audit. No original SeqOut values or run eligibility were changed.
 
@@ -128,11 +126,11 @@ Archive checks included sample genotypes, growth and harvest descriptions, proje
 
 The preceding December 25 review covered both uncertainty categories. Of the 47,281 default runs checked, 14,615 moved to a more specific category. Each run counts once. Of 6,436 runs with one species already supported, 4,320 had evidence of one strain. Of 40,845 with the number of species unknown, 10,098 had evidence of one strain, 77 had evidence of one species with strain count still open and 120 had evidence of multiple fungal species.
 
-In the [yeast aging study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12993945/), the authors analyzed different yeast lines in separate samples. The archive used the **cell line** field. The [bulk series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318874) has 18 runs and the [single-cell series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318875) has 11. Together they represent 25 GEO samples and five yeast lines. The default view shows 23 of these runs. Check **Include duplicate copies and ENA-only runs** below the table to include the six bulk records that have matches in another series. All 29 runs are **Single species, single strain**. Each sample has one line identifier. The shared S288C background alone would be insufficient. [Inspect a single-cell run](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-40&run=SRR37174619).
+In the [yeast aging study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12993945/), the authors analyzed different yeast lines in separate samples. The archive used the **cell line** field. The [bulk series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318874) has 18 runs and the [single-cell series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318875) has 11. Together they represent 25 GEO samples and five yeast lines. The default view shows 23 of these runs. Check **Include duplicate copies and ENA-only runs** below the table to include the six bulk records that have matches in another series. All 29 runs are **Single species, single strain**. Each sample has one line identifier. The shared S288C background alone would be insufficient. [Inspect a single-cell run](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-41&run=SRR37174619).
 
 The distinction matters for field specimens. A [wheat rust study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5730935/) describes a predominant genotype in its European 2014 analysis. Other strains can still contribute RNA. For these samples one species can be supported while strain count stays open.
 
-The review combined automated screening with closer review of matched studies and sample records. Saved methods could be screened for 28,719 of the 47,281 default runs. Another 14,264 had no linked paper and 4,298 lacked usable methods text in the saved screen. Separate targeted reviews covered 7,698 default runs across 96 publications in the full catalog. An article match alone never establishes composition. Retractions are excluded from decisions. Fungal cells or extracted fungal RNA added to a sample count as biological inputs. Synthetic reference transcripts do not add a fungal species.
+The review combined automated screening with closer review of matched studies and sample records. Saved methods could be screened for 28,719 of the 47,281 default runs. Another 14,264 had no linked paper and 4,298 had no sample-specific RNA-seq methods in the material we could review. Separate targeted reviews covered 7,698 default runs across 96 publications in the full catalog. An article match alone never establishes composition. Retractions are excluded from decisions. Fungal cells or extracted fungal RNA added to a sample count as biological inputs. Synthetic reference transcripts do not add a fungal species.
 
 ### Filter by composition evidence
 
@@ -151,7 +149,7 @@ The default view includes **107,091** runs with a paper link. We used a paper to
 - **From archive only** — We used only the sample, experiment or library record in the sequencing archive.
 - **From paper only** — We used only the paper’s description of this sample or its experimental group.
 - **Both sources** — We used the archive and the paper. If they give conflicting information about the same sample, we flag it in the run details.
-- **None** — We couldn’t confirm how many fungal species were in the sample.
+- **None** — We couldn’t determine the number of fungal species from either source.
 
 For example, the paper may name the fungal species and the archive may record the strain. That counts as **Both sources**. We flag a conflict only when the records give incompatible accounts of the same sample. A different sequencing platform or an observation about another experimental group doesn’t count as a conflict about sample composition. We found **no confirmed sample composition conflicts** in this release.
 
@@ -169,7 +167,7 @@ Use **Sample composition** to find single or mixed samples. Use **Taxonomy → S
 
 ### Example of fungal RNA capture from mouse lung
 
-[Open SRR6503046 and its evidence](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-40&run=SRR6503046). Its filters are **Single species, single strain**, **1 species** and **Host material with fungi**. The [sample description](https://www.ncbi.nlm.nih.gov/biosample/SAMN08133245) and [published methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6127098/#Par10) identify infected mouse lung as the source of the RNA and *Aspergillus fumigatus* Af293 as the fungus studied. The submitted host field says Homo sapiens. The specimen description and methods identify the experimental host more precisely.
+[Open SRR6503046 and its evidence](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-41&run=SRR6503046). Its filters are **Single species, single strain**, **1 species** and **Host material with fungi**. The [sample description](https://www.ncbi.nlm.nih.gov/biosample/SAMN08133245) and [published methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6127098/#Par10) identify infected mouse lung as the source of the RNA and *Aspergillus fumigatus* Af293 as the fungus studied. The submitted host field says Homo sapiens. The specimen description and methods identify the experimental host more precisely.
 
 [SRR6503045](https://www.ncbi.nlm.nih.gov/sra/SRR6503045) and [SRR6503046](https://www.ncbi.nlm.nih.gov/sra/SRR6503046) share library IL100073468. Their combined 1,188,035,380 reads agree exactly with the sample group, replicate and total in [Supplementary Dataset 2, cells B1–B6](https://pmc-oa-opendata.s3.amazonaws.com/PMC6127098.1/41598_2018_31420_MOESM3_ESM.xlsx). This links the two runs to the fungal capture arm after poly(A) selection. The table reports 3,720,790 fungal alignments (0.31%) for the entire library. The run-specific percentage and the mouse fraction are unknown. The broad RNA enrichment filter retains the poly(A) step. Composition evidence records the additional capture.
 
@@ -192,11 +190,11 @@ The [archive strategy](https://www.ddbj.nig.ac.jp/dra/metadata-e.html) describes
 | Bulk RNA-seq | 10,952 | RNA from many cells is measured together, giving one combined profile. |
 | Single-cell RNA-seq | 3,127 | RNA is measured separately for each cell, such as a yeast cell. |
 | Single host cell RNA-seq | 251 | Each profile represents one host cell, which may contain several fungal cells. |
-| Unknown | 138,779 | Insufficient evidence to assign a measurement unit |
+| Unknown | 138,779 | We couldn’t determine whether the cells were measured individually or together. |
 
 This update integrates 10,200 earlier run-level assessments. A further ten bulk runs were identified in the cDNA review. Another 28,529 runs had only indirect hints of bulk preparation and remain Unknown. Single-nucleus RNA-seq can be displayed when supported at run level. No such assignment was verified in this review. A study-wide label cannot establish which samples came from a particular arm.
 
-For example, [GSM3038582](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3038582) is from the [macrophage study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6453965/). Open [SRR6827228](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-40&run=SRR6827228) to see the host-cell assignment. The resolution audit identifies 42 cases where the submitted source label and the population-level methods disagree. The original values are preserved.
+For example, [GSM3038582](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3038582) is from the [macrophage study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6453965/). Open [SRR6827228](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-41&run=SRR6827228) to see the host-cell assignment. The resolution audit identifies 42 cases where the submitted source label and the population-level methods disagree. The original values are preserved.
 
 ## Full-length cDNA review
 
@@ -308,7 +306,7 @@ The December 25 follow-up screened the **116,135** runs previously labeled Unkno
 
 Each filter option has a short explanation below its name. Taxonomy choices show broader groups from the recorded fungal lineage. Hover over a filter name to see what that field measures. Within one field, runs can match any selected option. Different fields apply together. The two preparation menus that describe alternative types of article evidence warn before one replaces the other.
 
-- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-40) in a recent desktop browser. The first load is about 78 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
+- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-41) in a recent desktop browser. The first load is about 78 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
 - Search by run, BioProject, species, strain or keyword. Multiple choices within one filter match any selected value. Different filters apply together. Taxonomic rank selections must match the same organism. See the [instrument reference](INSTRUMENTS.md) for standardized names.
 - **Cellular resolution** indicates whether RNA was measured for individual cells or groups of cells.
 - **Reset filters** clears your search and restores the default 153,109 SeqOut runs. Your column choices stay in place. Check **Include duplicate copies and ENA-only runs** below the table to include all 157,116 accessions. Enter an exact run accession in the search box to see it even if normally hidden. Other active filters still apply.
