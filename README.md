@@ -31,7 +31,13 @@ A source can be known even when sample composition is unknown. For example, a ce
 
 Open **Sample composition** to identify which material was analyzed together. Select **Host sample with fungus** for tissue, cells or fluid containing the fungus.
 
-Each choice has a short explanation. Select multiple sample types to see their combined results. Within the same menu, **From paper** limits the result to samples linked to a publication’s experimental group. **From sample record** uses a description submitted to a sequencing database. **Unknown** means the available information cannot establish the composition.
+### Filter by composition evidence
+
+Composition evidence is a separate filter. In the table, the **Paper** badge appears when a publication supports the material or group assigned to that run. **Archive** appears when a submitted sample, experiment or library record contributes evidence. A sample can carry both badges. A typical example is a paper that identifies one fungus and a submission that describes its culture. A citation, species name or culture alone cannot establish that one fungus was sequenced separately.
+
+Choose **From paper** or **From archive** to include all runs with that source. Choosing both options returns their union. Use **Both sources** to require both badges. A run counts once in the results. In the default view, 39,517 runs have paper evidence, 28,166 have archive evidence and 14,092 have both. Another 99,518 have unknown composition. An absence of evidence for a source can reflect gaps in the saved assessments.
+
+A **Conflict** badge requires incompatible descriptions of the same sampled material. The review of 348 possible mismatches found no substantiated conflict in the saved composition evidence. As with other filters, a zero-count option stays hidden. Differences about a host name, archive assay code, earlier stage or degree of detail do not automatically imply a disagreement about composition. The review did not re-read every publication.
 
 | Sample composition | Default runs | What it means |
 |---|---:|---|
@@ -48,11 +54,11 @@ Each choice has a short explanation. Select multiple sample types to see their c
 
 **Fungal species listed** counts the fungal species identified in the evidence. One species is listed for 144,069 runs, multiple species for 3,339 and the number is unknown for 5,701. Naming a fungus does not establish that it was sequenced alone. Open a run to see the experimental group, sample source and supporting evidence. The classification describes reported material. No read-level purity check was performed.
 
-[Download sample and library evidence](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Sample_evidence.zip) for every retained accession, the 54 full-length cDNA decisions and the cellular assessments. See Guide.md in the download for table definitions and limitations.
+[Download sample and library evidence](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Sample_evidence.zip) for every retained accession, the 54 full-length cDNA decisions and the cellular assessments. Composition_support.tsv documents each contributing source. See Guide.md for definitions and limitations.
 
 ### Example of fungal RNA capture from mouse lung
 
-[Open SRR6503046 and its evidence](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-24&run=SRR6503046). Its filters are **Host sample with fungus**, **1 species** and **Host tissue, cells or fluid**. The [sample description](https://www.ncbi.nlm.nih.gov/biosample/SAMN08133245) and [published methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6127098/#Par10) identify infected mouse lung as the source of the RNA and *Aspergillus fumigatus* Af293 as the fungus studied. The submitted host field says Homo sapiens. The specimen description and methods identify the experimental host more precisely.
+[Open SRR6503046 and its evidence](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-25&run=SRR6503046). Its filters are **Host sample with fungus**, **1 species** and **Host tissue, cells or fluid**. The [sample description](https://www.ncbi.nlm.nih.gov/biosample/SAMN08133245) and [published methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6127098/#Par10) identify infected mouse lung as the source of the RNA and *Aspergillus fumigatus* Af293 as the fungus studied. The submitted host field says Homo sapiens. The specimen description and methods identify the experimental host more precisely.
 
 [SRR6503045](https://www.ncbi.nlm.nih.gov/sra/SRR6503045) and [SRR6503046](https://www.ncbi.nlm.nih.gov/sra/SRR6503046) share library IL100073468. Their combined 1,188,035,380 reads agree exactly with the sample group, replicate and total in [Supplementary Dataset 2, cells B1–B6](https://pmc-oa-opendata.s3.amazonaws.com/PMC6127098.1/41598_2018_31420_MOESM3_ESM.xlsx). This links the two runs to the fungal capture arm after poly(A) selection. The table reports 3,720,790 fungal alignments (0.31%) for the entire library. The run-specific percentage and the mouse fraction are unknown. The broad RNA enrichment filter retains the poly(A) step. Composition evidence records the additional capture.
 
@@ -67,7 +73,7 @@ Each choice has a short explanation. Select multiple sample types to see their c
 
 This update integrates 10,200 earlier run-level assessments. A further ten bulk runs were identified in the cDNA review. Another 28,529 runs had only indirect hints of bulk preparation and remain Unknown. Single-nucleus RNA-seq can be displayed when supported at run level. No such assignment was verified in this review. A study-wide label cannot establish which samples came from a particular arm.
 
-For example, [GSM3038582](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3038582) is from the [macrophage study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6453965/). Open [SRR6827228](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-24&run=SRR6827228) to see the host-cell assignment. The resolution audit identifies 42 cases where the submitted source label and the population-level methods disagree. The original values are preserved.
+For example, [GSM3038582](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3038582) is from the [macrophage study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6453965/). Open [SRR6827228](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-25&run=SRR6827228) to see the host-cell assignment. The resolution audit identifies 42 cases where the submitted source label and the population-level methods disagree. The original values are preserved.
 
 ## Full-length cDNA review
 
@@ -179,7 +185,7 @@ The December 25 follow-up screened the **116,135** runs previously labeled Unkno
 
 Each filter option has a short explanation below its name. Taxonomy choices show broader groups from the recorded fungal lineage. Hover over a filter name to see what that field measures. Within one field, runs can match any selected option. Different fields apply together. The two preparation menus that describe alternative types of article evidence warn before one replaces the other.
 
-- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-24) in a recent desktop browser. The first load is about 77 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
+- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-25) in a recent desktop browser. The first load is about 77 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
 - Search by run, BioProject, species, strain or keyword. Multiple choices within one filter match any selected value. Different filters apply together. Taxonomic rank selections must match the same organism. See the [instrument reference](INSTRUMENTS.md) for standardized names.
 - **Cellular resolution** identifies the unit used to measure RNA. Open Run assay evidence for the sample-specific assessment.
 - **Reset filters** restores the default run filters and hides duplicate copies. It keeps your column choices. Clear **Record source** to include the 411 additional ENA runs. Clear **Duplicate runs** as well to see all 157,116 accessions. Ambiguous duplicate matches stay visible.
