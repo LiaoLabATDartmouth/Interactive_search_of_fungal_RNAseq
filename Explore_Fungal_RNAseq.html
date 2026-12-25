@@ -38,12 +38,18 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 .action{justify-self:end}.subtitle{margin-top:3px}.find{position:relative;display:block;min-width:0}
 .find svg{width:18px;position:absolute;top:12px;left:13px;color:var(--quiet)}
 .find input{height:42px;width:100%;padding:0 12px 0 40px;font-size:15px;border-radius:10px}
+body{--filter-label-size:12px;--filter-control-size:13px}
+@media(max-width:1430px){body{--filter-control-size:12.5px}}
+@media(min-width:971px) and (max-width:1120px){body{--filter-control-size:12px}}
+@media(max-width:759px){body{--filter-label-size:11.5px;--filter-control-size:12px}}
+@media(max-width:575px){body{--filter-label-size:11px}}
+@media(max-width:375px){body{--filter-control-size:11.5px}}
 .filters{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:end;gap:11px 12px}
 .filters label{display:grid;min-width:0;gap:5px;grid-template-columns:minmax(0,1fr)}
-.filters label>span:first-child{width:fit-content;font-size:12px;font-weight:590;color:#345454;cursor:help}
+.filters label>span:first-child{width:fit-content;font-size:var(--filter-label-size);font-weight:590;color:#345454;cursor:help}
 .filters label.publication>span:first-child{color:#59427f}
 
-.choice,#min,#reset{height:35px;width:100%;font-size:13px}
+.choice,#min,#reset{height:35px;width:100%;font-size:var(--filter-control-size)}
 .choice{min-width:0;justify-content:flex-start;padding:0;position:relative}
 .choice[aria-expanded="true"]{outline:2px solid #27857b;outline-offset:1px}
 .choice .current{width:100%;padding:0 9px 0 10px;display:flex;align-items:center;gap:6px;font-weight:400;letter-spacing:-.01em}
@@ -68,13 +74,13 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 .definitions dt{font-weight:620;color:#183a37}.prose kbd{font:inherit;font-weight:600}
 .helper{font-size:12px;color:var(--quiet)}
 .side .hint{font-size:12px}
-@media(max-width:1430px){.filters{gap:10px 9px}.choice .current{padding:0 7px 0 8px;font-size:12.5px;gap:4px}.current>span+span{font-size:11px}.choice .current::after{margin-left:3px}}
+@media(max-width:1430px){.filters{gap:10px 9px}.choice .current{padding:0 7px 0 8px;gap:4px}.current>span+span{font-size:11px}.choice .current::after{margin-left:3px}}
 @media(max-width:1290px){.side .hint{display:none}body{padding-top:14px;gap:12px;min-height:752px}}
 @media(max-width:970px){.filters{grid-template-columns:repeat(3,minmax(0,1fr))}body{min-height:845px}.row{flex-wrap:wrap;gap:6px}.count{width:100%}.legend{margin:0}header{grid-template-columns:auto auto;gap:10px}.find{grid-column:1/-1;grid-row:2}.find input{height:36px}.find svg{top:9px}}
-@media(max-width:759px){body{padding:13px;gap:12px;min-height:980px}.filters{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 7px}.filters label>span:first-child{font-size:11.5px}.choice .current{font-size:12px}.action>button{height:34px}#total span{white-space:nowrap}}
+@media(max-width:759px){body{padding:13px;gap:12px;min-height:980px}.filters{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 7px}.action>button{height:34px}#total span{white-space:nowrap}}
 @media(max-width:575px){body{padding:12px 10px;min-height:1100px;height:auto;gap:11px}.filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 7px}.card{height:74dvh;min-height:470px;flex:none}.view{overscroll-behavior-y:auto}.action{gap:6px}.action>button{padding:0 8px;font-size:12px}.action #download svg{display:none}h1{font-size:20px}.subtitle{font-size:11px}.prose{padding:4px 15px 18px}.prose .checklist{grid-template-columns:1fr;gap:2px}.checklist dd{margin-bottom:7px}#groupbar{gap:5px;flex-wrap:wrap}.legend,.side{font-size:11px}.row{gap:6px;padding:8px}.count{font-size:12px}.count span.dim{font-size:12px}#viewMode{max-width:145px}#reset{padding:0 6px}.choice .current{padding-left:7px}#min{font-size:14px}}
-@media(max-width:375px){body{padding:9px 6px}.action>button{padding:0 5px;font-size:11px}.count .dim{font-size:11px}.filters label>span:first-child{font-size:11px}.choice .current{font-size:11.5px;gap:3px}.current>span+span{font-size:10px}h1{font-size:18px}.subtitle{font-size:10px}.legend{font-size:10px;gap:4px}#viewMode{max-width:121px}}
-@media(max-width:575px){.find input{font-size:14px}.filters label>span:first-child{font-size:11px}}
+@media(max-width:375px){body{padding:9px 6px}.action>button{padding:0 5px;font-size:11px}.count .dim{font-size:11px}.choice .current{gap:3px}.current>span+span{font-size:10px}h1{font-size:18px}.subtitle{font-size:10px}.legend{font-size:10px;gap:4px}#viewMode{max-width:121px}}
+@media(max-width:575px){.find input{font-size:14px}}
 #picker{--accent:#00665e;--tint:#e5f4ef;position:fixed;z-index:80;display:flex;flex-direction:column;min-height:0;background:white;color:var(--ink);box-shadow:0 7px 35px #0c342929,0 2px 6px #1c443314;border:1px solid #bacfc9;border-radius:12px;overflow:hidden;text-align:left;font-size:13px;overscroll-behavior:contain}
 #picker.paperPick{--accent:#654a8e;--tint:#f0eafb;border-color:#d2c4e7}
 #picker.floating{box-shadow:0 8px 40px #123c3240,0 0 0 300vmax #18372f38}
@@ -109,10 +115,10 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 
 .pickitem small.aka{display:block;font-size:11.5px;line-height:1.45;font-weight:400;color:#546c6b}
 #rankbar{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 5px;border-block:1px solid var(--line);padding:9px 0}
-#rankbar strong{font-size:12px;color:#264b46;padding:0 6px 0 1px}
+#rankbar strong{font-size:var(--filter-label-size);font-weight:590;color:#345454;padding:0 6px 0 1px}
 #rankbar label.rank{display:block;max-width:100%}
 #rankbar .rank>span:first-child{display:none}
-#rankbar .choice{width:auto;max-width:min(295px,87vw);height:27px;border-color:#d0dfd9;font-size:12px;background:white}
+#rankbar .choice{width:auto;max-width:min(295px,87vw);height:27px;border-color:#d0dfd9;background:white}
 #rankbar .choice .current{padding:0 8px;gap:3px}
 #rankbar .current::after{height:4px;width:4px;border-width:0 1px 1px 0}
 #rankbar .choice:hover{background:#e6f2ed}
@@ -123,7 +129,7 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 #rankbar .morecount{background:#def4eb;color:#074b43}
 .card{min-height:354px}
 .filters,header{flex-shrink:0}
-@media(max-width:970px){.view{overscroll-behavior-y:auto}#rankbar{gap:5px 4px}#rankbar .choice{font-size:11.5px;height:29px}}
+@media(max-width:970px){.view{overscroll-behavior-y:auto}#rankbar{gap:5px 4px}#rankbar .choice{height:29px}}
 @media(max-width:575px){#rankbar .choice{height:31px}#rankbar .choice .current{padding:0 7px}}
 
 #modelViews{display:flex;flex:none;border-radius:8px;margin:9px 13px 0;background:#eaf2ef;padding:3px;gap:3px}
@@ -132,7 +138,7 @@ header{display:grid;grid-template-columns:1fr minmax(260px,38%) 1fr;gap:20px}
 #picker .pickitem:has(input:indeterminate){background:#f1f6f4}
 #fields .modelWarning dd,.modelWarning{color:#824600}.modelWarning{font-weight:560}
 #body td.modelWarning::after{content:" ⓘ";font-style:normal}
-@media(min-width:971px) and (max-width:1120px){.filters .choice .current{font-size:12px}}
+
 
 @media(min-width:1291px){.filters .instrumentSpan{grid-column:span 2}}
 @media(min-width:971px) and (max-width:1290px){.filters{grid-template-columns:repeat(5,minmax(0,1fr))}.filters .instrumentSpan{grid-column:span 2}}
@@ -216,17 +222,17 @@ th.add,th.add button{background:#dbe7f6;color:#284568}
 }
 @media(max-width:575px){h1{font-size:17px}header .logo{width:32px;height:32px}}
 .displaybar{display:grid;grid-template-columns:auto 190px 282px auto;justify-content:start;gap:12px;align-items:center;padding:10px 0;border-block:1px solid var(--line)}
-.displaybar strong{font-size:13px;color:#294844}
+.displaybar strong{font-size:var(--filter-label-size);font-weight:590;color:#345454}
 .columnTrigger,#columnMenu{--accent:#086358;--tint:#e2f2ec;--edge:#9dc9bd}
 #extraColumns,#columnMenu[data-source=extra]{--accent:#35567e;--tint:#e9f0fa;--edge:#abc3df}
-.columnTrigger{font-size:14px;justify-content:flex-start;color:var(--accent);font-weight:625;border-color:var(--edge);gap:10px;height:39px;text-align:left;padding:0 13px}
+.columnTrigger{font-size:var(--filter-control-size);justify-content:flex-start;color:var(--accent);font-weight:625;border-color:var(--edge);gap:10px;height:39px;text-align:left;padding:0 13px}
 .columnTrigger:after{content:'';border:solid currentColor;border-width:0 1.7px 1.7px 0;transform:translateY(-2px) rotate(45deg);width:6px;height:6px;flex:none;margin:0 2px}
 .columnTrigger[aria-expanded=true]:after{transform:translateY(2px) rotate(-135deg)}
 .fieldCount{margin-left:auto;line-height:1.7;border-radius:5px;background:var(--tint);font-size:12px;padding:0 7px;font-weight:570}
 .columnTrigger:is(:hover,[aria-expanded=true]){border-color:var(--accent);background:var(--tint)}
 .columnTrigger:is(:hover,[aria-expanded=true]) .fieldCount{background:white}
 .columnFoot,.columnActions{display:flex;align-items:center}
-#resetViews{font-size:13px;height:38px;color:#30524f;font-weight:560}
+#resetViews{font-size:var(--filter-control-size);height:38px;color:#30524f;font-weight:560}
 #displayHint{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
 #columnMenu{position:fixed;z-index:90;display:flex;flex-direction:column;color:var(--ink);background:white;border:1px solid var(--edge);box-shadow:0 12px 35px #18383427,0 2px 6px #0b33220a;border-radius:12px;overflow:hidden}
 .columnTop{padding:14px 16px 0;border-bottom:1px solid var(--line)}
@@ -238,6 +244,7 @@ th.add,th.add button{background:#dbe7f6;color:#284568}
 .columnActions button:hover{text-decoration:underline}
 #columnSummary{font-size:12px;margin-left:auto;color:var(--quiet)}
 #columnList{min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:4px 8px 8px}
+#columnList .csvName{display:block;margin-top:3px;font-size:12px;color:#46635f;font-weight:400}
 #columnList h3{color:var(--accent);font-size:12px;letter-spacing:.02em;margin:12px 8px 5px;font-weight:650}
 #columnList label{padding:8px 10px;display:flex;align-items:center;gap:10px;cursor:pointer;border-radius:6px;line-height:1.25;overflow-wrap:anywhere}
 #columnList label:has(:checked){background:var(--tint);color:var(--accent);font-weight:550}
@@ -255,12 +262,12 @@ body[data-pin=false] #body td:first-child{position:static;box-shadow:none}
 @media(max-width:800px){
  .displaybar{grid-template-columns:164px 248px auto;gap:8px}
  .displayTitle{display:none}
- .columnTrigger{font-size:13px;padding:0 9px;gap:7px}
- #resetViews{font-size:12px;padding:0 9px}
+ .columnTrigger{padding:0 9px;gap:7px}
+ #resetViews{padding:0 9px}
 }
 @media(max-width:630px){
  .displaybar{grid-template-columns:minmax(0,164px) minmax(0,248px);gap:7px}
- .columnTrigger{height:42px;padding:0 7px;gap:5px;font-size:12px}
+ .columnTrigger{height:42px;padding:0 7px;gap:5px}
  .columnTrigger span:first-child{white-space:normal;line-height:1.15}
  .fieldCount{padding:0 4px;font-size:11px}
  #resetViews{height:34px;grid-column:1/-1;justify-self:start}
@@ -471,6 +478,7 @@ body{gap:11px}
 <li><b>Single host cell RNA-seq</b> — Each profile represents one host cell, which may contain several fungal cells.</li>
 <li><b>Unknown</b> — We couldn’t determine whether the cells were measured individually or together.</li>
 </ul>
+<p><b>Assay type</b> is the browser name for <b>library_strategy</b> in SeqOut and the exported CSV. You can find this column by either name in the SeqOut menu. <b>Library selection</b> is a separate column about library preparation.</p>
 <p><b>Assay type</b> describes which RNAs the experiment profiles. RNA-seq does not guarantee that all RNAs are captured equally. For example, poly(A) selection favors transcripts with a poly(A) tail. See <b>RNA enrichment</b> for the method and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4863231/" target="_blank" rel="noopener">RNA Sequencing and Analysis</a> for background.</p>
 <ul>
 <li><b>RNA-seq</b> — The assay profiles a broad range of RNA transcripts in the sequencing library.</li>
@@ -1030,7 +1038,7 @@ function makeGroups(){
  baseColumns=views[1].filter(rawcol);
  if(baseColumns.length!==54||baseColumns.some((c,j)=>rawIndex(c)!==j))throw Error('SeqOut order mismatch');
  for(const [i,c] of baseColumns.entries()){
-  originalHelps.set(c,explain[c].split(' SeqOut field “')[0]);
+  originalHelps.set(c,explain[c]);
   fieldNames[c]=headerLabels[i]
  }
  const rankColumns=appendFields.filter(f=>f.name.startsWith('NCBI ')).map(f=>f.c);
@@ -1098,7 +1106,9 @@ function initColumnHelp(){
    33:'Digital object identifier of the study article, including verified fills.'
   };
   const hint=i in canonical?explain[canonical[i]]:changedHelp[i]||originalHelps.get(c);
-  explain[c]=hint+' SeqOut field “'+data.raw[data.idx[i]]+'”.';
+  const csvName=data.raw[data.idx[i]];
+  const meaning=i===4?'Which type of RNA sequencing was performed? Examples include RNA-seq and small RNA-seq.':hint;
+  explain[c]=meaning+' SeqOut and the exported CSV call this column “'+csvName+'”.';
  }
 }
 const selectedColumns=new Set();
@@ -1150,13 +1160,25 @@ function closeColumns(focus=false){
  columnSource=null;menuColumns.hidden=true;button.setAttribute('aria-expanded','false');
  if(focus)button.focus({preventScroll:true})
 }
+const fieldSearchText=value=>value.toLowerCase().replace(/[_\s]+/g,' ').trim();
+function exactSourceName(term){
+ if(!term.includes(' '))return null;
+ const c=baseColumns.find(c=>fieldSearchText(data.raw[data.idx[rawIndex(c)]])===term);
+ return c==null?null:{c}
+}
 function filterColumns(){
- const words=searchColumns.value.toLowerCase().trim().split(/\s+/);
+ const words=fieldSearchText(searchColumns.value).split(' ');
+ const exact=columnSource==='seq'?exactSourceName(words.join(' ')):null;
  let total=0;
  for(const section of checklist.querySelectorAll('section')){
   let n=0;
   for(const option of section.querySelectorAll('label')){
-   option.hidden=!words.every(word=>option.dataset.terms.includes(word));
+   option.hidden=exact?Number(option.querySelector('input').value)!==exact.c:!words.every(word=>option.dataset.terms.includes(word));
+   const csvName=option.dataset.csvName;
+   option.querySelector('.csvName')?.remove();
+   if(csvName&&words[0]&&words.every(word=>fieldSearchText(csvName).includes(word))){
+    option.querySelector('span').append(mk('small','CSV header · '+csvName,'csvName'))
+   }
    if(!option.hidden)n++
   }
   section.hidden=n===0;total+=n
@@ -1181,8 +1203,13 @@ function openColumns(source){
    const line=mk('label'),box=mk('input');
    box.type='checkbox';box.value=c;box.checked=selectedColumns.has(c);
    line.title=explain[c]||heading(c);
-   line.dataset.terms=[heading(c),title,rawcol(c)?data.raw[data.idx[rawIndex(c)]]:''].join(' ').toLowerCase();
-   line.append(box,mk('span',heading(c)));section.append(line)
+   const csvName=rawcol(c)?data.raw[data.idx[rawIndex(c)]]:'';
+   line.dataset.terms=fieldSearchText([heading(c),title,csvName].join(' '));
+   const caption=mk('span',heading(c));
+   if(csvName&&fieldSearchText(csvName)!==fieldSearchText(heading(c))){
+    line.dataset.csvName=csvName
+   }
+   line.append(box,caption);section.append(line)
   }
   checklist.append(section)
  }
@@ -2179,9 +2206,10 @@ function initHelp(){
   const entry=mk('div');entry.append(mk('dt',heading(c)),mk('dd',explain[c]));glossary.append(entry)
  }
  el('lookup').oninput=()=>{
-  const term=el('lookup').value.trim().toLowerCase();
+  const term=fieldSearchText(el('lookup').value);
   let found=0;
-  for(const row of glossary.children){row.hidden=!row.textContent.toLowerCase().includes(term);if(!row.hidden)found++}
+  const exact=exactSourceName(term);
+  for(const row of glossary.children){row.hidden=exact?row.firstElementChild.textContent!==heading(exact.c):!fieldSearchText(row.textContent).includes(term);if(!row.hidden)found++}
   el('noTerms').hidden=!!found
  };
 }
@@ -2305,7 +2333,7 @@ function registerRawViews(){
    labels[c]=original;
    fieldNames[c]=original.replace(/_/g,' ').replace(/^./,x=>x.toUpperCase())
        .replace(/\b(sra|dra|gsa|id)\b/gi,x=>x.toUpperCase());
-   explain[c]=detailHelp(i)+' SeqOut field “'+original+'”.';
+   explain[c]=detailHelp(i);
   }
   order.push(c);
  }
