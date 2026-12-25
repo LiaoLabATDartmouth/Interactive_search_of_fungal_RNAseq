@@ -210,7 +210,7 @@ th.add,th.add button{background:#dbe7f6;color:#284568}
 @media(min-width:740px) and (max-width:959px){.filters{grid-template-columns:repeat(4,minmax(0,1fr))}body{min-height:960px}}
 .filters label:has(#enrichment),.filters .instrumentSpan{grid-column:span 1}
 @media(max-width:575px){h1{font-size:17px}header .logo{width:32px;height:32px}}
-.displaybar{display:grid;grid-template-columns:auto minmax(175px,1fr) minmax(250px,1.25fr) auto auto;gap:12px;align-items:center;padding:10px 0;border-block:1px solid var(--line)}
+.displaybar{display:grid;grid-template-columns:auto 190px 282px auto;justify-content:start;gap:12px;align-items:center;padding:10px 0;border-block:1px solid var(--line)}
 .displaybar strong{font-size:13px;color:#294844}
 .columnTrigger,#columnMenu{--accent:#086358;--tint:#e2f2ec;--edge:#9dc9bd}
 #extraColumns,#columnMenu[data-source=extra]{--accent:#35567e;--tint:#e9f0fa;--edge:#abc3df}
@@ -220,13 +220,8 @@ th.add,th.add button{background:#dbe7f6;color:#284568}
 .fieldCount{margin-left:auto;line-height:1.7;border-radius:5px;background:var(--tint);font-size:12px;padding:0 7px;font-weight:570}
 .columnTrigger:is(:hover,[aria-expanded=true]){border-color:var(--accent);background:var(--tint)}
 .columnTrigger:is(:hover,[aria-expanded=true]) .fieldCount{background:white}
-.editionBox,.displayoptions,.columnFoot,.columnActions{display:flex;align-items:center}
-.editionBox{gap:10px;margin-left:12px}
-.displayoptions{gap:3px;background:#e5ede9;border-radius:9px;padding:3px}
-.displayoptions button{font-size:13px;font-weight:550;height:33px;background:transparent;border:1px solid transparent;color:#345951;border-radius:7px;padding:0 14px;outline-offset:1px}
-.displayoptions button:hover{color:#004c47;background:#f7fffd}
-.displayoptions button[aria-pressed=true]{background:#00665e;color:white;box-shadow:0 1px 2px #114c4828}
-#compactView{font-size:13px;height:38px;color:#30524f;font-weight:560}
+.columnFoot,.columnActions{display:flex;align-items:center}
+#resetViews{font-size:13px;height:38px;color:#30524f;font-weight:560}
 #displayHint{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
 #columnMenu{position:fixed;z-index:90;display:flex;flex-direction:column;color:var(--ink);background:white;border:1px solid var(--edge);box-shadow:0 12px 35px #18383427,0 2px 6px #0b33220a;border-radius:12px;overflow:hidden}
 .columnTop{padding:14px 16px 0;border-bottom:1px solid var(--line)}
@@ -248,29 +243,29 @@ th.add,th.add button{background:#dbe7f6;color:#284568}
 #columnDone{background:var(--accent);border-color:var(--accent);font-size:14px;height:33px;padding:0 18px}
 #columnDone:hover{filter:brightness(.89)}
 #empty button{margin:10px auto}
-body[data-has-extra=false] :is(#jumpExtra,.legend .extra),body[data-has-seq=false] :is(#jumpExtra,.legend .seq,.legend .flags),body[data-edition=original] .legend .changed,body[data-has-extra=false][data-has-seq=false] :is(.legend,.side){display:none}
+body[data-has-extra=false] :is(#jumpExtra,.legend .extra),body[data-has-seq=false] :is(#jumpExtra,.legend .seq,.legend .flags),body[data-has-extra=false][data-has-seq=false] :is(.legend,.side){display:none}
 body[data-pin=false] #head tr:not(.bands)>th:first-child{left:auto;box-shadow:none}
 body[data-pin=false] #body td:first-child{position:static;box-shadow:none}
 #body tr:focus-visible td{outline:1px solid var(--teal);outline-offset:-1px}
-@media(max-width:1120px){
- .displaybar{gap:8px;grid-template-columns:minmax(145px,1fr) minmax(240px,1.35fr) auto auto}.displayTitle{display:none}
- .editionBox{margin:0;gap:7px}.columnTrigger{font-size:13px;padding:0 9px;gap:7px}.displayoptions button,#compactView{font-size:12px;padding:0 9px}
+@media(max-width:800px){
+ .displaybar{grid-template-columns:164px 248px auto;gap:8px}
+ .displayTitle{display:none}
+ .columnTrigger{font-size:13px;padding:0 9px;gap:7px}
+ #resetViews{font-size:12px;padding:0 9px}
 }
-@media(max-width:890px){
- .displaybar{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:7px}
- .columnTrigger{grid-row:1}.editionBox{grid-row:2;grid-column:1/-1;justify-self:start}
- #compactView{grid-row:2;grid-column:2;justify-self:end}
-}
-@media(max-width:575px){
- .displaybar{grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr)}
- .columnTrigger{height:45px;padding:0 7px;gap:5px;font-size:12px}
+@media(max-width:630px){
+ .displaybar{grid-template-columns:minmax(0,164px) minmax(0,248px);gap:7px}
+ .columnTrigger{height:42px;padding:0 7px;gap:5px;font-size:12px}
  .columnTrigger span:first-child{white-space:normal;line-height:1.15}
  .fieldCount{padding:0 4px;font-size:11px}
- .displayoptions button{height:30px}#compactView{height:35px}
+ #resetViews{height:34px;grid-column:1/-1;justify-self:start}
  #columnSearch{font-size:16px}.side{flex-wrap:wrap}
 }
-@media(max-width:460px){#displayLabel{display:none}.columnFoot{padding:8px 10px}.displaybar{gap:6px}#compactView{padding:0 7px}}
-@media(max-width:354px){#compactView svg{display:none}.columnTrigger{padding:0 4px;gap:4px}.fieldCount{padding:0 2px}.columnActions{gap:9px}}
+@media(max-width:460px){
+ .columnFoot{padding:8px 10px}
+ .displaybar{grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);gap:6px}
+}
+@media(max-width:354px){.columnTrigger{padding:0 4px;gap:4px}.fieldCount{padding:0 2px}.columnActions{gap:9px}}
 @media(max-height:420px){.columnTop{padding-top:6px}#columnTitle{margin-bottom:5px;font-size:14px}#columnSearch{height:28px}.columnActions button{height:29px}.columnFoot{padding-block:5px}}
 body{gap:11px}
 #rankbar{border-top:none;padding-top:0}
@@ -336,14 +331,7 @@ body{gap:11px}
  <strong class="displayTitle">Columns</strong>
  <button type="button" id="seqColumns" class="columnTrigger" aria-haspopup="dialog" aria-expanded="false" aria-controls="columnMenu" disabled><span>SeqOut</span><span class="fieldCount" id="seqCount"></span></button>
  <button type="button" id="extraColumns" class="columnTrigger" aria-haspopup="dialog" aria-expanded="false" aria-controls="columnMenu" disabled><span>Additional information</span><span class="fieldCount" id="extraCount"></span></button>
- <div class="editionBox">
-  <strong id="displayLabel">SeqOut values</strong>
-  <div class="displayoptions" role="group" aria-labelledby="displayLabel">
-   <button type="button" data-edition-choice="original" disabled aria-pressed="false" title="Show the values supplied by SeqOut">Original</button>
-   <button type="button" data-edition-choice="corrected" disabled aria-pressed="true" title="Show supported corrections and standardized labels">Corrected</button>
-  </div>
- </div>
- <button type="button" id="compactView" disabled title="Restore the default columns and keep the current filters and SeqOut values"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M7 3v14m6-14v14"/></svg>Compact view</button>
+ <button type="button" id="resetViews" disabled title="Restore the 14 default columns and keep your search and filters"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M7 3v14m6-14v14"/></svg>Reset default views</button>
  <span id="displayHint" aria-live="polite"></span>
 </div>
 <section id="columnMenu" role="dialog" aria-labelledby="columnTitle" hidden>
@@ -415,13 +403,13 @@ body{gap:11px}
 <p>Each row is one sequencing run. Click a row for its full record, including hidden fields. Open any filter for its definition, or hover over a label or column heading. Within a filter, a run can match any selected value. Different filters apply together. Select a heading to sort. Complete run and BioProject accessions match exactly.</p>
 <h3>Display options and colors</h3>
 <p>Choose columns from <b>SeqOut</b> (54 fields) and <b>Additional information</b> (89 fields). Search by name and check any combination. <b>Select all</b> and <b>Select none</b> apply to the entire open menu, even during a search. The selected columns appear in the table and CSV. Click a row to see the full record.</p>
-<p><b>Compact view</b> restores ten fields covering the run, organism, layout, platform, read and base counts, sample composition, cellular resolution, strandedness and RNA enrichment. It keeps your filters and choice of SeqOut values.</p>
-<p><b>Original</b> shows the submitted SeqOut values, including blanks. <b>Corrected</b> is the default and applies supported corrections, fills and standardized labels. Switching leaves additional fields and filters unchanged. Filters always use audited classifications. <b>Jump to columns</b> moves to a visible section.</p>
-<p>Duplicate copies and ENA-only records are hidden by default. ENA-only runs have just a run ID in the original SeqOut columns. Their supplementary archive values appear in blue in the corrected view.</p>
+<p><b>Reset default views</b> restores the first 10 SeqOut columns, from Run accession through Base count, plus Sample composition, Run cellular resolution, Strandedness and RNA enrichment. It keeps your search and filters.</p>
+<p>The table and CSV use corrected SeqOut values, including supported fills and standardized labels. Open a run to see the original entries and reasons for changes. <b>Jump to columns</b> moves to a visible section.</p>
+<p>Duplicate copies and ENA-only records are hidden by default. ENA-only runs have no SeqOut entry. Their supplementary archive values appear in blue.</p>
 <dl class="checklist"><dt>Teal · Confirmed</dt><dd>The field agrees with a separately checked archive record or a linked article. This checks agreement between records. The experiment itself may still be mislabeled.</dd>
 <dt>Gray · Unconfirmed</dt><dd>The field was missing, lacked independent confirmation or had conflicting evidence. Gray alone does not mean the value is wrong.</dd>
-<dt>Amber · Corrected ↺</dt><dd>A correction or supported fill. Hover or focus for the original value and reason. Routine formatting and grouping of equivalent labels retain their verification color. A label change alone does not establish a source error. Choose the original view to see the source text.</dd></dl>
-<p>Layout changes require agreement between ENA file counts and NCBI mate counts. Corrected views fill missing depth values from linked archive records when the units match. SRA spots stay separate from reads. Select the original view to inspect or export source values.</p>
+<dt>Amber · Corrected ↺</dt><dd>A correction or supported fill. Hover or focus for the original value and reason. Routine formatting and grouping of equivalent labels retain their verification color. A label change alone does not establish a source error.</dd></dl>
+<p>Layout changes require agreement between ENA file counts and NCBI mate counts. The catalog fills missing depth values from linked archive records when the units match. SRA spots stay separate from reads.</p>
 <h3>How do I choose multiple options?</h3>
 <p>Each option has a short explanation. Taxonomy options show broader groups from the recorded lineage. Check as many options as you want. Use the search box to find another option without losing your earlier choices. The species menu also searches recorded synonyms. For example, searching for <i>Candida glabrata</i> finds <i>Nakaseomyces glabratus</i>. <b>Check matches</b> adds every option matching that search. Use the selected count to review your choices, <b>Clear</b> to remove this filter or <b>Done</b> to close the menu.</p>
 <p>A run can match <b>any</b> checked option within one filter. Different filters apply together. For example, choose two species and two platforms to find runs from either species sequenced on either platform. Each run appears once.</p>
@@ -488,18 +476,18 @@ body{gap:11px}
 <p>The <b>Reviewed library prep</b> column summarizes what the paper reports for the relevant run, sample or study arm. The archive and paper clues can be less specific because a study may use several different library preparations.</p>
 <h3>How do Platform and Instrument work?</h3>
 <p><b>Platform</b> is the standardized group used by the filters. <b>Instrument</b> lets you switch between families and individual models. A family selection includes all its models. Each model belongs to one family within a single platform. The platform count equals the sum of its model counts under the same filters.</p>
-<p>Platform and instrument model each appear once. The corrected values use the same standardized labels as the filters. Select the original display to see the submitted labels. The <b>Additional information</b> menu includes an <b>Instrument note</b> when a name differs or a model is uncertain. Evidence may come from a run protocol, a linked archive or a paper covering that library.</p>
+<p>Platform and instrument model each appear once. The corrected values use the same standardized labels as the filters. Open a run to see how the submitted labels were standardized. The <b>Additional information</b> menu includes an <b>Instrument note</b> when a name differs or a model is uncertain. Evidence may come from a run protocol, a linked archive or a paper covering that library.</p>
 <dl class="checklist">
 <dt>Illumina NovaSeq</dt><dd><a href="https://www.illumina.com/content/dam/illumina-marketing/documents/company/investor-relations/Q317_Illumina_Summary_of_PreparedRemarks.pdf#page=2" target="_blank" rel="noopener">Illumina canceled the NovaSeq 5000</a> before launch. The model is resolved to NovaSeq 6000 only when linked records support that change. Otherwise the family is retained with the model unspecified.</dd>
 <dt>ABI SOLiD</dt><dd>The 2, 3 and 4 series are followed by the <a href="https://documents.thermofisher.com/TFS-Assets%2FLSG%2Fbrochures%2F5500-discontinuance-letter.pdf" target="_blank" rel="noopener">5500 series</a>. The 5500 and 5500xl are model names. The 3 series includes 3.0 and 3 Plus. Generic or conflicting version labels remain unspecified unless a run-specific source identifies the version.</dd>
 <dt>MGISEQ</dt><dd>The <a href="https://github.com/enasequence/webin-xml/blob/master/src/main/resources/uk/ac/ebi/ena/sra/schema/SRA.common.xsd#L981-L985" target="_blank" rel="noopener">ENA model list</a> allows MGISEQ-2000RS under BGISEQ. For browsing, all explicit 2000RS models appear under MGISEQ, together with 2000 in the 2000 series. BGISEQ and DNBSEQ keep their own model groups. A BGISEQ-2000 label by itself does not establish MGISEQ-2000RS.</dd>
-<dt>Unspecified</dt><dd>A missing or conflicting version leaves the exact model unknown. When the series is known, its name is retained. Choose Original under SeqOut values to export the source fields.</dd>
+<dt>Unspecified</dt><dd>A missing or conflicting version leaves the exact model unknown. When the series is known, its name is retained.</dd>
 </dl>
 <details><summary>Column definitions</summary>
 <input type="search" id="lookup" placeholder="Find a column or term" aria-label="Search column definitions">
 <p id="noTerms" hidden>No matching definitions.</p><dl id="glossary" class="definitions"></dl></details>
 <details><summary>Snapshot, data sources and checks</summary>
-<p>The table combines the 3 December 2026 <a target="_blank" rel="noopener" href="https://seqout.org/cli/python/parquet/">SeqOut export</a> for SRA, ENA, DRA and GSA with the <a target="_blank" rel="noopener" href="https://www.ebi.ac.uk/ena/portal/api/">ENA catalogue</a> checked on 24 December 2026 UTC. Teal headers identify SeqOut fields. Blue headers cover all additional information, including published evidence. Filters and additional information use harmonized archive data, with separate checks of the instrument labels. Select <b>Original</b> under <b>SeqOut values</b> to see the source labels. The ENA supplement has 415 accessions, including 411 visible when duplicate copies are hidden. Their run IDs have a blue background and an ENA tag. <a target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/sra">NCBI SRA</a> provided additional run counts and metadata checks. Archives can lag or revise records.</p>
+<p>The table combines the 3 December 2026 <a target="_blank" rel="noopener" href="https://seqout.org/cli/python/parquet/">SeqOut export</a> for SRA, ENA, DRA and GSA with the <a target="_blank" rel="noopener" href="https://www.ebi.ac.uk/ena/portal/api/">ENA catalogue</a> checked on 24 December 2026 UTC. Teal headers identify SeqOut fields. Blue headers cover all additional information, including published evidence. Filters and additional information use harmonized archive data, with separate checks of the instrument labels. The ENA supplement has 415 accessions, including 411 visible when duplicate copies are hidden. Their run IDs have a blue background and an ENA tag. <a target="_blank" rel="noopener" href="https://www.ncbi.nlm.nih.gov/sra">NCBI SRA</a> provided additional run counts and metadata checks. Archives can lag or revise records.</p>
 <p><b>Taxonomy.</b> All retained primary TaxIDs belong to Fungi in the archived NCBI taxonomy. Earlier reviews excluded 131 controls. The full-length cDNA review excluded another 32 runs for assay or sample reasons. Samples with fungal evidence can contain other organisms. Classification uses metadata and available publication evidence. Read composition has not been tested.</p>
 <p>Open a run to check the evidence for the sample. A paper must identify the relevant experimental group to support a label. A publication link alone may lead to a later analysis of the data.</p>
 <p>The follow-up search covered 5,496 candidate publication records for 87,934 of the 131,409 previously reported or uncertain runs. Only some could be matched to an experimental group. In the December 24 review before the control exclusions, 42,262 runs had composition assessments tied to 458 publications. See the <a href="https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/blob/main/README.md#publication-audit" target="_blank" rel="noopener">publication audit</a> for coverage and limitations.</p>
@@ -510,11 +498,11 @@ body{gap:11px}
 <p>Choose <b>Additional information → Duplicates → Duplicate run IDs</b> to see every other accession for the same sequencing data, including hidden copies. For a pair, A lists B and B lists A. Select the IDs to compare the group, then choose <b>Back to results</b>. A dash means no duplicate was confirmed. A shared biological sample alone does not establish that two runs contain the same data.</p>
 <p><b>Duplicate rules.</b> Runs were grouped when <a href="https://ddbj.nig.ac.jp/search/" target="_blank" rel="noopener">DDBJ</a> explicitly identified the corresponding GSA run, when <a href="https://trace.ncbi.nlm.nih.gov/Traces/study/" target="_blank" rel="noopener">NCBI SRA</a> reported the same RunHash, ReadHash, positive spot count and base count, or when the complete set of submitted file MD5s matched in <a href="https://www.ebi.ac.uk/ena/browser/home" target="_blank" rel="noopener">ENA</a> or <a href="https://ngdc.cncb.ac.cn/gsa/" target="_blank" rel="noopener">GSA</a>. File sizes were checked where reported. The representative favors a record with reported depth, then the earliest known release date and finally accession order. Check taxon and layout differences in the audit notes before choosing a run for analysis. The original rows are unchanged.</p>
 <p><b>Review.</b> A shared ReadHash or a partial file match alone goes to review. Identical sample names, experiments, read counts or file sizes alone never trigger Duplicate. “No duplicate found” means there was no match in the available fingerprints. “Unverified” indicates insufficient fingerprints and no direct archive link. File sizes alone are insufficient to establish duplication. Reprocessed data can escape these checks. No sequencing files were downloaded. Select a linked ID in the table to compare the full group.</p>
-<p><b>Original fields.</b> The primary SeqOut run record uses ENA when available, followed by SRA, DRA or GSA. The study fields prefer the linked GEO series, then the exact study, then the project. Additional archive records are available under each run. The original view preserves missing values, zeros and negative placeholders.</p>
+<p><b>Original fields.</b> The primary SeqOut run record uses ENA when available, followed by SRA, DRA or GSA. The study fields prefer the linked GEO series, then the exact study, then the project. Additional archive records are available under each run.</p>
 <p><b>Libraries.</b> Full-length cDNA describes a preparation step. Of 54 libraries with that label, 22 had evidence of transcriptome RNA sequencing. These appear under RNA-seq. The review set aside 29 targeted URA3 libraries, two oligonucleotide pools and one direct RNA experiment focused on poly(A) sites. The original SeqOut strategy is preserved. Other specialized RNA assays remain searchable.</p>
 <p><b>Short reads.</b> Both single-end and paired-end runs were screened by platform, model and available depth. PacBio, Nanopore and capillary runs are excluded. The initial screen checked for unusually long reads by dividing bases by the archive count and expected ends, with a 500-base ceiling. The audit also checked NCBI spots where reported. These estimates are sensitive to mate counting. Legacy 454 runs also require reported lengths. A platform alone cannot guarantee compatibility with a particular pipeline.</p>
-<p><b>Depth.</b> Counts are in individual bases and reported reads. SRA spots have a separate column because a paired spot may contain two reads. The minimum depth filter uses billions of bases. Empty cells indicate missing values. Corrected views show a zero or negative placeholder as missing if the archive has no verified positive value. The original view preserves these placeholders.</p>
-<p><b>Search and export.</b> Use quotation marks for an exact phrase. Export CSV follows the active display and filters. Only selected columns are exported. To export just the 54 original SeqOut fields, choose Original, select all SeqOut columns and select none under Additional information. Text that could be interpreted as a spreadsheet formula is escaped.</p>
+<p><b>Depth.</b> Counts are in individual bases and reported reads. SRA spots have a separate column because a paired spot may contain two reads. The minimum depth filter uses billions of bases. Empty cells indicate missing values. The table and CSV show a zero or negative placeholder as missing if the archive has no verified positive value.</p>
+<p><b>Search and export.</b> Use quotation marks for an exact phrase. Export CSV follows the active display and filters. Only selected columns are exported. To export only the 54 corrected SeqOut fields, choose Select all under SeqOut and Select none under Additional information. Text that could be interpreted as a spreadsheet formula is escaped.</p>
 </details></div></dialog>
 <div id="tooltip" role="tooltip" hidden></div>
 <noscript>Enable JavaScript to view this offline table.</noscript>
@@ -891,15 +879,14 @@ async function initChecks(){
  }
  if(patches.size!==Object.keys(loaded.corrections).length)throw Error('Correction key mismatch')
 }
-let edition='corrected',baseColumns=[],extras=[],groups=[],joinedCols;
+let baseColumns=[],extras=[],groups=[],joinedCols;
 const originalHelps=new Map();
 const supplemented={1:r=>v(filled11,r),2:r=>v(2,r),3:r=>catalogLabel(4,r),4:r=>catalogLabel(5,r),5:r=>catalogLabel(11,r),6:r=>v(3,r),7:r=>v(10,r),8:r=>v(63,r)==='ENA read_count'?v(6,r):null,9:r=>v(7,r),10:r=>v(8,r)||v(14,r),11:r=>v(12,r),12:r=>v(13,r),13:r=>v(20,r),14:r=>v(21,r),15:r=>v(18,r),16:r=>v(28,r),17:r=>v(23,r),18:r=>v(17,r),31:r=>v(19,r)};
 const canonical={2:2,3:4,4:5,5:11,6:3,7:10};
 const headerLabels=['Run accession','Scientific name','Layout','Library selection','Assay type','Library source','Platform','Instrument model','Read count','Base count','Study accession','Sample accession','Experiment accession','Library name','Experiment title','Sample title','Sample alias','TaxID','First public','Last updated','Center name','Country','Host','Tissue type','Cell type','Disease','Developmental stage','Run alias','Sample description','Canonical accession','Study source','Study title','PMID','DOI','Journal','Citation count','First published','Study includes single cells','Study single-cell modality','Study aliases','Organism counts','Strategy counts','Study description','Country code','SRA runs','SRA experiments','SRA samples','DRA runs','DRA experiments','DRA samples','GSA samples','GSA studies','GSA study neighbors','SeqOut linked studies'];
 const compactName=x=>String(x||'').replace(/[\s·_\-.]/g,'').toLowerCase();
 const normalized=(i,r)=>catalogLabel(canonical[i],r);
-function primary(i,r,original,version){
- if(version==='original')return original;
+function primary(i,r,original){
  if(v(54,r)==='ENA supplement')return supplemented[i]?.(r)??original;
  if(i in canonical)return normalized(i,r)??original;
  if((i===8||i===9)&&original!=null&&Number(original)<=0&&!patches.get(r)?.[i])return null;
@@ -921,13 +908,13 @@ function rationale(i,r,original){
  return ''
 }
 function describeCell(i,r,original){
- const corrected=primary(i,r,original,'corrected'),changed=corrected!==original,origBlank=original==null||original==='';
+ const corrected=primary(i,r,original),changed=corrected!==original,origBlank=original==null||original==='';
  const basis=changed?rationale(i,r,original):'';
  const standard=changed&&!basis;
  const verified=certified.get(i)?.[r];
- const state=changed&&!standard&&edition!=='original'?'corrected':verified&&!patches.get(r)?.[i]?'confirmed':'unconfirmed';
+ const state=changed&&!standard?'corrected':verified&&!patches.get(r)?.[i]?'confirmed':'unconfirmed';
  const initial=origBlank?'Original SeqOut value was blank.':'Original SeqOut value “'+original+'”.';
- const reason=changed?(edition==='original'?(corrected==null?'Missing in the corrected view. ':'Corrected view shows “'+corrected+'”. '):initial+' ')+(basis||'Standardized display label.'):
+ const reason=changed?initial+' '+(basis||'Standardized display label.'):
   verified?'Confirmed against '+checks[verified]+'.':'No independent confirmation for this value.';
  return {state,reason,changed,standard}
 }
@@ -955,12 +942,12 @@ function styleCell(td,c,r,original=v(c,r)){
  const i=originalField(c,r);td.classList.add(i!=null?'orig':'add');
  if(i!=null)paintSource(td,r,i,original)
 }
-function resolved(c,r,version=edition,row=null){
+function resolved(c,r,row=null){
  const field=rawIndex(c),raw=rawViewFields.has(c)?rawViewValue(row[data.idx[field]]):v(c,r);
- if(rawcol(c))return primary(field,r,raw,version);
+ if(rawcol(c))return primary(field,r,raw);
  if(c===8||c===12||c===14||c===15||c===27){
   if(!raw)return null;
-  if([46,47,49].some(sc=>primary(rawIndex(sc),r,v(sc,r),"corrected")===raw))return null;
+  if([46,47,49].some(sc=>primary(rawIndex(sc),r,v(sc,r))===raw))return null;
   if(c===27&&v(12,r)===raw)return null
  }
  if(c===61)return v(basis11,r)==='Unknown'?raw:raw+' · '+v(basis11,r);
@@ -1044,11 +1031,7 @@ function jump(c){
  if(th&&first)viewport.scrollLeft=c===0?0:Math.max(0,Math.round(th.getBoundingClientRect().left-viewport.getBoundingClientRect().left+viewport.scrollLeft-(selectedColumns.has(0)?first.offsetWidth:0)));
  el('jump').selectedIndex=0
 }
-function setEdition(ver,initial=false){
- if(!['original','corrected'].includes(ver))throw Error('Unknown display');
- const previous=edition;edition=ver;
- document.body.dataset.edition=edition;
- for(const b of document.querySelectorAll('[data-edition-choice]'))b.setAttribute('aria-pressed',String(b.dataset.editionChoice===ver));
+function initColumnHelp(){
  for(const c of baseColumns){
   const i=rawIndex(c);
   const changedHelp={
@@ -1065,17 +1048,13 @@ function setEdition(ver,initial=false){
    33:'Digital object identifier of the study article, including verified fills.'
   };
   const hint=i in canonical?explain[canonical[i]]:changedHelp[i]||originalHelps.get(c);
-  explain[c]=(ver==='original'?originalHelps.get(c):hint)+' SeqOut field “'+data.raw[data.idx[i]]+'”.';
+  explain[c]=hint+' SeqOut field “'+data.raw[data.idx[i]]+'”.';
  }
- if(initial)return;
- const sc=el('scroll'),sx=sc.scrollLeft,sy=sc.scrollTop;
- if(rawViewFields.has(order)&&previous!==ver&&!rawRanks.has(sortKey(order))) {order=7;dir=-1}
- sortRows();paint();sc.scrollLeft=sx;sc.scrollTop=sy
 }
 const selectedColumns=new Set();
 const menuColumns=el('columnMenu'),searchColumns=el('columnSearch'),checklist=el('columnList');
 let columnSource=null;
-const defaultColumns=()=>[...[0,1,2,6,8,9].map(i=>baseColumns[i]),61,assayColumn,strandColumn,enrichmentColumn];
+const defaultColumns=()=>[...baseColumns.slice(0,10),61,assayColumn,strandColumn,enrichmentColumn];
 const columnGroups=source=>source==='seq'?rawGroups():groups;
 const columnFields=source=>source==='seq'?baseColumns:extras;
 const menuButton=source=>el(source+'Columns');
@@ -1169,20 +1148,14 @@ function changeGroup(all){
  for(const input of checklist.querySelectorAll('input'))input.checked=all;
  searchColumns.value='';filterColumns();updateColumns()
 }
-function bindEditions(){
- for(const button of document.querySelectorAll('[data-edition-choice]')){
-  button.disabled=false;button.onclick=()=>{
-   closePicker();closeColumns();
-   if(!exporting&&button.dataset.editionChoice!==edition)setEdition(button.dataset.editionChoice)
-  }
- }
+function bindColumnControls(){
  for(const source of ['seq','extra']){
   const trigger=menuButton(source);
   trigger.disabled=false;trigger.onclick=()=>openColumns(source);
   trigger.onkeydown=e=>{if(e.key==='ArrowDown'){e.preventDefault();openColumns(source)}}
  }
- el('compactView').disabled=false;
- el('compactView').onclick=()=>{closePicker();closeColumns();resetColumns()};
+ el('resetViews').disabled=false;
+ el('resetViews').onclick=()=>{closePicker();closeColumns();resetColumns()};
  el('columnDone').onclick=()=>closeColumns(true);
  el('columnAll').onclick=()=>changeGroup(true);
  el('columnNone').onclick=()=>changeGroup(false);
@@ -1223,9 +1196,8 @@ function bindEditions(){
  }
  el('jump').onchange=()=>{if(el('jump').value)jump(+el('jump').value)};
  el('jumpExtra').onclick=()=>jump(extras.find(c=>selectedColumns.has(c)));
- resetColumns(true);setEdition('corrected',true)
+ initColumnHelp();resetColumns(true)
 }
-const sortKey=c=>c+'-'+(edition==='original'?'before':'after');
 
 function originalField(c,r){return rawcol(c)&&v(54,r)!=='ENA supplement'?rawIndex(c):null}
 const rawcol=c=>c===0||(c>=36&&c<54)||(rawViewFields.has(c)&&rawIndex(c)<54);
@@ -1263,7 +1235,7 @@ async function enrichLabels(){
  cols[4]=cols.pop();labels.pop();explain.pop();
  familyColumn=catalogColumn('Instrument family','Related models within the standardized platform. A family can include several versions or configurations.',r=>modelFamilies.get(v(10,r)));
  modelNoteColumn=catalogColumn('Instrument note','Reason for a change or uncertainty in the platform or model. A blank cell means no issue was flagged during this check.',instrumentNote);
- basisColumn=catalogColumn('Library selection evidence','Evidence used to expand a library selection originally recorded as other. The original label is available in the original view.',r=>updates.get(v(0,r))?.[1]||null);
+ basisColumn=catalogColumn('Library selection evidence','Evidence used to expand a library selection originally recorded as other. Open the run to see the original label.',r=>updates.get(v(0,r))?.[1]||null);
  const strand=new Map(Object.entries(await block('strandData')));
  el('strandData').remove();
  // The archive strategy stays in SeqOut. Only the derived assay groups the two codes.
@@ -1499,7 +1471,7 @@ const inputDescriptions=[
  ['Article assessment','Why this publication supports a sample assignment or why that assignment is still open.'],
  ['Methods comparison','Text screen for species, strain, layout, platform and RNA enrichment in the article. Signals can come from separate experiments. A difference requires review.'],
  ['Record source','Whether the run came from SeqOut or the separate ENA supplement.'],
- ['Scientific name with evidence','The archive organism with supported missing names restored. The original view preserves the scientific_name provided by SeqOut.'],
+ ['Scientific name with evidence','The archive organism with supported missing names restored. The run details show the submitted name when it was changed.'],
  ['Scientific name evidence','Independent archive and TaxID checks for a blank scientific name. This identifies the submitted organism. Additional fungal species appear in Species counted.'],
  ['Methods check','Automated comparison with available article methods. Agreement means at least one comparable field agrees with no detected difference. Multiple descriptions may concern different libraries.'],
  ['Fungal sample source',tips.sampleSource],
@@ -1667,7 +1639,7 @@ async function sampleChecks(){
 }
 function sectionRow(active){
  const group=mk('tr',null,'bands'),n=active.filter(rawcol).length;
- for(const [name,count,cls] of [[edition==='original'?'SeqOut · Original':'SeqOut · Corrected',n,'seqoutBand'],['Additional information',active.length-n,'addedBand']]){
+ for(const [name,count,cls] of [['SeqOut · Corrected',n,'seqoutBand'],['Additional information',active.length-n,'addedBand']]){
   if(!count)continue;
   const cell=mk('th',null,cls);
   cell.scope='colgroup';cell.colSpan=count;
@@ -2065,7 +2037,7 @@ const explain=[
  'Which archive supplied the public release date.',
  'Preparation clues from archive labels, sample attributes or protocol text. A clue can be incomplete or ambiguous.',
  'Which archive field or protocol supported the preparation clue.',
- 'The evidence used to refine a catalog field. The original view provides the source values for comparison.',
+ 'The evidence used to refine a catalog field. Run details show the source values for comparison.',
  'How far the article review progressed. Run reviewed means a method was checked against the run, sample or relevant study arm.',
  'Library preparation assessed from a paper for this run or its study arm. A blank means no reviewed assignment.',
  'What the publication says about preparation and any limitations when applying it to this run.',
@@ -2186,7 +2158,7 @@ async function details(r,locate=null){
  function group(title,columns,open){
   const g=mk('details');g.open=open;g.append(mk('summary',title));
   for(const c of columns){
-   const isSource=rawcol(c),i=rawIndex(c),x=resolved(c,r,edition,row);
+   const isSource=rawcol(c),i=rawIndex(c),x=resolved(c,r,row);
    const d=mk('div',null,isSource&&!supp?'raw':'added'),dt=mk('dt',heading(c)),dd=mk('dd');
    if(x==null)dd.textContent='—';
    else if(c===62){
@@ -2298,7 +2270,7 @@ async function fillRawPage(epoch,start,end){
  views[mode].forEach((c,j)=>{if(rawViewFields.has(c))positions.push([j,c,rawIndex(c)])});
  function place(r,tr,row){
   for(const [column,c,i] of positions){
-   const cell=tr.cells[column],original=rawViewValue(row[data.idx[i]]),x=resolved(c,r,edition,row);
+   const cell=tr.cells[column],original=rawViewValue(row[data.idx[i]]),x=resolved(c,r,row);
    const shown=x==null?'—':String(x);
    cell.classList.toggle('empty',x==null);
    cell.removeAttribute('aria-busy');
@@ -2337,7 +2309,7 @@ async function fillRawPage(epoch,start,end){
 // ranks for repeat sorts and filtering, releasing full strings after the sort.
 async function prepareRawOrder(c,b){
  const id=++rawSortRequest;
- if(!rawViewFields.has(c)||rawRanks.has(sortKey(c)))return true;
+ if(!rawViewFields.has(c)||rawRanks.has(c))return true;
  const pageAtClick=rawPaintEpoch,active=()=>id===rawSortRequest && pageAtClick===rawPaintEpoch;
  const field=rawIndex(c),physical=data.idx[field],numeric=[17,35].includes(field);
  const icon=b.lastChild;
@@ -2348,7 +2320,7 @@ async function prepareRawOrder(c,b){
   let done=0;
   await rawBlocks(numbers,active,(n,batch)=>{
    for(let k=0;k<batch.length;k++){
-    const r=n*data.step+k,x=resolved(c,r,edition,batch[k]);
+    const r=n*data.step+k,x=resolved(c,r,batch[k]);
     if(batch[k][0]!==v(0,r))throw Error('SeqOut sort mismatch');
     if(x==null)continue;
     keys[r]=numeric&&Number.isFinite(Number(x))?Number(x):String(x).toLowerCase();ids.push(r)
@@ -2363,7 +2335,7 @@ async function prepareRawOrder(c,b){
    if(j&&keys[ids[j]]!==keys[ids[j-1]])rank++;
    ranks[ids[j]]=rank;
   }
-  rawRanks.set(sortKey(c),ranks);return true
+  rawRanks.set(c,ranks);return true
  }catch(error){
   if(active()){console.error(error);alert('Unable to sort this SeqOut field. Please reload the catalog and try again.')}
   return false
@@ -2389,7 +2361,7 @@ function head(){
 }
 function sortRows(){
  if(rawViewFields.has(order)){
-   const rank=rawRanks.get(sortKey(order));
+   const rank=rawRanks.get(order);
    list.sort((a,b)=>rank[a]<0&&rank[b]>=0?1:rank[b]<0&&rank[a]>=0?-1:
       (rank[a]-rank[b])*dir||(v(7,b)||0)-(v(7,a)||0)||a-b);
    return;
@@ -2489,7 +2461,7 @@ function paint(){
  else el('body').removeAttribute('aria-busy');
  el('empty').hidden=hasColumns&&list.length>0;
  if(!hasColumns){
-  const reset=mk('button','Restore compact view');reset.onclick=()=>resetColumns();
+  const reset=mk('button','Reset default views');reset.onclick=()=>resetColumns();
   el('empty').replaceChildren(mk('p','No columns selected. Choose columns from either menu above.'),reset)
  }else if(!list.length){
   const empty=el('empty'),query=el('q').value.trim().toUpperCase();
@@ -2544,7 +2516,7 @@ function focusGroup(id){
 function leaveGroup(){
  if(!groupFocus)return;
  groupFocus=null;el('groupbar').hidden=true;
- ({page,order,dir}=backPage);if(rawViewFields.has(order)&&!rawRanks.has(sortKey(order)))order=7;refresh();page=backPage.page;paint();el('scroll').scrollLeft=backPage.x;el('scroll').scrollTop=backPage.y
+ ({page,order,dir}=backPage);if(rawViewFields.has(order)&&!rawRanks.has(order))order=7;refresh();page=backPage.page;paint();el('scroll').scrollLeft=backPage.x;el('scroll').scrollTop=backPage.y
 }
 el('closegroup').onclick=leaveGroup;
 function refresh(){
@@ -2564,11 +2536,11 @@ async function download(){
  if(timer)refresh();
  if(!list.length||!views[mode].length)return;
  closeColumns();
- const version=edition,take=list.slice().sort((a,b)=>a-b),visible=views[mode].slice();
+ const take=list.slice().sort((a,b)=>a-b),visible=views[mode].slice();
  const titles=visible.map(c=>rawcol(c)?data.raw[data.idx[rawIndex(c)]]:heading(c));
  const pieces=['\ufeff',titles.map(csv).join(',')+'\r\n'];
  exporting=true;el('download').disabled=true;
- const controls=document.querySelectorAll('[data-edition-choice],#seqColumns,#extraColumns,#compactView');
+ const controls=document.querySelectorAll('#seqColumns,#extraColumns,#resetViews');
  for(const btn of controls)btn.disabled=true;
  try{
   const enc=new TextEncoder();let i=0;
@@ -2576,13 +2548,13 @@ async function download(){
    const n=Math.floor(take[i]/data.step),batch=await block(n),lines=[];
    while(i<take.length&&Math.floor(take[i]/data.step)===n){
     const k=take[i++],row=batch[k%data.step];if(row[0]!==v(0,k))throw Error('Invalid row');
-    lines.push(visible.map(c=>csv(resolved(c,k,version,row))).join(','))
+    lines.push(visible.map(c=>csv(resolved(c,k,row))).join(','))
    }
    pieces.push(new Blob([enc.encode(lines.join('\r\n')+'\r\n')]));
    el('exportText').textContent='Exporting '+Math.round(i*100/take.length)+'%';
   }
   const a=mk('a');a.href=URL.createObjectURL(new Blob(pieces,{type:'text/csv;charset=utf-8'}));
-  a.download='Fungal_RNAseq_'+version+'_'+take.length+'_runs.csv';
+  a.download='Fungal_RNAseq_corrected_'+take.length+'_runs.csv';
   document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
  }finally{
   exporting=false;el('download').disabled=!list.length;el('exportText').textContent='Export CSV';
@@ -2597,7 +2569,7 @@ async function start(){
  rawBacking=Object.fromEntries(Object.entries(rawRestore).map(([k,c])=>[k,cols[c]]));all=Array.from({length:data.count},(_,i)=>i);
  // Keep the raw backing intact for evidence and source export. Normalize only the derived assessment labels.
  for(const c of [69,73])cols[c]={...cols[c],d:cols[c].d.map(x=>['Unresolved','Unclear'].includes(x)?'Unknown':x)};
- await prepareCatalog();await initChecks();await sampleChecks();registerRawViews();await moreProof();makeGroups();bindEditions();createFilters();setupTaxonomy();initHelp();
+ await prepareCatalog();await initChecks();await sampleChecks();registerRawViews();await moreProof();makeGroups();bindColumnControls();createFilters();setupTaxonomy();initHelp();
  for(const f of facets)f.node.onchange=()=>{
   const {node}=f;
   groupFocus=null;el('groupbar').hidden=true;
