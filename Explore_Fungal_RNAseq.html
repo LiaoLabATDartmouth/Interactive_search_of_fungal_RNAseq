@@ -350,6 +350,7 @@ body{gap:11px}
 @media(min-width:971px){header{grid-template-columns:1fr minmax(0,42%) 1fr;gap:12px}}
 @media(max-width:970px){.search43{grid-column:1/-1;grid-row:2;justify-self:start}}
 @media(max-width:600px){#searchField{width:111px;font-size:12px;padding-left:6px}.search43 .find input{font-size:13px;padding-left:31px}.search43 .find svg{left:8px;width:16px}}
+.prose .evidence45{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap}.prose .evidence45 button{display:inline-flex;align-items:center}#columnDone{flex:none}#menuNote45{line-height:1.3}
 </style>
 </head>
 <body>
@@ -373,7 +374,7 @@ body{gap:11px}
   <div class="columnActions"><button type="button" id="columnAll">Select all</button><button type="button" id="columnNone">Select none</button><span id="columnSummary" role="status"></span></div>
  </div>
  <div id="columnList"></div>
- <div class="columnFoot"><span>Changes apply to the table and CSV</span><button type="button" id="columnDone" class="main">Done</button></div>
+ <div class="columnFoot"><span id="menuNote45">Changes apply to the table and CSV</span><button type="button" id="columnDone" class="main">Done</button></div>
 </section>
 
 <section class="filters" aria-label="Filter runs">
@@ -431,12 +432,15 @@ body{gap:11px}
 <dialog id="sources"><div class="dhead"><h2>Explanations</h2><button class="close" aria-label="Close">×</button></div>
 <div class="prose">
 <p>Each row is one sequencing run. Click a row for its full record, including hidden fields. Open any filter for its definition, or hover over a label or column heading. Within a filter, a run can match any selected value. Different filters apply together. Select a heading to sort. Complete run and BioProject accessions match exactly.</p>
+<h3>Where can I find the supporting evidence?</h3>
+<p>Open a run to see the records behind each assessment, individual taxonomy ranks and duplicate checks. The detailed CSV includes the run accession and all 89 original additional fields for the runs matching your filters. Filter first to keep the file small.</p>
+<p class="evidence45"><button type="button" id="detailExport45" class="main" disabled>Export detailed CSV</button> <a href="https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/blob/main/COLUMN_AUDIT.md" target="_blank" rel="noopener noreferrer">Where each field moved</a></p>
 <h3>How do I search for an author?</h3>
 <p><b>All fields</b> includes authors, species, accessions and keywords. Choose <b>Author</b> beside the search box to search only the bylines of linked publications. Try <b>Cramer</b> to find everyone with that surname, or <b>Robert A. Cramer</b> to narrow the results. Name order, accents and periods in initials don’t matter. A surname works best when the record gives initials only.</p>
 <p>Open a run and expand <b>Additional information · Publications</b> for the authors and a link to each paper. To include names in the table and CSV, choose <b>Additional information → Publications → Authors</b>. The search works even when the column is hidden.</p>
 <p>We found bylines for all 107,091 default runs with linked papers. The other 46,018 have no linked paper in this catalog. A paper can reuse published data, so the authors may differ from the people who submitted the run. Some publication records list only initials or omit contributors.</p>
 <h3>Display options and colors</h3>
-<p>Choose columns from <b>SeqOut</b> (54 fields) and <b>Additional information</b> (89 fields). Search by name and check any combination. <b>Select all</b> and <b>Select none</b> apply to the entire open menu, even during a search. The selected columns appear in the table and CSV. Click a row to see the full record.</p>
+<p>Choose columns from <b>SeqOut</b> (54 fields) and <b>Additional information</b> (20 fields). Search by name and check any combination. <b>Select all</b> and <b>Select none</b> apply to the entire open menu, even during a search. The selected columns appear in the table and CSV. Click a row to see the full record.</p>
 <p><b>Reset default views</b> restores the first 10 SeqOut columns, from Run accession through Base count, plus Sample composition, Run cellular resolution, Strandedness and RNA enrichment. It keeps your search and filters.</p>
 <p>The table and CSV use corrected SeqOut values, including supported fills and standardized labels. Open a run to see the original entries and reasons for changes. <b>Jump to columns</b> moves to a visible section.</p>
 <p>Duplicate copies and ENA-only records are hidden by default. ENA-only runs have no SeqOut entry. Their supplementary archive values appear in blue.</p>
@@ -498,11 +502,11 @@ body{gap:11px}
 <p><b>Unknown</b> combines missing, ambiguous and conflicting evidence. Open a run to see which reason applies under <b>Strandedness evidence</b>. For example, 20 default runs report ssRNA-seq alongside a protocol indicating unstranded preparation. They remain unresolved. No raw reads were tested. The column does not establish whether read 1 follows the sense or antisense strand.</p>
 <p>We checked the assay, experiment and sample metadata, library protocols and selected kits with documentation from <a href="https://knowledge.illumina.com/library-preparation/rna-library-prep/library-preparation-rna-library-prep-reference_material-list/000002238" target="_blank" rel="noopener">Illumina</a>, <a href="https://www.neb.com/en/faqs/what-is-the-difference-between-the-nebnext-ultra-ii-directional-rna-library-prep-kit-neb-e7760-an" target="_blank" rel="noopener">NEB</a>, <a href="https://www.lexogen.com/wp-content/uploads/2021/08/015UG009V0260_QuantSeq_Illumina_2021-08-16.pdf#page=6" target="_blank" rel="noopener">QuantSeq</a>, <a href="https://www.lexogen.com/wp-content/uploads/2019/09/095PF191V0120_CORALL_Total-RNA-Seq.pdf" target="_blank" rel="noopener">CORALL</a> and <a href="https://targetepigenomics.org/docs/library_construction_protocol_perlab/Bartolomei_RNAseq_ScriptSeq.pdf#page=3" target="_blank" rel="noopener">ScriptSeq</a>.</p>
 <h3>What does Library selection tell me?</h3>
-<p>SeqOut’s <b>Library selection</b> can describe different steps in one experiment. Hover over a value to see what it means for that run. To see the explanations in the table, choose <b>Additional information → Library preparation → Library selection explained</b>.</p>
+<p>SeqOut’s <b>Library selection</b> can describe different steps in one experiment. Hover over a value to see what it means for that run. For more detail, open a run and expand <b>Library preparation</b>.</p>
 <ul>
 <li><b>cDNA</b> means RNA was copied into DNA. <b>cDNA priming</b> tells you which primer started that copy, such as oligo(dT) or random primers, when the records say so.</li>
 <li><b>RANDOM</b> refers to random fragmentation. A separate label, <b>cDNA_randomPriming</b>, explicitly identifies random primers for copying RNA.</li>
-<li><b>RT-PCR</b> means researchers copied RNA into DNA and amplified the DNA by PCR. <b>RANDOM PCR</b> identifies random primers for PCR. Look under <b>Amplification</b> for both.</li>
+<li><b>RT-PCR</b> means researchers copied RNA into DNA and amplified the DNA by PCR. <b>RANDOM PCR</b> identifies random primers for PCR. Open a run and look under <b>Library preparation → Amplification</b> for both.</li>
 <li><b>PolyA</b> describes the RNA selected. Use <b>RNA enrichment</b> to find runs by the RNAs researchers kept or removed.</li>
 </ul>
 <p>Try searching for <b>PRJNA673133</b>. All 252 runs say cDNA. The sample records describe 108 runs with poly(A) selection, 120 with rRNA depletion and 24 unenriched controls. These counts refer to runs from 63 BioSamples.</p>
@@ -1033,6 +1037,72 @@ function addDuplicateIDs(){
   return ids?ids.filter(id=>id!==v(0,r)).join(', '):null
  })
 }
+let detailGroups,detailColumns45,oldHeaders45,lineage45,linkedPapers45,studyIDs45,sampleIDs45,readDepth45;
+function merged45(name,hint,read){
+ const c=cols.length,d=[],index=new Map(),i=new Uint32Array(data.count);
+ for(const r of all){
+  const x=read(r)||null;
+  if(!index.has(x)){index.set(x,d.length);d.push(x)}
+  i[r]=index.get(x)
+ }
+ cols.push({d,i});labels[c]=fieldNames[c]=name;explain[c]=hint;return c
+}
+const studyFields45=[8,14,15],sampleFields45=[12,27];
+function otherLinks45(r,fields){
+ const ids=new Map();
+ const existing=new Set([46,47,49].flatMap(c=>String(resolved(c,r)||'').split(/\s*;\s*/)));
+ for(const c of fields){
+  for(const id of String(resolved(c,r)||'').split(/\s*;\s*/)){
+   if(id&&!existing.has(id)&&!ids.has(id))ids.set(id,link(c,id,r))
+  }
+ }
+ return ids
+}
+function links45(cell,links){
+ for(const [text,url] of links){
+  if(cell.childNodes.length)cell.append(' | ');
+  cell.append(url?anchor(text,url):text)
+ }
+}
+function papersFor45(r){
+ return citations43[cols[authorColumn].i[r]].map(id=>{
+  const [,url,title,pmid,doi,pmc,retracted]=papers43[id];
+  const label=[title,pmid?'PMID '+pmid:'',retracted?'[retracted]':''].filter(Boolean).join(' · ');
+  return [label||doi||pmc||url,url]
+ })
+}
+function compact45(rankColumns){
+ detailColumns45=detailGroups.flatMap(g=>g[1]);oldHeaders45=detailColumns45.map(heading);
+ if(detailColumns45.length!==89||new Set(oldHeaders45).size!==89)throw Error('Detailed export changed');
+ fieldNames[member11]='Reported fungal species';
+ explain[member11]='Fungi named for this run, including individual species in a mixture when known. A single name alone cannot establish how many species the sample contained.';
+ const names=new Map(rankFields.map(f=>[f.c,f.name])),lineages=new Map();
+ lineage45=merged45('NCBI lineage','All named ranks and clades for the submitted taxon. For a mixture, see Reported fungal species. Use the detailed CSV for separate ranks.',r=>{
+  const id=cols[23].i[r];
+  if(!lineages.has(id))lineages.set(id,rankColumns.filter(c=>v(c,r)).map(c=>(names.get(c)||'Named clades')+' = '+v(c,r)).join(' › '));
+  return lineages.get(id)
+ });
+ const references=new Map();
+ linkedPapers45=merged45('Linked papers','Titles, PubMed IDs when available and links in the same order as Authors. Open a run for the evidence each paper contributed.',r=>{
+  const id=cols[authorColumn].i[r];
+  if(!references.has(id))references.set(id,papersFor45(r).map(([label,url])=>label+' '+url).join(' | '));
+  return references.get(id)
+ });
+ studyIDs45=merged45('Other study IDs','Additional BioProject, study and GEO series accessions. A vertical bar separates distinct IDs.',r=>[...otherLinks45(r,studyFields45).keys()].join(' | '));
+ sampleIDs45=merged45('Other sample IDs','Additional BioSample and archive sample accessions. A vertical bar separates distinct IDs.',r=>[...otherLinks45(r,sampleFields45).keys()].join(' | '));
+ readDepth45=merged45('Read and depth checks','Read length warnings, the count used for the depth check and how the archive counts compare. One paired-end SRA spot can represent two reads.',r=>{
+  const check=v(readCheck,r),unit=v(63,r),comparison=v(67,r);
+  return [check==='No issue flagged'?null:check,unit==='ENA read_count'?'ENA reads':unit,comparison==='SRA source'?'SRA only':comparison].filter(Boolean).join(' · ')
+ });
+ groups=[
+  ['Composition',[61,sourceColumn22,member11,9,lineage45]],
+  ['Library preparation',[assayColumn,strandColumn,enrichmentColumn,primerColumn,35]],
+  ['Publications',[authorColumn,linkedPapers45]],
+  ['Archive links',[54,studyIDs45,sampleIDs45]],
+  ['Instrument and depth checks',[readDepth45,64,66]],
+  ['Duplicates',[55,duplicateIDs]]
+ ];
+}
 function makeGroups(){
  defaultRuns=all.filter(r=>v(origin11,r)==='SeqOut'&&v(55,r)!=='Duplicate');
  baseColumns=views[1].filter(rawcol);
@@ -1053,7 +1123,7 @@ function makeGroups(){
  fieldNames[24]='NCBI phylum';fieldNames[25]='NCBI genus';
  explain[63]='Unit used in the depth checks. SRA spots remain separate from the SeqOut read count.';
  for(const c of [8,12,14,15,27])explain[c]+=' Shown only for a distinct accession that is absent from the source identifier fields.';
- groups=[
+ detailGroups=[
   ['Composition',[61,member11,sourceColumn22,sourceEvidence23,62,memberNote11]],
   ['Library preparation',[assayColumn,strandColumn,methodMeaning,enrichmentColumn,sourceOfEnrichment,primerColumn,amplificationColumn,assayWhy,strandEvidence,enrichmentWhy,basisColumn,69,70,35]],
   ['Publications',[authorColumn,pubUrl11,pubCode11,pubNote11,compare11,methods11,72,73,74,75,76,77,78,79,80]],
@@ -1062,6 +1132,7 @@ function makeGroups(){
   ['Taxonomy',rankColumns],
   ['Duplicates',[duplicateIDs,55,56,57,58,59,60,...files]]
  ];
+ compact45(rankColumns);
  extras=groups.flatMap(g=>g[1]);joinedCols=[...baseColumns,...extras];
  if(new Set(joinedCols).size!==joinedCols.length||new Set(joinedCols.map(heading)).size!==joinedCols.length)throw Error('Repeated field in the displayed schema');
  views[1]=baseColumns;views[8]=joinedCols;
@@ -1192,6 +1263,7 @@ function openColumns(source){
  columnSource=source;
  menuButton(source).setAttribute('aria-expanded','true');
  menuColumns.dataset.source=source;
+ el('menuNote45').textContent=source==='extra'?'For all 89 original fields, see Explanations → Export detailed CSV.':'Changes apply to the table and CSV';
  el('columnTitle').textContent=columnName(source)+' columns';
  const fields=columnFields(source);
  el('columnSummary').textContent=fields.filter(c=>selectedColumns.has(c)).length+' of '+fields.length+' selected';
@@ -1550,7 +1622,7 @@ const inputDescriptions=[
  ['Methods comparison','An automated check for references to species, strains, read layout, platform and RNA enrichment. A paper may describe several experiments.'],
  ['Record source','Whether the run came from SeqOut or the separate ENA supplement.'],
  ['Scientific name with evidence','The archive organism with supported missing names restored. The run details show the submitted name when it was changed.'],
- ['Scientific name evidence','Independent archive and TaxID checks for a blank scientific name. This identifies the submitted organism. Additional fungal species appear in Species counted.'],
+ ['Scientific name evidence','Independent archive and TaxID checks for a blank scientific name. This identifies the submitted organism. The Reported fungal species column includes other identified fungi.'],
  ['Methods check','How the paper’s methods compare with the archive. A possible difference may refer to another experiment in the study.'],
  ['Fungal sample source',tips.sampleSource],
  ['Sample source evidence','What identifies the material used for RNA? See the record or publication linked to this run. The evidence download includes previous values, other sources and checks that left a question open.']
@@ -2060,7 +2132,7 @@ const explain=[
  'The fungal name linked to the archive record. This label can disagree with the actual sample. See Sample composition for that assessment.',
  'Single-end reads cover one end of each fragment. Paired-end reads cover both ends.',
  'The standardized platform for the instrument. The catalog uses product names and run-specific evidence where available. Archive labels can differ.',
- 'This label can describe RNA selection, copying RNA into DNA or amplification. Hover over a value or choose Additional information → Library preparation → Library selection explained.',
+ 'This label can describe RNA selection, copying RNA into DNA or amplification. Hover over a value or open a run and expand Library preparation.',
  'The type of RNA sequencing performed. RNA enrichment affects which transcripts are represented in the library.',
  'The archive count in reads or sequencing spots. One paired-end spot can contain two reads. See Count unit before comparing depths.',
  'Total sequenced bases in billions. One Gb is one billion bases. The CSV contains the exact base count.',
@@ -2201,9 +2273,9 @@ function initHelp(){
  document.addEventListener('scroll',hide,true);window.addEventListener('resize',hide);
  for(const dlg of document.querySelectorAll('dialog'))dlg.addEventListener('close',hide);
  const glossary=el('glossary');
- const fields=joinedCols.slice().sort((a,b)=>heading(a).localeCompare(heading(b),'en'));
+ const fields=[...new Set([...joinedCols,...detailColumns45])].sort((a,b)=>heading(a).localeCompare(heading(b),'en'));
  for(const c of fields){
-  const entry=mk('div');entry.append(mk('dt',heading(c)),mk('dd',explain[c]));glossary.append(entry)
+  const entry=mk('div');entry.append(mk('dt',heading(c)),mk('dd',explain[c]+(joinedCols.includes(c)?'':' Open a run and expand '+detailGroups.find(g=>g[1].includes(c))[0]+' to see this field.')));glossary.append(entry)
  }
  el('lookup').oninput=()=>{
   const term=fieldSearchText(el('lookup').value);
@@ -2296,7 +2368,7 @@ async function details(r,locate=null){
  }
  for(const [i,[title,arr]] of rawGroups().entries())group((supp?'ENA':'SeqOut')+' · '+title,arr,i===0);
  {
-  for(const [title,arr]of groups)group('Additional information · '+title,arr,arr===groups[0][1]||title==='Publications'&&!!el('q').value.trim()&&['author','paper',''].includes(el('searchField').value)||title==='Duplicates'&&!!v(56,r));
+  for(const [title,arr]of detailGroups)group('Additional information · '+title,arr,arr===detailGroups[0][1]||title==='Publications'&&!!el('q').value.trim()&&['author','paper',''].includes(el('searchField').value)||title==='Duplicates'&&!!v(56,r));
   if(v(56,r)){
    const btn=mk('button','Compare matched runs');
    btn.onclick=()=>{el('details').close();focusGroup(v(56,r))};f.append(btn)
@@ -2508,6 +2580,8 @@ function paint(){
      btn.onclick=e=>{e.stopPropagation();focusGroup(v(56,r))};
      td.className=c===56?'ref':'ref matches';td.append(btn)
     }
+    else if(c===linkedPapers45)links45(td,papersFor45(r));
+    else if(c===studyIDs45||c===sampleIDs45)links45(td,otherLinks45(r,c===studyIDs45?studyFields45:sampleFields45));
     else if(c===pubUrl11){td.append(studyLink(x))}
     else if(c===61){
      td.className='composition';td.append(mk('span',v(61,r)));
@@ -2572,7 +2646,7 @@ function paint(){
  el('range').textContent=list.length?fmt(start+1)+'–'+fmt(end)+' of '+fmt(list.length)+' runs':'0 runs';
  el('prev').disabled=el('first').disabled=page===0;el('next').disabled=el('last').disabled=page===lastPage();
  el('page').value=page+1;el('pages').textContent='of '+fmt(lastPage()+1);
- el('page').disabled=!list.length;el('download').disabled=exporting||!list.length||!hasColumns;
+ el('page').disabled=!list.length;el('detailExport45').disabled=exporting||!list.length;el('download').disabled=exporting||!list.length||!hasColumns;
  el('download').title=hasColumns?'Export '+fmt(list.length)+' matching runs with '+views[mode].length+' selected columns':'Choose a column to enable export'
 }
 let authorColumn,papers43,citations43,authorIndex43,publicationIndex43;
@@ -2736,15 +2810,15 @@ function csv(x){
  if(/^[\s\uFEFF]*[+=@-]/.test(x))x="'"+x;
  return '"'+x.replace(/"/g,'""')+'"'
 }
-async function download(){
+async function download(detailed=false){
  if(exporting)return;
  if(timer)refresh();
- if(!list.length||!views[mode].length)return;
+ if(!list.length||(!detailed&&!views[mode].length))return;
  closeColumns();
- const take=list.slice().sort((a,b)=>a-b),visible=views[mode].slice();
- const titles=visible.map(c=>rawcol(c)?data.raw[data.idx[rawIndex(c)]]:heading(c));
+ const take=list.slice().sort((a,b)=>a-b),visible=detailed?[0,...detailColumns45]:views[mode].slice();
+ const titles=detailed?['run_accession',...oldHeaders45]:visible.map(c=>rawcol(c)?data.raw[data.idx[rawIndex(c)]]:heading(c));
  const pieces=['\ufeff',titles.map(csv).join(',')+'\r\n'];
- exporting=true;el('download').disabled=true;
+ exporting=true;el('detailExport45').disabled=el('download').disabled=true;
  const controls=document.querySelectorAll('#seqColumns,#extraColumns,#resetViews');
  for(const btn of controls)btn.disabled=true;
  try{
@@ -2759,10 +2833,10 @@ async function download(){
    el('exportText').textContent='Exporting '+Math.round(i*100/take.length)+'%';
   }
   const a=mk('a');a.href=URL.createObjectURL(new Blob(pieces,{type:'text/csv;charset=utf-8'}));
-  a.download='Fungal_RNAseq_corrected_'+take.length+'_runs.csv';
+  a.download=(detailed?'Fungal_RNAseq_details_':'Fungal_RNAseq_corrected_')+take.length+'_runs.csv';
   document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
  }finally{
-  exporting=false;el('download').disabled=!list.length;el('exportText').textContent='Export CSV';
+  exporting=false;el('detailExport45').disabled=!list.length;el('download').disabled=!list.length||!views[mode].length;el('exportText').textContent='Export CSV';
   for(const btn of controls)btn.disabled=false
  }
 }
@@ -2794,7 +2868,8 @@ async function start(){
  el('first').onclick=()=>{page=0;paint()};el('prev').onclick=()=>{page--;paint()};el('next').onclick=()=>{page++;paint()};el('last').onclick=()=>{page=lastPage();paint()};
  el('page').onchange=()=>{page=(parseInt(el('page').value.replace(/,/g,''),10)||1)-1;paint()};
  el('page').onkeydown=e=>{if(e.key==='Enter')el('page').blur()};
- el('download').onclick=download;const requested=(new URLSearchParams(location.search).get('run')||'').trim().toUpperCase();
+ el('detailExport45').onclick=()=>{el('sources').close();download(true)};
+ el('download').onclick=()=>download();const requested=(new URLSearchParams(location.search).get('run')||'').trim().toUpperCase();
  const validRun=/^[SDCE]RR[0-9]{3,14}$/.test(requested);
  const person=(new URLSearchParams(location.search).get('author')||'').trim();
  if(validRun)el('q').value=requested;

@@ -1,0 +1,90 @@
+﻿Original number,Original group,Detailed CSV heading,Action,Current menu heading,Run details section,Default runs filled,Default distinct values,All runs filled,All distinct values,Reason
+1,Composition,Sample composition,Keep,Sample composition,Composition,153109,13,157116,13,Shows how many fungal species and strains the evidence supports. A name alone cannot establish this.
+2,Composition,Species counted,Rename,Reported fungal species,Composition,147801,2302,151636,2324,"Names the fungi used for filtering. In 3,417 runs the list contains more than one fungus. A submitted scientific name can omit members of a mixture."
+3,Composition,Fungal sample source,Keep,Fungal sample source,Composition,153109,6,157116,6,Describes the material used for RNA extraction. The original isolate’s host can differ from that material.
+4,Composition,Sample source evidence,Details,,Composition,153109,47057,157116,47962,The text and source links explain the sample source assignment. They are most useful beside the run.
+5,Composition,Composition evidence,Details,,Composition,153109,61658,157116,64003,The supporting passage explains the composition label. The table retains the evidence badges and the evidence filter stays available.
+6,Composition,Species evidence,Details,,Composition,22120,192,22598,195,Keeps justification for the species list and any nonfungal context together with the run.
+7,Library preparation,Run cellular resolution,Keep,Run cellular resolution,Library preparation,153109,4,157116,4,Distinguishes cell-level and pooled measurements for this run. The SeqOut single-cell fields describe the study.
+8,Library preparation,Strandedness,Keep,Strandedness,Library preparation,153109,3,157116,3,Strand information is independent of the assay name and can affect reuse.
+9,Library preparation,Library selection explained,Details,,Library preparation,153109,34,157116,34,All 34 selection labels have one explanation apiece. Hover over Library selection or open the run.
+10,Library preparation,RNA enrichment,Keep,RNA enrichment,Library preparation,153109,7,157116,7,Describes the RNA fraction selected. Library selection can instead describe copying RNA or amplifying DNA.
+11,Library preparation,Enrichment source,Details,,Library preparation,153109,15,157116,15,Identifies the evidence for the enrichment decision and belongs beside the explanation.
+12,Library preparation,cDNA priming,Keep,cDNA priming,Library preparation,153109,3,157116,3,"The primer is known in 8,283 runs. This includes 1,709 labeled simply cDNA, so the label alone cannot recover it."
+13,Library preparation,Amplification,Details,,Library preparation,153109,6,157116,6,Each of the 34 selection labels maps to one amplification description. Hover over Library selection for that description.
+14,Library preparation,Run assay evidence,Details,,Library preparation,153109,10321,157116,10766,Provides the basis for the cellular resolution call. Keep the underlying wording with the run.
+15,Library preparation,Strandedness evidence,Details,,Library preparation,153109,103,157116,103,"Explains the strand assignment, including uncertainty, alongside the result."
+16,Library preparation,Enrichment evidence,Details,,Library preparation,153109,11228,157116,11309,Supplies the reasoning and links behind RNA enrichment.
+17,Library preparation,Selection evidence,Details,,Library preparation,1764,200,1764,200,"Documents how the archive’s broad selection label was interpreted for 1,764 runs."
+18,Library preparation,Prep clues in archive,Details,,Library preparation,153109,10,157116,10,An archive clue is an intermediate observation. The enrichment assessment considers all available sources.
+19,Library preparation,Archive evidence,Details,,Library preparation,61682,146,63344,146,Identifies the record supporting the archive clue.
+20,Library preparation,Library protocol,Keep,Library protocol,Library preparation,76958,2865,77981,2897,Protocol wording can identify kits or steps that the short method labels omit.
+21,Publications,Authors,Keep,Authors,Publications,107091,5098,109097,5165,A byline identifies contributors and supports author search. SeqOut’s journal and article IDs serve different purposes.
+22,Publications,Composition publication,Merge,Linked papers,Publications,107091,5075,109097,5133,Show each linked citation once. The original URL used for composition stays in the detailed record.
+23,Publications,Composition article accession,Details,,Publications,96326,23587,98114,23850,Records the accession used to connect a paper with the sample. It helps check the link.
+24,Publications,Article assessment,Details,,Publications,153109,7987,157116,8107,Describes how the article was assessed for this run. A linked paper alone does not verify the sample.
+25,Publications,Methods check,Details,,Publications,153109,4,157116,4,"Reports the status of the methods review, separate from the biological result."
+26,Publications,Methods comparison,Details,,Publications,82151,188,83649,189,Text matches can refer to other samples in a study. Keep them available for inspection.
+27,Publications,Prior library review,Details,,Publications,153109,11,157116,11,Preserves the earlier assessment for comparison with the current one.
+28,Publications,Reviewed library prep,Details,,Publications,10397,7,10425,7,A paper-based assessment can apply to one study arm. The current enrichment column incorporates the applicable evidence.
+29,Publications,Library paper notes,Details,,Publications,35982,176,36449,176,Review notes explain the interpretation of the library methods.
+30,Publications,Library paper section,Details,,Publications,33365,912,33769,920,Identifies the location of a methods passage in the linked article.
+31,Publications,Library article,Merge,Linked papers,Publications,94312,4655,96033,4709,Keep a different library paper when it has a distinct identifier. Preserve the original URL and role in the detailed record.
+32,Publications,Library article accession,Details,,Publications,80229,5349,81758,5420,Records which accession links the library paper to the study or sample.
+33,Publications,Library platform evidence,Details,,Publications,58830,3,60075,3,Documents the platform mentioned in the paper. The instrument and platform columns show the run-level result.
+34,Publications,Paper vs. archive,Details,,Publications,19691,4,19946,4,"Preserves the comparison of the paper and archive, including disagreements."
+35,Publications,Library study signal,Details,,Publications,22968,6,23344,6,A phrase in study methods may describe a different library. Keep the clue in context.
+36,Archive links,Linked BioProject,Merge,Other study IDs,Archive links,13756,1885,15905,2022,Collect extra BioProject accessions with other study IDs. Each distinct identifier remains available.
+37,Archive links,Linked archive study,Merge,Other study IDs,Archive links,56404,2720,57354,2776,Group archive study accessions with related project IDs. Repeated IDs appear once.
+38,Archive links,Linked BioSample,Merge,Other sample IDs,Archive links,10921,9629,11114,9792,Group additional BioSample accessions with archive sample IDs. Keep study and sample identifiers separate.
+39,Archive links,Linked archive sample,Merge,Other sample IDs,Archive links,139115,115916,140973,117447,Retain archive sample accessions even when the run already has a different BioSample ID.
+40,Archive links,Linked GEO series,Merge,Other study IDs,Archive links,1201,56,1220,56,"Include distinct GEO series IDs with project and study IDs. Only 1,201 default runs use this field."
+41,Archive links,Sample strain,Keep,Sample strain,Archive links,98764,15293,100033,15468,The submitter’s strain designation may be absent from the formal taxonomy. Both sources remain available.
+42,Archive links,Run archive,Keep,Run archive,Archive links,153109,3,157116,5,Identifies the source of the run record. The SeqOut study source may differ.
+43,Archive links,Metadata sources,Details,,Archive links,153109,19,157116,21,Lists other databases consulted for verification. They need not be the primary run archive.
+44,Archive links,Review notes,Details,,Archive links,13403,117,13611,118,Keeps exceptions and review comments with the record.
+45,Archive links,Correction basis,Details,,Archive links,16048,14,17605,16,Explains supported corrections. Original values and reasons also remain available in the run view.
+46,Instrument and depth checks,Instrument family,Details,,Instrument and depth checks,153109,36,157116,36,Each of 58 instrument labels maps to one of 36 families. Use the Instrument filter for families or the SeqOut model for detail.
+47,Instrument and depth checks,Instrument note,Details,,Instrument and depth checks,1182,403,1597,757,"Explains model exceptions for 1,182 runs. The table retains the model itself."
+48,Instrument and depth checks,Read check,Merge,Read and depth checks,Instrument and depth checks,153109,4,157116,4,Show read length warnings beside the depth check. An ordinary result needs no separate success flag.
+49,Instrument and depth checks,Read evidence,Details,,Instrument and depth checks,153109,5,157116,5,Keeps the reason for a read warning with the underlying metadata.
+50,Instrument and depth checks,Depth source,Merge,Read and depth checks,Instrument and depth checks,149992,2,152022,2,The count unit already identifies ENA or SRA wherever the source is present.
+51,Instrument and depth checks,Depth unit,Merge,Read and depth checks,Instrument and depth checks,149992,2,152022,2,Keep the unit with the archive and count comparison so reads and spots remain distinguishable.
+52,Instrument and depth checks,SRA spots,Keep,SRA spots,Instrument and depth checks,149915,146973,151942,147329,SRA spots can differ from read counts. They can also be available when the SeqOut count is missing.
+53,Instrument and depth checks,SRA spots with mates,Keep,SRA spots with mates,Instrument and depth checks,149915,95979,151942,96297,Identifies how many spots have mates. Layout alone cannot give this number.
+54,Instrument and depth checks,Depth comparison,Merge,Read and depth checks,Instrument and depth checks,153109,10,157116,10,Keep disagreements about counts and bases next to the units being compared.
+55,Instrument and depth checks,Date source,Details,,Instrument and depth checks,153109,4,157116,5,Describes the origin of the release date. The date itself stays in SeqOut.
+56,Taxonomy,Kingdom,Merge,NCBI lineage,Taxonomy,153109,1,157116,1,All default records have the same kingdom. The lineage still identifies it.
+57,Taxonomy,Subkingdom,Merge,NCBI lineage,Taxonomy,149151,1,153093,1,Only one subkingdom appears where assigned. Missing ranks stay blank in detailed exports.
+58,Taxonomy,NCBI phylum,Merge,NCBI lineage,Taxonomy,152802,17,156803,17,Place the phylum in the lineage with the other named ancestors. The phylum filter remains available.
+59,Taxonomy,Subphylum,Merge,NCBI lineage,Taxonomy,151268,15,155264,15,Show subphylum only where NCBI assigns one.
+60,Taxonomy,Class,Merge,NCBI lineage,Taxonomy,152256,53,156248,53,Keep class in rank order within the lineage.
+61,Taxonomy,Subclass,Merge,NCBI lineage,Taxonomy,48318,13,50007,13,Use the rank label to distinguish subclass from class wherever available.
+62,Taxonomy,Order,Merge,NCBI lineage,Taxonomy,152011,150,156000,150,Retain order as a named level of the lineage.
+63,Taxonomy,Suborder,Merge,NCBI lineage,Taxonomy,9817,22,10261,22,Suborder applies to a subset of runs and fits between order and family.
+64,Taxonomy,Superfamily,Merge,NCBI lineage,Taxonomy,86,1,86,1,Only 86 runs have a superfamily. Keep it in the lineage where supplied.
+65,Taxonomy,Family,Merge,NCBI lineage,Taxonomy,150929,431,154900,431,Keep family with the other named ancestors.
+66,Taxonomy,Subfamily,Merge,NCBI lineage,Taxonomy,122,7,124,7,Only 122 runs have a subfamily. Include the rank where supplied.
+67,Taxonomy,NCBI genus,Merge,NCBI lineage,Taxonomy,152370,1030,156359,1034,Keep the genus assigned by NCBI alongside the species or broader taxon.
+68,Taxonomy,Subgenus,Merge,NCBI lineage,Taxonomy,9743,6,9990,6,Show subgenus only where the record supplies one.
+69,Taxonomy,Section,Merge,NCBI lineage,Taxonomy,1634,14,1683,15,Section provides intermediate detail for some genera.
+70,Taxonomy,Species group,Merge,NCBI lineage,Taxonomy,12226,10,12658,10,A species group is broader than a species. Label its rank explicitly.
+71,Taxonomy,NCBI species,Merge,NCBI lineage,Taxonomy,151203,2684,155182,2705,Keep the submitted species-rank ancestor. Reported fungal species can include several taxa or reflect different names.
+72,Taxonomy,Subspecies,Merge,NCBI lineage,Taxonomy,80,4,80,4,Retain the subspecies rank for the 80 runs where it is available.
+73,Taxonomy,Variety,Merge,NCBI lineage,Taxonomy,156,18,156,18,Retain the variety rank for the 156 runs where it is available.
+74,Taxonomy,Form,Merge,NCBI lineage,Taxonomy,103,1,103,1,One form occurs across 103 runs. Preserve that value with its rank.
+75,Taxonomy,Forma specialis,Merge,NCBI lineage,Taxonomy,1995,31,2020,31,Label this specialized rank separately from form within the lineage.
+76,Taxonomy,NCBI strain,Merge,NCBI lineage,Taxonomy,10449,404,10616,405,Preserve the NCBI strain even when the submitter’s strain label is absent or different.
+77,Taxonomy,Isolate,Merge,NCBI lineage,Taxonomy,1,1,1,1,Only one default run has an NCBI isolate. Keep its rank in the lineage.
+78,Taxonomy,Named clades,Merge,NCBI lineage,Taxonomy,153109,8,157116,8,"Show named clades together at the end of the lineage, separate from the ranked ancestors."
+79,Duplicates,Duplicate run IDs,Keep,Duplicate run IDs,Duplicates,3372,3372,6969,6969,"Names other runs in the same confirmed data group, including copies hidden by default."
+80,Duplicates,Duplicate status,Keep,Duplicate status,Duplicates,153109,4,157116,5,"Distinguishes representatives, copies, unresolved checks and confirmed status. IDs alone cannot distinguish all outcomes."
+81,Duplicates,Representative,Details,,Duplicates,3372,3372,6969,3373,Identifies the accession chosen for a duplicate group. The comparison view also shows it.
+82,Duplicates,Group size,Details,,Duplicates,3372,4,6969,4,Confirmed group size is the number of other IDs plus this run. It remains explicit in the detailed file.
+83,Duplicates,Match evidence,Details,,Duplicates,153109,17,157116,17,Specifies what the duplicate check used. A match decision and its evidence answer different questions.
+84,Duplicates,Audit notes,Details,,Duplicates,2750,1863,4932,3900,Documents exceptions in the duplicate review.
+85,Duplicates,Review links,Details,,Duplicates,770,770,808,796,Possible matches require review. Keep them separate from confirmed duplicate IDs.
+86,Duplicates,NCBI RunHash,Details,,Duplicates,149609,149606,151584,149977,A technical fingerprint supports duplicate checks. Retain the exact value for reproducibility.
+87,Duplicates,NCBI ReadHash,Details,,Duplicates,149609,149241,151584,149599,The read fingerprint serves a different check from RunHash. Both remain available for verification.
+88,Duplicates,submitted MD5,Details,,Duplicates,19544,19544,21166,21026,Submitted file checksums identify specific files. Keep them together with the file information.
+89,Duplicates,submitted bytes,Details,,Duplicates,20316,20309,22464,22289,Submitted file sizes measure storage in bytes. SeqOut base counts measure sequence length.
