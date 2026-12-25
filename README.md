@@ -49,30 +49,39 @@ We excluded **83 plant controls** where fungal input was absent or could not be 
 
 ## RNA enrichment
 
-**Unknown** covers missing, incomplete, ambiguous and conflicting evidence. A protocol that omits poly(A) selection may leave rRNA treatment unspecified. Assigning unenriched total RNA requires evidence that neither treatment was used. The archive’s cDNA, RT-PCR or primer labels alone cannot answer this question. Open a run for **Enrichment source** and **Enrichment evidence**.
+The December 25 follow-up screened the **116,135** runs previously labeled Unknown in the default SeqOut view. We assigned **12,847** of them to existing categories. The original SeqOut fields and all previously assigned enrichment methods remain unchanged. Open a run and look under **Library preparation** for **Enrichment source** and **Enrichment evidence**.
 
-| RNA enrichment | Default runs | Evidence used |
-|---|---:|---|
-| Poly(A) selection | 30,165 | The assigned library uses poly(A) selection or mRNA affinity capture. |
-| rRNA depletion | 6,354 | The records describe removal of ribosomal RNA during library preparation. |
-| Targeted fraction or control | 372 | A restricted RNA fraction or experimental control is identified. |
-| Targeted fraction + rRNA depletion | 103 | A targeted fraction and rRNA removal are documented for the same library. |
-| Unenriched total RNA | 34 | An explicitly unenriched sample or a documented total RNA protocol with rRNA retained and poly(A) selection omitted. |
-| Poly(A) selection + rRNA depletion | 26 | The protocol applies both treatments to the same library. |
-| Unknown | 116,135 | Available evidence cannot establish a single preparation. |
-| **Total** | **153,189** | |
+| RNA enrichment | Previous runs | Change | Current runs | Interpretation |
+|---|---:|---:|---:|---|
+| Poly(A) selection | 30,165 | +8,406 | 38,571 | Physical capture or purification of polyadenylated transcripts. |
+| rRNA depletion | 6,354 | +2,312 | 8,666 | Ribosomal RNA removed without another documented selection step. |
+| Targeted fraction + rRNA depletion | 103 | +1,228 | 1,331 | A selected fraction, such as newly synthesized RNA, also underwent rRNA removal. |
+| Targeted fraction or control | 372 | +767 | 1,139 | Specific RNA, subcellular fraction or experimental control. |
+| Unenriched total RNA | 34 | +71 | 105 | Unselected total RNA with rRNA retained and no natural poly(A) selection. |
+| Poly(A) selection + rRNA depletion | 26 | +63 | 89 | Evidence for both treatments in the same preparation. |
+| Unknown | 116,135 | -12,847 | 103,288 | The available evidence is missing, ambiguous or conflicting. |
+| **Total** | **153,189** | **0** | **153,189** | |
 
-The December 25 audit rechecked **157,279** original accessions. Archived protocols or experiment designs were available for 136,826. The audit compared sample titles, archive selection fields, protocols, available sample attributes and 10,425 saved run-level preparation reviews. It used automated checks with additional examination of conflicting and multi-method records. It did not independently reread every publication.
+**Why so many unknowns?** A study can extract total RNA and then select mRNA or remove ribosomal RNA. The extraction step, a cDNA label, an oligo(dT) primer or a general library kit cannot establish which fraction was sequenced. Even an explicit statement that poly(A) selection was omitted leaves the rRNA treatment open. We keep conflicting or unmatched experimental groups Unknown.
 
-In the current default view, the audit assigned a supported method to **1,279** formerly unresolved runs, moved **1,121** previous assignments to Unknown and corrected **25** to a different category. This includes 17 small RNA libraries and eight poly(A) libraries. The 1,403 runs with multiple inconclusive clues, 39 conflicting records and 33 with missing depletion information all appear as Unknown. The **Prior library review** and archive signals preserve earlier evidence separately from this assessment.
+### How the evidence was checked
 
-For example, [PRJNA352693](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA352693) describes two alternative preparations. The sample titles assign eight runs to poly(A) selection and four to rRNA depletion. In [PRJNA1119926](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1119926), the omission of poly(A) selection alone leaves 33 runs Unknown.
+- We searched for linked papers using publication identifiers, sample and study accessions, archive cross-references and available original texts. The default-view screen covered **3,816** candidate article texts. For **38,204** runs we found no candidate paper, and for another **7,656** the citation lacked an eligible text in the screen. Some records have additional evidence from a separately reviewed source, abstract or sample record. This was a text screen followed by focused methods reviews, not a full manual reading of every paper.
+- Publications supported **10,049** new assignments across **497** articles, including **450** also supported by GEO. Another **2,798** used GEO sample records alone. Each run contributes once. Of the publication-based assignments, **1,185** came from automated matching of organism, accession and preparation wording. They are marked as provisional in the evidence. Use **Enrichment source** to separate automated checks from individually assessed groups.
+- The original archive review checked protocols, study designs, run titles, selection fields, attributes and prior preparation reviews. In the follow-up, a shared project identifier alone was insufficient when an article described several preparations. Study-level evidence can still miss unreported exceptions. Candidate papers and strong accession matches in the screen are leads, independent of the final run classification.
 
-[Download the enrichment audit](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Enrichment_audit.zip) for one tab-separated row per retained accession. Filter `default_view` to 1 to reproduce the displayed counts. It includes the previous label, updated label, source and reason. Where present, `evidence_ids` refer to the lab’s earlier evidence register. These identifiers document the previous assessment. Source records and available article links can be opened from the run in the browser.
+### Examples you can reproduce
+
+- Search for `"Two rounds of oligo(dT) capture"`. The [yeast isolate series](https://pmc.ncbi.nlm.nih.gov/articles/PMC11176082/#Par33) has **1,048 runs** under **Poly(A) selection**. Repeating the same purification does not add another method. The article reports 1,046 samples. The archive counts sequencing runs. In a [separate eight-run series](https://pmc.ncbi.nlm.nih.gov/articles/PMC11363252/#s13), the authors also used riboPOOL, so those eight appear under **Poly(A) selection + rRNA depletion**.
+- Search for `"4TU nascent RNA capture"`. All **879 runs** appear under **Targeted fraction + rRNA depletion**. The [library preparation](https://pmc.ncbi.nlm.nih.gov/articles/PMC12882699/#P41) selected newly synthesized RNA and then removed rRNA. The ordinary rRNA depletion filter excludes these libraries.
+- The **71** new unenriched total RNA runs come from eight articles. Enrichment alone does not establish assembly suitability. For example, [24 runs used size-selected 30–50 nt fragments](https://pmc.ncbi.nlm.nih.gov/articles/PMC6382079/#P38), and [another six retained a high proportion of rRNA](https://pmc.ncbi.nlm.nih.gov/articles/PMC3276176/#s15).
+- The [paper for GSE342733](https://pmc.ncbi.nlm.nih.gov/articles/PMC13729134/#s4-4) reports Ribo-Zero and [a corresponding GEO sample](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9937389) describes poly(A) capture. These four runs remain Unknown. Two different accounts do not establish sequential treatment.
+
+[Download the enrichment audit](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Enrichment_audit.zip). Filter `default_view` to 1 to reproduce the counts. The archive includes the complete run table, search coverage for every previous Unknown, separate paper and GEO evidence tables with locations and limitations, and a list of the 71 newly identified unenriched runs. The summary above refers to the default view. The files also cover the additional ENA records and hidden duplicates.
 
 ## Browse and export
 
-- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-17) in a recent desktop browser. The first load is about 76 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
+- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-18) in a recent desktop browser. The first load is about 76 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
 - Search by run, BioProject, species, strain or keyword. Multiple choices within one filter match any selected value. Different filters apply together. Taxonomic rank selections must match the same organism. See the [instrument reference](INSTRUMENTS.md) for standardized names.
 - **Cellular resolution** indicates the 3,120 supported single-cell libraries and 1,000 documented bulk libraries. Unspecified means cellular resolution is unresolved. **Assay type**, **Strandedness** and **RNA enrichment** are separate attributes.
 - **Reset filters** restores the default run filters and hides duplicate copies. It keeps your column choices. Clear **Record source** to include the 411 additional ENA runs. Clear **Duplicate runs** as well to see all 157,196 accessions. Ambiguous duplicate matches stay visible.
