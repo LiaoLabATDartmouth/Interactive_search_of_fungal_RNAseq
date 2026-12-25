@@ -424,15 +424,75 @@ body{gap:11px}
  #range46{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-height:530px){.filterSearch46 p{display:none}.filterSearch46,.actions46,#filterMenu46 .dhead{padding:6px 12px}}
+#advancedButton47{margin-left:7px;align-self:stretch;height:auto;font-size:13px;font-weight:580;color:#0c6259;border-color:#abcac2;padding-inline:11px}
+#advancedButton47:hover{background:#e5f3ef}
+#advanced47[open]{display:flex;flex-direction:column;overflow:hidden;width:min(700px,95vw);max-height:92dvh}
+#advanced47 .body47{padding:16px 21px;overflow:auto;display:grid;gap:13px;flex:auto;min-height:0}
+#advanced47 p,#partHint47{color:#415e59;line-height:1.46;font-size:13px}
+#advanced47 b{font-weight:640;color:#214d46}
+.line47{display:grid;grid-template-columns:1.2fr .9fr 1.2fr;gap:10px}
+#advanced47 label{min-width:0;font-size:12px;display:grid;gap:6px;color:#365653;font-weight:600}
+#advanced47 :is(input,textarea,select){width:100%;min-width:0;display:block;height:37px;font-size:14px;padding-left:10px;font-weight:400}
+#advanced47 textarea{font-family:inherit;color:var(--ink);height:auto;min-height:70px;border-radius:8px;border:1px solid #b6cbc5;padding:10px;resize:vertical;line-height:1.44}
+#advanced47 textarea:focus-visible{outline:2px solid var(--teal)}
+#advanced47 .actions46{border-top:1px solid var(--line);justify-content:space-between}
+#partHint47{font-size:12px;margin-top:-6px}
+.join47{display:flex;gap:7px;flex-wrap:wrap}
+.join47 button{height:32px;color:#145950;font-weight:580;font-size:13px}
+#examples47{display:grid;gap:5px;justify-items:start;color:#294c49;font-size:13px;min-width:0}
+#examples47 button{background:#f0f7f5;border:none;color:#105e56;height:auto;white-space:normal;overflow-wrap:anywhere;text-align:left;font-size:13px;line-height:1.4;padding:6px 9px}
+#examples47 button:hover{background:#dfeee9}
+#feedback47,#error47{color:#8b4115;background:#fff6e9;line-height:1.5;padding:7px 11px;border-radius:7px;font-size:13px;overflow-wrap:anywhere}
+#feedback47{display:flex;align-items:center;justify-content:center;gap:12px}
+#feedback47[data-pending=yes]{color:#205f58;background:#e4f1ed}
+#feedback47 button{height:28px;flex:none;font-size:12px}
+#filterHelp46 button{display:inline;padding:0;height:auto;border:none;color:var(--teal);text-decoration:underline;font:inherit;font-weight:600}
+#partField47 optgroup,#searchField optgroup{font-weight:600}
+#partField47 option,#searchField option{font-weight:400}
+@media(max-width:700px){
+ .line47{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+ .line47 label:nth-child(3){grid-column:1/-1}
+ #advanced47 :is(input,textarea,select){font-size:16px}
+ #advanced47 .body47{padding:13px;gap:11px}
+ #advancedButton47{font-size:12px;padding:0 7px;margin-left:4px}
+ .search43 #searchField{width:109px}
+}
+@media(max-width:445px){
+ .search43{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 8px}
+ .search43 #searchField{width:100%;border-radius:8px;border-right:1px solid #bccfc9;height:34px}
+ .search43 .find{grid-column:1/-1;grid-row:2}
+ .search43 .find input{border-radius:8px}
+}
 </style>
 </head>
 <body>
 <header><div class="meta">
 <svg class="logo" viewBox="0 0 56 56" aria-hidden="true"><rect x="1" y="1" width="54" height="54" rx="14" fill="#dceee6"/><g stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M10 28Q11 11 28 11Q44 11 46 28Q28 35 10 28Z" fill="#fbfdfa"/><path d="M10 28Q26 21 46 28M20 26L26 30M15 27L23 30M28 26V31M35 26L30 30M40 27L33 30M25 32Q25 39 21 44Q28 46 35 44Q31 39 31 32M18 21Q20 16 26 16"/></g></svg>
 <div><h1>Fungal <span style="white-space:nowrap">RNA-seq</span></h1><p class="subtitle">Last updated 25 Dec 2026</p></div></div>
-<div class="search43" role="search"><select id="searchField" aria-label="Search field" disabled></select><label class="find"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" placeholder="Search by author, species, accession or keyword" aria-label="Search all run metadata" autocomplete="off"></label></div>
+<div class="search43" role="search"><select id="searchField" aria-label="Search field" disabled></select><label class="find"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" placeholder="Search by author, species, accession or keyword" aria-label="Search all run metadata" autocomplete="off"></label><button id="advancedButton47" type="button" aria-haspopup="dialog" aria-controls="advanced47" disabled>Advanced</button></div>
 <div class="action"><button id="about"><span>Explanations</span></button><button id="download" class="main" disabled><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10 2v11M5 8l5 5 5-5M3 13v4h14v-4"/></svg><span id="exportText">Export CSV</span></button></div>
 </header>
+<div id="feedback47" hidden role="status"><span></span><button type="button" id="clearQuery47">Clear search</button></div>
+<dialog id="advanced47" aria-labelledby="title47">
+ <div class="dhead"><h2 id="title47">Advanced search</h2><button class="close" aria-label="Close">×</button></div>
+ <div class="body47">
+  <p>Combine conditions with <b>AND</b> to require both or <b>OR</b> to accept either. AND runs first. Use parentheses to group alternatives and quotes to keep a phrase together.</p>
+  <div class="line47">
+   <label>Field<select id="partField47"></select></label>
+   <label>Match<select id="partOp47"></select></label>
+   <label>Value<input id="partValue47" autocomplete="off"></label>
+   <datalist id="sampleLabels47"></datalist>
+  </div>
+  <div id="partHint47"></div>
+  <div class="join47"><button id="append47" type="button">Add condition</button><button id="or47" type="button">Add with OR</button></div>
+  <label>Search expression<textarea id="expression47" spellcheck="false" rows="3" placeholder='author:Cramer AND (species:"Aspergillus fumigatus" OR strain:CEA10)'></textarea></label>
+  <div id="error47" role="alert" hidden></div>
+  <div id="examples47"><strong>Try an example</strong><button type="button">sample_strain=SC5314</button><button type="button">author:Cramer AND species:"Aspergillus fumigatus"</button><button type="button">(protocol:"Ribo-Zero" OR protocol:"RiboMinus") AND gb&gt;=1</button></div>
+  <p>Choose <b>Sample strain</b> for the label submitted with a sample. <b>Strain</b> searches both that label and the NCBI strain. A protocol match finds a mention of a method or kit. Check the run details for evidence of what the researchers used.</p>
+ </div>
+ <div class="actions46"><button id="empty47" type="button" class="plain">Clear expression</button><button id="run47" type="button" class="main">Search</button></div>
+</dialog>
+
 <div class="displaybar" role="group" aria-label="Columns to display">
  <strong class="displayTitle">Columns to display</strong>
  <button type="button" id="seqColumns" class="columnTrigger" aria-haspopup="dialog" aria-expanded="false" aria-controls="columnMenu" disabled><span>SeqOut</span><span class="fieldCount" id="seqCount"></span></button>
@@ -459,7 +519,7 @@ body{gap:11px}
 <dialog id="filterMenu46" aria-labelledby="filterHeading46" aria-describedby="filterHelp46">
  <div class="dhead"><h2 id="filterHeading46">Add filters</h2><button class="close" aria-label="Close">×</button></div>
  <div class="filterSearch46">
-  <p id="filterHelp46">Choose the filters to show above the table. You can filter on hidden columns.</p>
+  <p id="filterHelp46">Choose categories to filter your runs. Use <b>Taxonomy</b> for species and <button type="button" id="searchInstead47">Advanced search</button> for strain labels, authors, papers, protocols and numeric ranges.</p>
   <input id="findFilters46" type="search" placeholder="Find a filter by column name or CSV header" aria-label="Find a filter" autocomplete="off" autofocus>
  </div>
  <div id="quick46"><button id="toSeq46" type="button">SeqOut</button><button id="toExtra46" type="button">Additional information</button></div>
@@ -473,23 +533,6 @@ body{gap:11px}
   <button type="button" class="main" id="applyFilters46">Apply filters</button>
  </div>
 </dialog>
-<dialog id="editFilter46" aria-labelledby="fieldHeading46" aria-describedby="fieldHelp46">
- <div class="dhead"><h2 id="fieldHeading46"></h2><button class="close" aria-label="Close">×</button></div>
- <form id="fieldForm46">
-  <div class="fieldBody46">
-   <p id="fieldHelp46"></p>
-   <select id="operator46" aria-label="Match condition"></select>
-   <div id="textInputs46">
-    <textarea rows="4" id="terms46" placeholder="One value per line" aria-label="Filter values"></textarea>
-    <p id="termsHint46"></p>
-   </div>
-   <div id="range46"><label><span>Minimum</span><input id="low46"></label><label><span>Maximum</span><input id="high46"></label></div>
-   <p id="progress46" role="status" hidden></p>
-  </div>
-  <div class="actions46"><button type="button" class="plain" id="clearField46">Clear</button><button type="button" id="cancelField46">Cancel</button><button type="submit" class="main" id="matchField46">Apply</button></div>
- </form>
-</dialog>
-
 <section class="filters" aria-label="Filter runs">
 <div id="rankbar" role="group" aria-label="Filter by NCBI taxonomic rank"><strong>Taxonomy</strong></div>
 <label><span>Sample composition</span><select id="scope"><option value="">All compositions</option></select></label>
@@ -504,7 +547,7 @@ body{gap:11px}
 <label><span>Platform</span><select id="platform"><option value="">All platforms</option></select></label>
 <label class="instrumentSpan"><span>Instrument</span><select id="instrument"><option value="">All instruments</option></select></label>
 <label><span>Release year</span><select id="year"><option value="">All years</option></select></label>
-<label><span>Minimum bases (Gb)</span><input type="number" id="min" min="0" step="any" placeholder="Any depth"></label>
+
 <label><span>RNA enrichment</span><select id="enrichment"><option value="">All RNA fractions</option></select></label>
 
 </section>
@@ -545,15 +588,21 @@ body{gap:11px}
 <dialog id="sources"><div class="dhead"><h2>Explanations</h2><button class="close" aria-label="Close">×</button></div>
 <div class="prose">
 <p>Each row is one sequencing run. Click a row for its full record, including hidden fields. Open any filter for its definition, or hover over a label or column heading. Within a filter, a run can match any selected value. Different filters apply together. Select a heading to sort. Complete run and BioProject accessions match exactly.</p>
+<h3>How do I combine searches?</h3>
+<p>Select <b>Advanced</b> to build a search, or type directly into the search bar. <b>AND</b> requires both conditions. <b>OR</b> accepts either. AND runs first unless you use parentheses. Put phrases and literal words such as “and” in double quotes. Search ignores capitalization. Use <b>:</b> to search within a field and <b>=</b> to match a whole value.</p>
+<p>Try <code>author:Cramer AND species:"Aspergillus fumigatus"</code> or <code>(protocol:"Ribo-Zero" OR protocol:"RiboMinus") AND gb&gt;=1</code>. A field chosen beside the search bar applies to terms without a field name. The general search covers the main catalog fields. Select an archive column to scan its full text locally.</p>
+<h3>Where should I look for a strain?</h3>
+<p>Use <b>Taxonomy → Species</b> for named fungi, including members of a mixture. <b>NCBI strain</b> uses formal taxonomy entries. The submitted <b>Sample strain</b> can identify many more runs. Use <code>sample_strain=SC5314</code> for the exact label or <code>strain:SC5314</code> to include mentions in either strain field, including possible derivatives and mixtures.</p>
+<p>Keep <b>Reported fungal species</b> in the table to see which fungi were identified, and <b>NCBI lineage</b> to review the submitted taxon’s ranks. A single name cannot establish sample purity.</p>
 <h3>How do I add a filter?</h3>
 <p>Under <b>Columns to filter</b>, choose <b>Add filters</b>. Search both lists by column name or CSV header. Check the fields you want, choose <b>Apply filters</b>, then set the values above the table. A column can stay hidden while you filter on it. <b>Columns to display</b> controls the table and regular CSV.</p>
-<p>Choose multiple categories or enter one text value per line. Any selection within a field can match. Each run must match every field you use. Numeric and date ranges include both endpoints. Blank means the field has no value. An explicit label such as Unknown is a value.</p>
+<p>Each category has a short description and a run count. Runs can match any selection in one field and must match every field you use. Blank means no value was recorded. Unknown means the assessment could not be made.</p>
 <p>Remove a filter with × or uncheck it in <b>Add filters</b>. Removing a filter clears its condition. <b>Reset filters</b> clears all conditions while keeping the controls you chose. Use <b>Add filters → Restore defaults → Apply filters</b> to restore the original controls. The taxonomy menus always stay available.</p>
 <h3>Where can I find the supporting evidence?</h3>
 <p>Open a run to see the records behind each assessment, individual taxonomy ranks and duplicate checks. The detailed CSV includes the run accession and all 89 original additional fields for the runs matching your filters. Filter first to keep the file small.</p>
 <p class="evidence45"><button type="button" id="detailExport45" class="main" disabled>Export detailed CSV</button> <a href="https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/blob/main/COLUMN_AUDIT.md" target="_blank" rel="noopener noreferrer">Where each field moved</a></p>
 <h3>How do I search for an author?</h3>
-<p><b>All fields</b> includes authors, species, accessions and keywords. Choose <b>Author</b> beside the search box to search only the bylines of linked publications. Try <b>Cramer</b> to find everyone with that surname, or <b>Robert A. Cramer</b> to narrow the results. Name order, accents and periods in initials don’t matter. A surname works best when the record gives initials only.</p>
+<p><b>General search</b> includes authors, species, accessions and keywords. Choose <b>Author</b> beside the search box to search only the bylines of linked publications. Try <b>Cramer</b> to find everyone with that surname, or <b>Robert A. Cramer</b> to narrow the results. Name order, accents and periods in initials don’t matter. A surname works best when the record gives initials only.</p>
 <p>Open a run and expand <b>Additional information · Publications</b> for the authors and a link to each paper. To include names in the table and CSV, choose <b>Additional information → Publications → Authors</b>. The search works even when the column is hidden.</p>
 <p>We found bylines for all 107,091 default runs with linked papers. The other 46,018 have no linked paper in this catalog. A paper can reuse published data, so the authors may differ from the people who submitted the run. Some publication records list only initials or omit contributors.</p>
 <h3>Display options and colors</h3>
@@ -613,11 +662,14 @@ body{gap:11px}
 <p>Menus rank options by matching run count. Unknown marks an assessment with insufficient evidence. Unspecified is retained for missing archive labels and instrument models. Both sort last. Counts descend within each group, with alphabetical ties. Options return when you broaden your search or filters. To remove a previous choice that no longer matches, click the selected count and uncheck it. Each count in parentheses is for that option alone under your other filters. The total at the bottom of the menu combines your choices and counts each run once. Some records have missing values.</p>
 <h3>How do taxonomic ranks work?</h3>
 <p>The menus include only fungal lineages. Choose a rank in <b>Taxonomy</b> to see its names in descending order by run count. For instance, choose Ascomycota under Phylum, then open Genus. The catalog uses the 24 December 2026 <a href="https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/" target="_blank" rel="noopener">NCBI Taxonomy snapshot</a>. A run can lack a particular rank. These gaps stay blank in exports and appear as dashes in the Taxonomy section.</p>
-<p>The taxonomy controls use the ranks present in the retained records. <b>Strain</b> in the Taxonomy controls refers to an NCBI strain node. The submitter’s separate strain label is preserved. Named clades are listed separately because a lineage can contain several.</p>
+<p>Taxonomy covers 22 ranks starting at Kingdom. <b>NCBI strain</b> shows the strain in the recorded lineage. For the label entered by the researchers, select <b>Sample strain</b> in Advanced search. A lineage can include several named clades.</p>
 <h3>What is strandedness?</h3>
 <p><b>Stranded</b> means the library preserves which DNA strand the RNA was transcribed from. <b>Unstranded</b> means that information was lost. The <a href="https://github.com/enasequence/webin-xml/blob/master/src/main/resources/uk/ac/ebi/ena/sra/schema/SRA.experiment.xsd#L37-L48" target="_blank" rel="noopener">archive strategy ssRNA-seq</a> indicates strand-specific sequencing. A generic RNA-seq label, read layout or poly(A) selection alone cannot tell you the strand status.</p>
 <p><b>Unknown</b> combines missing, ambiguous and conflicting evidence. Open a run to see which reason applies under <b>Strandedness evidence</b>. For example, 20 default runs report ssRNA-seq alongside a protocol indicating unstranded preparation. They remain unresolved. No raw reads were tested. The column does not establish whether read 1 follows the sense or antisense strand.</p>
 <p>We checked the assay, experiment and sample metadata, library protocols and selected kits with documentation from <a href="https://knowledge.illumina.com/library-preparation/rna-library-prep/library-preparation-rna-library-prep-reference_material-list/000002238" target="_blank" rel="noopener">Illumina</a>, <a href="https://www.neb.com/en/faqs/what-is-the-difference-between-the-nebnext-ultra-ii-directional-rna-library-prep-kit-neb-e7760-an" target="_blank" rel="noopener">NEB</a>, <a href="https://www.lexogen.com/wp-content/uploads/2021/08/015UG009V0260_QuantSeq_Illumina_2021-08-16.pdf#page=6" target="_blank" rel="noopener">QuantSeq</a>, <a href="https://www.lexogen.com/wp-content/uploads/2019/09/095PF191V0120_CORALL_Total-RNA-Seq.pdf" target="_blank" rel="noopener">CORALL</a> and <a href="https://targetepigenomics.org/docs/library_construction_protocol_perlab/Bartolomei_RNAseq_ScriptSeq.pdf#page=3" target="_blank" rel="noopener">ScriptSeq</a>.</p>
+<h3>Why is cDNA priming often unknown?</h3>
+<p>The primer starts the first DNA copy of an RNA molecule. Of the 153,109 default runs, 7,866 have evidence for oligo(dT) and 417 for random primers. The current review could not establish a primer for 144,826 runs. Of these, 72,468 have no saved library protocol and 72,358 have protocol text that did not yield a clear assignment under the current rules.</p>
+<p><b>Library protocol</b> contains the archive’s original description of preparation steps and kits. Use Advanced search to find this text. Oligo(dT) beads can select RNA before copying starts, and random PCR primers can be used later. Neither establishes how the first DNA copy began.</p>
 <h3>What does Library selection tell me?</h3>
 <p>SeqOut’s <b>Library selection</b> can describe different steps in one experiment. Hover over a value to see what it means for that run. For more detail, open a run and expand <b>Library preparation</b>.</p>
 <ul>
@@ -636,7 +688,7 @@ body{gap:11px}
 <li><b>Targeted RNA selection</b> — The library preparation aimed to isolate a specific group of RNAs, such as small RNAs or RNAs from one part of the cell.</li>
 <li><b>Unenriched total RNA</b> — The library preparation aimed to keep the full mix of RNAs, including ribosomal RNA, without selecting a particular group.</li>
 <li><b>Poly(A) selection + rRNA depletion</b> — The library preparation aimed to capture RNAs with a poly(A) tail and remove ribosomal RNA from the same library.</li>
-<li><b>Unknown</b> — The library preparation aimed to capture RNA for sequencing. We couldn’t determine which RNAs, if any, the researchers selected or removed.</li>
+<li><b>Unknown</b> — We couldn’t determine which RNAs, if any, the researchers selected or removed.</li>
 </ul>
 <p>We use <b>Unenriched total RNA</b> when the record explicitly says the RNA was unenriched or the protocol documents that researchers kept rRNA and skipped poly(A) selection. Using an oligo(dT) primer doesn’t establish a separate poly(A) capture step. A control can undergo any of these preparations.</p>
 <p>We use <b>Unknown</b> if the sources disagree, lack details or describe several procedures without specifying which applied to the run. For example, “no poly(A) selection” leaves open whether the researchers removed ribosomal RNA.</p>
@@ -1193,6 +1245,7 @@ function compact45(rankColumns){
  detailColumns45=detailGroups.flatMap(g=>g[1]);oldHeaders45=detailColumns45.map(heading);
  if(detailColumns45.length!==89||new Set(oldHeaders45).size!==89)throw Error('Detailed export changed');
  fieldNames[member11]='Reported fungal species';
+ explain[35]='The archive’s description of how the library was prepared. Search it for kits or methods. A mention alone may refer to another stage of preparation.';
  explain[member11]='Fungi named for this run, including individual species in a mixture when known. A single name alone cannot establish how many species the sample contained.';
  const names=new Map(rankFields.map(f=>[f.c,f.name])),lineages=new Map();
  lineage45=merged45('NCBI lineage','All named ranks and clades for the submitted taxon. For a mixture, see Reported fungal species. Use the detailed CSV for separate ranks.',r=>{
@@ -1633,7 +1686,7 @@ async function prepareCatalog(){
  for(const rank of tree.ranks){
 
   const id=['phylum','species'].includes(rank)?rank:'rank-'+rank.replaceAll(' ','-');
-  const name=rankNames[rank]||capitalize(rank);
+  const name=rank==='strain'?'NCBI strain':rankNames[rank]||capitalize(rank);
   const message='The '+rank+' in the NCBI lineage for the submitted taxon. A dash means NCBI assigned no name at this rank.';
   const c=rank==='phylum'?24:rank==='genus'?25:addColumn(name,tax.d.map(t=>tree.taxa[t][rank]||null),message);
   if(rank==='strain')fieldNames[c]='NCBI strain';
@@ -1673,7 +1726,7 @@ const rankOverrides=new Map(),speciesNames=new Map();
 let compositionFields=[],rankFacets=[];
 const tips={"scope":"How many fungal species and strains contributed RNA to this sample?","scopeBadge":"Which sources helped us identify the fungi in the sample?","sampleSource":"What material was collected for RNA extraction?","assay":"Were cells measured individually or together?","strategy":"Which type of RNA sequencing was performed?","layout":"Single-end reads cover one end of a fragment. Paired-end reads cover both ends.","strand":"Can the reads tell which strand produced the RNA? Stranded libraries preserve that information. Unknown includes conflicting reports.","platform":"Which sequencing technology was used? Choose Instrument to narrow a platform to a particular model.","instrument":"Which machine generated the reads? A family includes all its listed models. A dash marks a partially selected family.","models":"Which model generated the reads? Unspecified means the platform is known but the exact model is unclear.","year":"When did the sequencing archive make this run public? The paper may have appeared in a different year.","enrichment":"Which RNAs did the researchers select or remove? Extracting total RNA alone doesn’t tell us how the library was prepared.","min":"Minimum bases per run, in billions. Both ends of paired reads count. A positive minimum excludes runs with unknown depth.","q":"Search across fields or choose a field to narrow the search. Author matches names on publications linked to each run."};
 const rankHelp={"kingdom":"All organisms counted in this taxonomy belong to the kingdom Fungi.","subkingdom":"A subdivision of a kingdom. Some fungal lineages have no named subkingdom.","phylum":"A major branch of the fungal kingdom, such as Ascomycota or Basidiomycota.","subphylum":"A branch within a phylum that groups related fungal classes.","class":"A group of related orders within a phylum.","subclass":"A subdivision of a class that groups related fungal orders.","order":"A group of related fungal families within a class.","suborder":"A subdivision of an order, above the family level.","superfamily":"A group of related families within an order.","family":"A group of related fungal genera. A genus can include several species.","subfamily":"A branch of a family that groups some of its genera.","genus":"The first part of a scientific species name. For example, Aspergillus is the genus of Aspergillus fumigatus.","subgenus":"A named branch within a genus that groups closely related species.","section":"A taxonomic division within a genus. It groups related species.","species group":"A named set of closely related species within a genus.","species":"Which fungal species are identified? A mixed run counts once for each species and only once in the results.","subspecies":"A named population within a species, recognized below the species level.","varietas":"A variety is a formally named subdivision within a species.","forma":"A form is a fine subdivision within a species or variety.","forma specialis":"A group within a fungal species distinguished by the hosts it can infect. This rank does not identify the sample source.","strain":"A fungal strain with its own entry in NCBI Taxonomy. Submitters can also report strain names as free text.","isolate":"An individual fungal isolate with its own entry in NCBI Taxonomy. This label alone cannot establish how it was grown."};
-const filterNotes={"strategy":{"RNA-seq":"The assay profiles a broad range of RNA transcripts in the sequencing library.","miRNA-seq":"The assay profiles microRNAs, short RNAs that help regulate gene expression.","ncRNA-seq":"The assay profiles noncoding RNAs, which do not encode proteins.","Small RNA-seq":"The assay profiles small RNAs, such as microRNAs and small interfering RNAs.","tRNA-seq":"The assay profiles transfer RNAs, which carry amino acids during protein synthesis."},"strand":{"Stranded":"The library preserves the direction of transcription, so reads can be assigned to the original RNA strand.","Unknown":"The records are missing, unclear or inconsistent about strand information.","Unstranded":"The library loses strand information, so reads alone cannot tell which strand was transcribed."},"enrichment":{"Poly(A) selection":"The library preparation aimed to capture RNAs with a poly(A) tail, including most messenger RNAs.","rRNA depletion":"The library preparation aimed to remove ribosomal RNA so other RNAs would be easier to detect.","Targeted RNA selection + rRNA depletion":"The library preparation aimed to isolate a specific group of RNAs, such as newly made RNA, and remove ribosomal RNA.","Targeted RNA selection":"The library preparation aimed to isolate a specific group of RNAs, such as small RNAs or RNAs from one part of the cell.","Unenriched total RNA":"The library preparation aimed to keep the full mix of RNAs, including ribosomal RNA, without selecting a particular group.","Poly(A) selection + rRNA depletion":"The library preparation aimed to capture RNAs with a poly(A) tail and remove ribosomal RNA from the same library.","Unknown":"The library preparation aimed to capture RNA for sequencing. We couldn’t determine which RNAs, if any, the researchers selected or removed."},"platform":{"Illumina":"Includes Genome Analyzer, HiSeq, NextSeq, NovaSeq and other Illumina instruments.","ABI SOLiD":"Includes SOLiD Systems 2 through 4 and the later 5500 and 5500xl Genetic Analyzers.","454":"Groups the GS, GS 20, GS FLX and GS Junior instruments.","BGISEQ":"Includes instruments labeled BGISEQ-50, BGISEQ-500 or BGISEQ-2000.","DNBSEQ":"Groups instruments carrying the DNBSEQ name, including the G and T series.","MGISEQ":"Groups the 2000 and 2000RS by product name, even where an archive lists the platform as BGISEQ.","Ion Torrent":"Groups the PGM, Proton and S5 families, including GeneStudio S5 Prime.","Element":"All identified Element instruments in this catalog are AVITI sequencers.","Helicos":"All identified Helicos instruments in this catalog are HeliScope sequencers.","GenapSys":"All identified GenapSys instruments in this catalog are GS111 sequencers.","Complete Genomics":"The archive lists Complete Genomics, and the exact sequencer model remains uncertain."},"instrument":{"454 · GS":"The record uses the short GS label, with no further model designation.","454 · GS 20":"The catalog keeps the numbered GS 20 label separate from the general GS label.","454 · GS FLX series":"Groups the GS FLX and its Titanium and FLX+ variants.","454 · GS FLX":"The record uses the basic FLX label without a Titanium or plus designation.","454 · GS FLX Titanium":"The record specifies the Titanium variant of the GS FLX.","454 · GS FLX+":"The plus sign identifies the FLX+ variant of the GS FLX.","454 · GS Junior":"The catalog treats Junior as a separate 454 instrument family.","ABI SOLiD · 2 series":"Covers instruments recorded as AB SOLiD System 2.0.","ABI SOLiD · 2.0":"The archive calls this model AB SOLiD System 2.0.","ABI SOLiD · 3 series":"Combines the 3.0 and 3 Plus versions of the SOLiD System.","ABI SOLiD · 3.0":"The archive calls this model AB SOLiD System 3.0.","ABI SOLiD · 3 Plus":"The Plus designation identifies a distinct model in the SOLiD 3 family.","ABI SOLiD · 4 series":"Covers the SOLiD 4 System, the generation before the 5500 instruments.","ABI SOLiD · 4":"The archive calls this model AB SOLiD 4 System.","ABI SOLiD · 5500 series":"Combines the two Genetic Analyzer models that followed the SOLiD 4.","ABI SOLiD · 5500":"The catalog places the AB 5500 Genetic Analyzer in the SOLiD 5500 family.","ABI SOLiD · 5500xl":"The xl designation identifies a distinct Genetic Analyzer in the SOLiD 5500 family.","ABI SOLiD · Unspecified":"The platform is known, but the SOLiD version was missing or could not be verified.","BGISEQ · 50":"The archive model name is BGISEQ-50, a separate designation from BGISEQ-500.","BGISEQ · 500":"The archive model name is BGISEQ-500, a separate designation from BGISEQ-50.","BGISEQ · 2000":"The archive label BGISEQ-2000 has no confirmed match to an MGISEQ model.","DNBSEQ · G400 series":"Combines the standard G400 label and the G400 FAST variant.","DNBSEQ · G400":"The record uses the G400 label without the FAST designation.","DNBSEQ · G400 FAST":"The FAST designation identifies a variant of the DNBSEQ G400.","DNBSEQ · G50":"The catalog keeps the G50 separate from the G400 instrument family.","DNBSEQ · T10×4":"The ×4 is part of the model name, independent of how many runs were sequenced.","DNBSEQ · T7":"The catalog keeps the T7 separate from the T10×4 instrument family.","Complete Genomics · Unspecified":"The platform is recorded, but the available evidence does not establish a specific model.","Element · AVITI":"AVITI is the only Element model identified in this catalog.","GenapSys · GS111":"GS111 is the only GenapSys model identified in this catalog.","Helicos · HeliScope":"HeliScope is the only Helicos model identified in this catalog.","Illumina · Genome Analyzer series":"Groups the original Genome Analyzer label with versions II and IIx.","Illumina · Genome Analyzer":"The record uses the basic Genome Analyzer label without a version suffix.","Illumina · Genome Analyzer II":"The record specifies version II of the Genome Analyzer.","Illumina · Genome Analyzer IIx":"The x suffix distinguishes this model from Genome Analyzer II.","Illumina · HiScanSQ":"The catalog lists this Illumina instrument separately from the HiSeq families.","Illumina · HiSeq X series":"Groups the general HiSeq X label with the Five and Ten configurations.","Illumina · HiSeq X":"The record names HiSeq X without specifying the Five or Ten configuration.","Illumina · HiSeq X Five":"Five identifies a HiSeq X configuration, independent of the run count.","Illumina · HiSeq X Ten":"Ten identifies a HiSeq X configuration, independent of the run count.","Illumina · HiSeq series":"Includes the numbered HiSeq models and records that identify only the HiSeq family.","Illumina · HiSeq (model unspecified)":"The evidence identifies the HiSeq family but leaves the model number uncertain.","Illumina · MiSeq":"MiSeq and MiniSeq are separate Illumina families in this catalog.","Illumina · MiniSeq":"MiniSeq and MiSeq are separate Illumina families in this catalog.","Illumina · NextSeq 1000 / 2000":"Groups the two four-digit NextSeq models listed in this catalog.","Illumina · NextSeq 500 / 550":"Groups the two three-digit NextSeq models listed in this catalog.","Illumina · NovaSeq X series":"Groups NovaSeq X and NovaSeq X Plus in a separate family from NovaSeq 6000.","Illumina · NovaSeq X":"The record uses the NovaSeq X label without the Plus designation.","Illumina · NovaSeq X Plus":"The Plus designation identifies a distinct model in the NovaSeq X family.","Illumina · NovaSeq series":"Includes NovaSeq 6000 and records that identify only the NovaSeq family.","Illumina · NovaSeq (model unspecified)":"The NovaSeq family is known, but the reported 5000 model was never launched.","Illumina · NovaSeq 6000":"The catalog groups this model with the original NovaSeq family.","Illumina · Unspecified":"The platform is known, but the Illumina model was missing or could not be verified.","Illumina · iSeq 100":"This is the only model in the Illumina iSeq family represented here.","Illumina · HiSeq 1000":"Selects model 1000 within the numbered HiSeq family.","Illumina · HiSeq 1500":"Selects model 1500 within the numbered HiSeq family.","Illumina · HiSeq 2000":"Selects model 2000 within the numbered HiSeq family.","Illumina · HiSeq 2500":"Selects model 2500 within the numbered HiSeq family.","Illumina · HiSeq 3000":"Selects model 3000 within the numbered HiSeq family.","Illumina · HiSeq 4000":"Selects model 4000 within the numbered HiSeq family.","Illumina · NextSeq 1000":"Selects model 1000 within the NextSeq 1000 / 2000 family.","Illumina · NextSeq 2000":"Selects model 2000 within the NextSeq 1000 / 2000 family.","Illumina · NextSeq 500":"Selects model 500 within the NextSeq 500 / 550 family.","Illumina · NextSeq 550":"Selects model 550 within the NextSeq 500 / 550 family.","Ion Torrent · PGM":"The catalog lists PGM separately from Proton and the S5 series.","Ion Torrent · Proton":"The catalog lists Proton separately from PGM and the S5 series.","Ion Torrent · S5 series":"Groups the S5, S5 XL and GeneStudio S5 Prime instruments.","Ion Torrent · S5":"The record uses the basic S5 label without an XL or Prime designation.","Ion Torrent · S5 XL":"The XL designation identifies a variant in the Ion Torrent S5 family.","Ion Torrent · GeneStudio S5 Prime":"The catalog includes this GeneStudio model in the Ion Torrent S5 family.","MGISEQ · 2000 series":"Groups both MGISEQ-2000 variants, including records filed under BGISEQ by the archive.","MGISEQ · 2000":"The record uses the MGISEQ-2000 model name without the RS designation.","MGISEQ · 2000RS":"The RS model belongs to the MGISEQ family even when the archive lists BGISEQ."},"assay":{"Bulk RNA-seq":"RNA from many cells is measured together, giving one combined profile.","Single-cell RNA-seq":"RNA is measured separately for each cell, such as a yeast cell.","Single host cell RNA-seq":"Each profile represents one host cell, which may contain several fungal cells.","Unknown":"We couldn’t determine whether the cells were measured individually or together."},"scopeBadge":{"From archive only":"We used only the sample, experiment or library record in the sequencing archive.","From paper only":"We used only the paper’s description of this sample or its experimental group.","Both sources":"We used the archive and the paper. If they give conflicting information about the same sample, we flag it in the run details.","None":"We couldn’t determine the number of fungal species from either source."},"layout":{"Single-end":"Each fragment is read from one end, yielding one read.","Paired-end":"Both ends of each fragment are read, yielding a pair of related reads."},"year":{"2026":"The archive made the run public in 2026.","2025":"The archive made the run public in 2025.","2024":"The archive made the run public in 2024.","2023":"The archive made the run public in 2023.","2022":"The archive made the run public in 2022.","2021":"The archive made the run public in 2021.","2020":"The archive made the run public in 2020.","2019":"The archive made the run public in 2019.","2018":"The archive made the run public in 2018.","2017":"The archive made the run public in 2017.","2016":"The archive made the run public in 2016.","2015":"The archive made the run public in 2015.","2014":"The archive made the run public in 2014.","2013":"The archive made the run public in 2013.","2012":"The archive made the run public in 2012.","2011":"The archive made the run public in 2011.","2010":"The archive made the run public in 2010."}};
+const filterNotes={"strategy":{"RNA-seq":"The assay profiles a broad range of RNA transcripts in the sequencing library.","miRNA-seq":"The assay profiles microRNAs, short RNAs that help regulate gene expression.","ncRNA-seq":"The assay profiles noncoding RNAs, which do not encode proteins.","Small RNA-seq":"The assay profiles small RNAs, such as microRNAs and small interfering RNAs.","tRNA-seq":"The assay profiles transfer RNAs, which carry amino acids during protein synthesis."},"strand":{"Stranded":"The library preserves the direction of transcription, so reads can be assigned to the original RNA strand.","Unknown":"The records are missing, unclear or inconsistent about strand information.","Unstranded":"The library loses strand information, so reads alone cannot tell which strand was transcribed."},"enrichment":{"Poly(A) selection":"The library preparation aimed to capture RNAs with a poly(A) tail, including most messenger RNAs.","rRNA depletion":"The library preparation aimed to remove ribosomal RNA so other RNAs would be easier to detect.","Targeted RNA selection + rRNA depletion":"The library preparation aimed to isolate a specific group of RNAs, such as newly made RNA, and remove ribosomal RNA.","Targeted RNA selection":"The library preparation aimed to isolate a specific group of RNAs, such as small RNAs or RNAs from one part of the cell.","Unenriched total RNA":"The library preparation aimed to keep the full mix of RNAs, including ribosomal RNA, without selecting a particular group.","Poly(A) selection + rRNA depletion":"The library preparation aimed to capture RNAs with a poly(A) tail and remove ribosomal RNA from the same library.","Unknown":"We couldn’t determine which RNAs, if any, the researchers selected or removed."},"platform":{"Illumina":"Includes Genome Analyzer, HiSeq, NextSeq, NovaSeq and other Illumina instruments.","ABI SOLiD":"Includes SOLiD Systems 2 through 4 and the later 5500 and 5500xl Genetic Analyzers.","454":"Groups the GS, GS 20, GS FLX and GS Junior instruments.","BGISEQ":"Includes instruments labeled BGISEQ-50, BGISEQ-500 or BGISEQ-2000.","DNBSEQ":"Groups instruments carrying the DNBSEQ name, including the G and T series.","MGISEQ":"Groups the 2000 and 2000RS by product name, even where an archive lists the platform as BGISEQ.","Ion Torrent":"Groups the PGM, Proton and S5 families, including GeneStudio S5 Prime.","Element":"All identified Element instruments in this catalog are AVITI sequencers.","Helicos":"All identified Helicos instruments in this catalog are HeliScope sequencers.","GenapSys":"All identified GenapSys instruments in this catalog are GS111 sequencers.","Complete Genomics":"The archive lists Complete Genomics, and the exact sequencer model remains uncertain."},"instrument":{"454 · GS":"The record uses the short GS label, with no further model designation.","454 · GS 20":"The catalog keeps the numbered GS 20 label separate from the general GS label.","454 · GS FLX series":"Groups the GS FLX and its Titanium and FLX+ variants.","454 · GS FLX":"The record uses the basic FLX label without a Titanium or plus designation.","454 · GS FLX Titanium":"The record specifies the Titanium variant of the GS FLX.","454 · GS FLX+":"The plus sign identifies the FLX+ variant of the GS FLX.","454 · GS Junior":"The catalog treats Junior as a separate 454 instrument family.","ABI SOLiD · 2 series":"Covers instruments recorded as AB SOLiD System 2.0.","ABI SOLiD · 2.0":"The archive calls this model AB SOLiD System 2.0.","ABI SOLiD · 3 series":"Combines the 3.0 and 3 Plus versions of the SOLiD System.","ABI SOLiD · 3.0":"The archive calls this model AB SOLiD System 3.0.","ABI SOLiD · 3 Plus":"The Plus designation identifies a distinct model in the SOLiD 3 family.","ABI SOLiD · 4 series":"Covers the SOLiD 4 System, the generation before the 5500 instruments.","ABI SOLiD · 4":"The archive calls this model AB SOLiD 4 System.","ABI SOLiD · 5500 series":"Combines the two Genetic Analyzer models that followed the SOLiD 4.","ABI SOLiD · 5500":"The catalog places the AB 5500 Genetic Analyzer in the SOLiD 5500 family.","ABI SOLiD · 5500xl":"The xl designation identifies a distinct Genetic Analyzer in the SOLiD 5500 family.","ABI SOLiD · Unspecified":"The platform is known, but the SOLiD version was missing or could not be verified.","BGISEQ · 50":"The archive model name is BGISEQ-50, a separate designation from BGISEQ-500.","BGISEQ · 500":"The archive model name is BGISEQ-500, a separate designation from BGISEQ-50.","BGISEQ · 2000":"The archive label BGISEQ-2000 has no confirmed match to an MGISEQ model.","DNBSEQ · G400 series":"Combines the standard G400 label and the G400 FAST variant.","DNBSEQ · G400":"The record uses the G400 label without the FAST designation.","DNBSEQ · G400 FAST":"The FAST designation identifies a variant of the DNBSEQ G400.","DNBSEQ · G50":"The catalog keeps the G50 separate from the G400 instrument family.","DNBSEQ · T10×4":"The ×4 is part of the model name, independent of how many runs were sequenced.","DNBSEQ · T7":"The catalog keeps the T7 separate from the T10×4 instrument family.","Complete Genomics · Unspecified":"The platform is recorded, but the available evidence does not establish a specific model.","Element · AVITI":"AVITI is the only Element model identified in this catalog.","GenapSys · GS111":"GS111 is the only GenapSys model identified in this catalog.","Helicos · HeliScope":"HeliScope is the only Helicos model identified in this catalog.","Illumina · Genome Analyzer series":"Groups the original Genome Analyzer label with versions II and IIx.","Illumina · Genome Analyzer":"The record uses the basic Genome Analyzer label without a version suffix.","Illumina · Genome Analyzer II":"The record specifies version II of the Genome Analyzer.","Illumina · Genome Analyzer IIx":"The x suffix distinguishes this model from Genome Analyzer II.","Illumina · HiScanSQ":"The catalog lists this Illumina instrument separately from the HiSeq families.","Illumina · HiSeq X series":"Groups the general HiSeq X label with the Five and Ten configurations.","Illumina · HiSeq X":"The record names HiSeq X without specifying the Five or Ten configuration.","Illumina · HiSeq X Five":"Five identifies a HiSeq X configuration, independent of the run count.","Illumina · HiSeq X Ten":"Ten identifies a HiSeq X configuration, independent of the run count.","Illumina · HiSeq series":"Includes the numbered HiSeq models and records that identify only the HiSeq family.","Illumina · HiSeq (model unspecified)":"The evidence identifies the HiSeq family but leaves the model number uncertain.","Illumina · MiSeq":"MiSeq and MiniSeq are separate Illumina families in this catalog.","Illumina · MiniSeq":"MiniSeq and MiSeq are separate Illumina families in this catalog.","Illumina · NextSeq 1000 / 2000":"Groups the two four-digit NextSeq models listed in this catalog.","Illumina · NextSeq 500 / 550":"Groups the two three-digit NextSeq models listed in this catalog.","Illumina · NovaSeq X series":"Groups NovaSeq X and NovaSeq X Plus in a separate family from NovaSeq 6000.","Illumina · NovaSeq X":"The record uses the NovaSeq X label without the Plus designation.","Illumina · NovaSeq X Plus":"The Plus designation identifies a distinct model in the NovaSeq X family.","Illumina · NovaSeq series":"Includes NovaSeq 6000 and records that identify only the NovaSeq family.","Illumina · NovaSeq (model unspecified)":"The NovaSeq family is known, but the reported 5000 model was never launched.","Illumina · NovaSeq 6000":"The catalog groups this model with the original NovaSeq family.","Illumina · Unspecified":"The platform is known, but the Illumina model was missing or could not be verified.","Illumina · iSeq 100":"This is the only model in the Illumina iSeq family represented here.","Illumina · HiSeq 1000":"Selects model 1000 within the numbered HiSeq family.","Illumina · HiSeq 1500":"Selects model 1500 within the numbered HiSeq family.","Illumina · HiSeq 2000":"Selects model 2000 within the numbered HiSeq family.","Illumina · HiSeq 2500":"Selects model 2500 within the numbered HiSeq family.","Illumina · HiSeq 3000":"Selects model 3000 within the numbered HiSeq family.","Illumina · HiSeq 4000":"Selects model 4000 within the numbered HiSeq family.","Illumina · NextSeq 1000":"Selects model 1000 within the NextSeq 1000 / 2000 family.","Illumina · NextSeq 2000":"Selects model 2000 within the NextSeq 1000 / 2000 family.","Illumina · NextSeq 500":"Selects model 500 within the NextSeq 500 / 550 family.","Illumina · NextSeq 550":"Selects model 550 within the NextSeq 500 / 550 family.","Ion Torrent · PGM":"The catalog lists PGM separately from Proton and the S5 series.","Ion Torrent · Proton":"The catalog lists Proton separately from PGM and the S5 series.","Ion Torrent · S5 series":"Groups the S5, S5 XL and GeneStudio S5 Prime instruments.","Ion Torrent · S5":"The record uses the basic S5 label without an XL or Prime designation.","Ion Torrent · S5 XL":"The XL designation identifies a variant in the Ion Torrent S5 family.","Ion Torrent · GeneStudio S5 Prime":"The catalog includes this GeneStudio model in the Ion Torrent S5 family.","MGISEQ · 2000 series":"Groups both MGISEQ-2000 variants, including records filed under BGISEQ by the archive.","MGISEQ · 2000":"The record uses the MGISEQ-2000 model name without the RS designation.","MGISEQ · 2000RS":"The RS model belongs to the MGISEQ family even when the archive lists BGISEQ."},"assay":{"Bulk RNA-seq":"RNA from many cells is measured together, giving one combined profile.","Single-cell RNA-seq":"RNA is measured separately for each cell, such as a yeast cell.","Single host cell RNA-seq":"Each profile represents one host cell, which may contain several fungal cells.","Unknown":"We couldn’t determine whether the cells were measured individually or together."},"scopeBadge":{"From archive only":"We used only the sample, experiment or library record in the sequencing archive.","From paper only":"We used only the paper’s description of this sample or its experimental group.","Both sources":"We used the archive and the paper. If they give conflicting information about the same sample, we flag it in the run details.","None":"We couldn’t determine the number of fungal species from either source."},"layout":{"Single-end":"Each fragment is read from one end, yielding one read.","Paired-end":"Both ends of each fragment are read, yielding a pair of related reads."},"year":{"2026":"The archive made the run public in 2026.","2025":"The archive made the run public in 2025.","2024":"The archive made the run public in 2024.","2023":"The archive made the run public in 2023.","2022":"The archive made the run public in 2022.","2021":"The archive made the run public in 2021.","2020":"The archive made the run public in 2020.","2019":"The archive made the run public in 2019.","2018":"The archive made the run public in 2018.","2017":"The archive made the run public in 2017.","2016":"The archive made the run public in 2016.","2015":"The archive made the run public in 2015.","2014":"The archive made the run public in 2014.","2013":"The archive made the run public in 2013.","2012":"The archive made the run public in 2012.","2011":"The archive made the run public in 2011.","2010":"The archive made the run public in 2010."}};
 // Reuse the same fungal lineages that drive the filter counts, including mixed samples.
 let lineageCaptions;
 function buildLineageCaptions(){
@@ -1716,7 +1769,126 @@ function buildLineageCaptions(){
  }
  return captions
 }
+// The menu uses the corrected display labels. Keep the original archive fields unchanged.
+const optionalHelp47={
+ 39:'Which preparation step does the archive describe? This label may refer to RNA selection, copying RNA into DNA or making more copies of DNA.',
+ 41:'What starting material did the archive list? Some labels conflict with the RNA sequencing methods described for the sample.',
+ 148:'Which archive supplied the study record to SeqOut? A study and its runs can appear in different archives.',
+ 151:'Does SeqOut flag the study as including single-cell data? Use Cellular resolution to check an individual run.',
+ 152:'Which single-cell method did SeqOut record for the study? The method can vary between runs.',
+ 114:'Which primer started the first DNA copy of the RNA? The label cDNA alone leaves the primer unspecified.',
+ 54:'Which archive supplied the run record? Turn on “Include duplicate copies and ENA-only runs” below the table to see the supplementary records.',
+ 55:'Do other accessions contain the same sequencing data? Turn on “Include duplicate copies and ENA-only runs” below the table to see confirmed copies.',
+ 178:'How do the reported counts and read lengths compare? One SRA spot can contain both reads of a pair.'
+};
+const optionalLabels47={
+ 39:{
+  'cDNA':'Researchers copied RNA into DNA. This label leaves both the primer and the RNA fraction unspecified.',
+  'RT-PCR':'Researchers copied RNA into DNA and amplified the DNA by PCR. The primer used for the first copy is unspecified.',
+  'Poly(A) selection':'Researchers selected RNA molecules with a poly(A) tail.',
+  'Oligo-dT':'Oligo(dT) can capture RNA with a poly(A) tail or start the DNA copy. This label alone does not distinguish those steps.',
+  'RANDOM':'The archive reports random fragmentation. The primer used to copy RNA is unspecified.',
+  'PCR':'Researchers used PCR to make more copies of DNA. The label leaves RNA selection unspecified.',
+  'Unspecified':'The archive gives no specific selection method. Researchers may still have selected an RNA fraction.',
+  'RANDOM PCR':'Researchers used random primers during PCR. The primer used to make the first DNA copy is unspecified.',
+  'size fractionation':'Researchers separated molecules by size. The size range can vary between libraries.',
+  'Other method (unknown)':'The archive lists another method, but we couldn’t identify it.',
+  'cDNA, oligo(dT)':'An oligo(dT) primer started the DNA copy. A separate RNA selection step is uncertain.',
+  'rRNA depletion':'Researchers removed ribosomal RNA from the sample.',
+  'cDNA, random primers':'Random primers started DNA copies at different positions along the RNA.',
+  'RACE':'Researchers amplified the ends of DNA copies to identify where RNA transcripts begin or end.',
+  'DNase':'Researchers used an enzyme to remove DNA. The label leaves RNA selection unspecified.',
+  'CAGE':'Researchers profiled the capped ends of RNA molecules to locate where transcription starts.',
+  'Reduced Representation':'This archive label usually describes selecting part of a genome. It does not identify an RNA fraction.',
+  'Hybrid Selection':'Researchers used matching probes to capture selected sequences. The target can be RNA or DNA.',
+  '4tU antibody capture':'Researchers used an antibody to collect RNA labeled with 4-thiouracil.',
+  'Ribosome footprint selection':'Researchers collected RNA fragments protected by ribosomes.',
+  '5′ end selection':'Researchers selected the beginning of RNA transcripts.',
+  '5′ end selection + rRNA depletion':'Researchers selected transcript beginnings and removed ribosomal RNA.',
+  'Ribosome-bound tRNA capture':'Researchers collected transfer RNA attached to ribosomes.',
+  'ChIP':'This archive label usually refers to collecting protein-bound chromatin. Check the run’s library protocol for the RNA method.',
+  'Poly(A) selection + rRNA depletion':'Researchers selected RNA with a poly(A) tail and removed ribosomal RNA from the same library.',
+  '4tU fractionation + rRNA depletion':'Researchers separated RNA by 4-thiouracil labeling and removed ribosomal RNA. The fraction sequenced can vary.',
+  'RISC-bound small RNA isolation':'Researchers collected small RNAs attached to a complex that silences genes.',
+  'Restriction Digest':'Researchers cut DNA with restriction enzymes. The label leaves RNA selection unspecified.',
+  'tRNA hybrid capture':'Researchers used matching probes to collect transfer RNA.',
+  'Prp16 immunoprecipitation':'Researchers isolated material bound to the splicing protein Prp16 and removed linear RNA.',
+  'Pol II capture + rRNA depletion':'Researchers collected material bound to RNA polymerase II and removed ribosomal RNA.',
+  'HMPR':'This archive label describes a DNA selection method. The RNA fraction is unclear.',
+  'MSLL':'This archive label describes a DNA library method. The RNA fraction is unclear.',
+  'MDA':'The archive reports DNA amplification by multiple displacement. The RNA fraction is unclear.'
+ },
+ 41:{
+  'Transcriptome':'The archive lists RNA transcribed in the sample. The library may contain only a subset of those RNAs.',
+  'Single-cell transcriptome':'The archive identifies RNA from individual cells.',
+  'Genomic label · RNA supported':'The archive lists genomic material, but other evidence supports RNA sequencing for this run.',
+  'Unspecified':'The archive gives no specific starting material for the library.',
+  'Metatranscriptome':'The archive describes RNA from a community of organisms. The number of fungal species can vary.',
+  'Viral RNA':'The archive lists viral RNA as the starting material. This label alone cannot establish the host or the fungal content.',
+  'Metagenome':'The archive lists genetic material from a community. This label alone cannot establish whether the library came from RNA.'
+ },
+ 148:{
+  'sra':'The study record comes from NCBI’s Sequence Read Archive.',
+  'geo':'The study record comes from NCBI’s Gene Expression Omnibus.',
+  'gsa':'The study record comes from the Genome Sequence Archive.',
+  'dra':'The study record comes from the DDBJ Sequence Read Archive.',
+  'ena':'The study record comes from the European Nucleotide Archive.',
+  'Blank':'The catalog has no source listed for the study record.'
+ },
+ 151:{
+  'true':'SeqOut marks the study as including single-cell data. Some runs may still measure cells together.',
+  'false':'SeqOut marks the study as having no single-cell data. This flag applies to the whole study.',
+  'Blank':'SeqOut gives no answer about single-cell data for this study.'
+ },
+ 152:{
+  'scRNA-seq':'The study profiles RNA from individual cells.',
+  'snRNA-seq':'The study profiles RNA from individual cell nuclei.',
+  'Blank':'SeqOut gives no single-cell method for this study.'
+ },
+ 114:{
+  'Oligo(dT)':'A primer bound to the RNA’s poly(A) tail to start the DNA copy. This does not establish a separate poly(A) selection step.',
+  'Random primers':'Short primers bound at many positions along RNA molecules to start DNA copies.',
+  'Unknown':'We couldn’t tell which primer researchers used to copy RNA into DNA.'
+ },
+ 54:{
+  'SeqOut ENA':'SeqOut obtained this run record from the European Nucleotide Archive.',
+  'SeqOut SRA':'SeqOut obtained this run record from NCBI’s Sequence Read Archive.',
+  'SeqOut GSA':'SeqOut obtained this run record from the Genome Sequence Archive.',
+  'SeqOut DRA':'SeqOut obtained this run record from the DDBJ Sequence Read Archive.',
+  'ENA supplement':'The European Nucleotide Archive supplied this additional run. It was absent from the SeqOut snapshot.'
+ },
+ 55:{
+  'No duplicate found':'We found no other run with the same sequencing data in the records we checked.',
+  'Duplicate':'This run contains the same sequencing data as another accession. The default view hides this copy.',
+  'Representative':'The default view keeps this accession for a group of runs with identical sequencing data.',
+  'Review':'Another run may contain the same data, but the available checks did not confirm a complete match.',
+  'Unverified':'The available file information was insufficient to check for duplicate data.'
+ },
+ 178:{
+  'ENA reads · Counts and bases agree':'The ENA read count matches the SRA spot count. Both archives report the same total bases.',
+  'SRA spots · SRA only':'The depth estimate uses SRA spots. A paired-end spot can contain two reads.',
+  'ENA reads · ENA count is twice the SRA spots, bases agree':'ENA counts twice as many reads as SRA spots. This is consistent with paired reads and the base totals agree.',
+  'Length unavailable · No GSA depth':'The Genome Sequence Archive record lacks the counts needed to estimate average read length.',
+  'ENA reads · Counts agree, bases differ':'The ENA read count matches the SRA spot count, but the total bases differ.',
+  'ENA reads · No positive NCBI count':'ENA supplies the read count. NCBI has no positive count to compare.',
+  'ENA reads · Counts and bases differ':'The ENA read count differs from the SRA spot count. The two archives also report different base totals.',
+  'ENA reads · No SRA match':'ENA supplies the read count. We couldn’t match this run to an SRA record.',
+  'ENA reads · Counts differ, bases agree':'ENA reads and SRA spots have different counts. The total bases agree.',
+  'Length unavailable · No SRA match':'We couldn’t find a matching SRA record or estimate average read length.',
+  'Length unavailable · No positive depth':'The available counts are missing or nonpositive, so we couldn’t estimate average read length.',
+  'Check description · ENA reads · Counts and bases agree':'The description mentions long reads despite a short-read instrument. The archive counts and base totals agree.',
+  'Check description · ENA reads · ENA count is twice the SRA spots, bases agree':'The description also mentions long reads. ENA reports two reads per SRA spot and the base totals agree.',
+  'Check length · ENA reads · Counts agree, bases differ':'The estimated read length needs review. The counts agree, but the base totals differ.',
+  'Check length · ENA reads · Counts and bases agree':'The estimated read length needs review even though the archive counts and base totals agree.'
+ }
+};
+function optionalNote47(c,x){
+ const value=x==null||String(x).trim()===''?'Blank':String(x);
+ return optionalLabels47[c]?.[value];
+}
+
 function categoryExplanation(f,opt){
+ if(optionalHelp47[binds[f.id]])return optionalNote47(binds[f.id],f.base[opt.index]);
  if(f.rank){
   lineageCaptions??=buildLineageCaptions();
   return lineageCaptions.get(f.rank).get(opt.value)||rankHelp[f.rank]
@@ -1726,6 +1898,8 @@ function categoryExplanation(f,opt){
  return filterNotes[f.id]?.[f.base[opt.index]]
 }
 function descriptionFor(id,models=false){
+ if(id==='rank-strain')return 'Which strain does NCBI name in its taxonomy? Use Sample strain in Advanced search for labels submitted by researchers, including SC5314.';
+ if(optionalHelp47[binds[id]])return optionalHelp47[binds[id]];
  const rank=rankFields.find(f=>f.id===id);
  return rank?rankHelp[rank.rank]||explain[rank.c]:tips[models&&id==='instrument'?'models':id]||explain[binds[id]];
 }
@@ -1950,16 +2124,16 @@ const review30="0033000000000000000033333333000000000000000000110000000000000000
 const paperLabels30=["","No linked paper found","We found a paper but no RNA-seq methods for this sample","Methods checked, but the fungal species count is unclear"];
 // The column selector and the filter layout share the same audited headings.
 // Each optional field gets a control only after the user selects it.
-const fields46=new Map(),shortcuts46=[],activeMasks46=new Map();
+const fields46=new Map(),shortcuts46=[];
 const existing46=new Map([[38,'layout'],[40,'strategy'],[42,'platform'],[43,'instrument'],[61,'scope'],[130,'sampleSource'],[108,'assay'],[106,'strand'],[112,'enrichment']]);
-const choice46=new Set([37,39,41,136,140,141,142,143,144,145,148,151,152,157,53,114,54,55,178]);
+const choice46=new Set([39,41,148,151,152,114,54,55,178]);
 const number46=new Set([44,45,149,64,66]),date46=new Set([137,138,150]);
-const type46=c=>existing46.has(c)?'existing':choice46.has(c)?'choice':number46.has(c)?'number':date46.has(c)?'date':'text';
-const chooser46=el('filterMenu46'),editor46=el('editFilter46'),filterGrid46=document.querySelector('section.filters');
+const type46=c=>existing46.has(c)?'existing':'choice';
+const chooser46=el('filterMenu46'),filterGrid46=document.querySelector('section.filters');
 const allFields46=()=>[...fields46.values(),...shortcuts46];
 const empty46=x=>x==null||typeof x==='string'&&!x.trim();
 
-let indexed46,editing46,request46=0;
+let indexed46;
 async function loadIndex46(){
  if(!indexed46){
   const info=await block('index46');
@@ -1981,16 +2155,13 @@ function attached46(e){
  e.shown=e.initial=true
 }
 function chosen46(e){
- return e.shown&&(e.facet?e.facet.node.selectedIndex>0:e.id==='min'?Number(el('min').value)>0:!!e.condition)
+ return e.shown&&e.facet.node.selectedIndex>0
 }
 function drop46(e){
  if(e.facet){
   e.facet.node.selectedIndex=-1;
   e.facet.showModels=false
  }
- if(e.id==='min')el('min').value='';
- e.condition=null;activeMasks46.delete(e.c);
- if(e.kind!=='existing'&&e.kind!=='choice'&&e.button)reflect46(e);
 }
 function refreshControls46(){
  el('addFilters').disabled=!!groupFocus;
@@ -2000,16 +2171,17 @@ function refreshControls46(){
 function configure46(){
  for(const [title,columns] of [...rawGroups(),...groups]){
   for(const c of columns){
+   if(!existing46.has(c)&&!choice46.has(c))continue;
    const e={c,name:heading(c),title,source:rawcol(c)?'seq':'extra',kind:type46(c),id:existing46.get(c)||'field46-'+c,shown:false,initial:false};
    fields46.set(c,e);
    if(e.kind==='existing')attached46(e)
   }
  }
- for(const id of ['scopeBadge','year','min']){
+ for(const id of ['scopeBadge','year']){
   const e={id,kind:'existing',source:id==='scopeBadge'?'extra':'seq',title:'Quick filters'};
   attached46(e);e.name=label46(e);shortcuts46.push(e)
  }
- if(fields46.size!==74||joinedCols.some(c=>!fields46.has(c)))throw Error('Filter inventory mismatch');
+ if(fields46.size!==18||[...fields46.keys()].some(c=>!joinedCols.includes(c)))throw Error('Filter inventory mismatch');
  el('addFilters').onclick=showChooser46;
  el('findFilters46').oninput=searchChooser46;
  el('filterSets46').onchange=counts46;
@@ -2024,11 +2196,6 @@ function configure46(){
   el('findFilters46').value='';searchChooser46()
  };
  el('applyFilters46').onclick=applyChooser46;
- el('fieldForm46').onsubmit=runEditor46;
- el('operator46').onchange=syncOperator46;
- el('clearField46').onclick=()=>{++request46;drop46(editing46);editor46.close();refresh()};
- el('cancelField46').onclick=()=>editor46.close();
- editor46.addEventListener('close',()=>{++request46});
  el('addFilters').disabled=false
 }
 function counts46(){
@@ -2072,12 +2239,12 @@ function showChooser46(){
    for(const e of entries.filter(e=>e.title===title)){
     const line=mk('label'),box=e.box=mk('input'),caption=mk('span',e.name);
     const alias=e.c!=null&&rawcol(e.c)?data.raw[data.idx[rawIndex(e.c)]]:'';
-    const hint=e.c===144?'No recorded values':e.kind==='existing'&&e.name!==label46(e)?'Shown as '+label46(e):'';
+    const hint=e.kind==='existing'&&e.name!==label46(e)?'Shown as '+label46(e):'';
     if(hint)caption.append(mk('small',hint));
     box.type='checkbox';box.checked=e.shown;box.value=e.id;
     if(e.c!=null)box.dataset.c=e.c;
     box.setAttribute('aria-label',e.name);
-    line.title=e.c==null?descriptionFor(e.id):explain[e.c];
+    line.title=optionalHelp47[e.c]||descriptionFor(e.id)||explain[e.c];
     line.dataset.key=fieldSearchText([e.name,hint,title,alias,src==='seq'?'SeqOut':'Additional information'].join(' '));
     line.append(box,caption);section.append(line)
    }
@@ -2120,7 +2287,7 @@ async function applyChooser46(){
 function mount46(e){
  const wrap=mk('label',null,'added46'),name=mk('span',e.name);
  wrap.dataset.source=e.source;
- wrap.append(name);helpFor(name,explain[e.c]);wrap.hidden=true;
+ wrap.append(name);helpFor(name,optionalHelp47[e.c]);wrap.hidden=true;
  filterGrid46.append(wrap);e.wrap=wrap;
  if(e.kind==='choice'){
   const node=mk('select');node.id=e.id;
@@ -2138,12 +2305,8 @@ function mount46(e){
   binds[node.id]=e.c;
   e.facet=registerFacet46(node,codes);
   e.facet.off46=true;
+  e.facet.button.setAttribute('aria-description',optionalHelp47[e.c]);
   node.onchange=()=>{node.options[0].selected=false;refresh()};
- }else{
-  const b=e.button=mk('button',null,'choice'),current=mk('span',null,'current');
-  b.type='button';b.id='pick-'+e.id;b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-controls','editFilter46');wrap.htmlFor=b.id;
-  e.text=mk('span');current.append(e.text);b.append(current);wrap.append(b);
-  b.onclick=()=>showEditor46(e);reflect46(e)
  }
  const remove=mk('button','×','remove46');remove.type='button';remove.title='Remove '+e.name+' filter';
  remove.setAttribute('aria-label',remove.title);
@@ -2152,136 +2315,6 @@ function mount46(e){
  };
  wrap.append(remove)
 }
-function reflect46(e){
- const q=e.condition,vals=q?.terms||[];
- let text=e.kind==='date'?'Any date':e.kind==='number'?'Any amount':'Any value';
- if(q){
-  if(q.op==='blank'||q.op==='filled')text=q.op==='blank'?'Blank':'Has a value';
-  else if(q.op==='range')text=q.low&&q.high?q.low+' – '+q.high:q.low?'≥ '+q.low:'≤ '+q.high;
-  else text=vals[0]+(vals.length>1?' +'+(vals.length-1):'')
- }
- e.text.textContent=text;e.button.classList.toggle('chosen',!!q);
- e.button.title=vals.length?vals.join(' or '):text;
- e.button.setAttribute('aria-label',e.name+', '+e.button.title)
-}
-function showEditor46(e){
- if(groupFocus)return;
- closeColumns();closePicker();editing46=e;++request46;
- const op=el('operator46'),isDate=e.kind==='date';
- el('fieldHeading46').textContent=e.name;
- el('fieldHelp46').textContent=explain[e.c]+(e.c===45?' Enter the number of bases, for example 1000000000 for 1 Gb.':'');
- op.replaceChildren();
- if(e.kind==='text'){
-  if(e.c===authorColumn)op.append(new Option('Author name','author'));
-  op.append(new Option('Contains any of','contains'),new Option('Matches exactly','exact'))
- }else op.append(new Option(isDate?'Date range, inclusive':'Number range, inclusive','range'));
- op.append(new Option('Has a value','filled'),new Option('Is blank','blank'));
- if(e.condition)op.value=e.condition.op;
- else if([0,46,47,48,49,51,52].includes(e.c))op.value='exact';
- el('terms46').value=e.condition?.terms?.join('\n')||'';
- for(const side of ['low','high']){
-  const field=el(side+'46');
-  field.type=isDate?'date':'number';
-  if(!isDate){field.min='0';field.step='any'}else{field.removeAttribute('min');field.removeAttribute('step')}
-  field.value=e.condition?.[side]||'';
-  field.placeholder=side==='low'?'No minimum':'No maximum';
-  field.parentElement.firstElementChild.textContent=isDate?(side==='low'?'From':'Through'):(side==='low'?'Minimum':'Maximum')
- }
- el('clearField46').disabled=!e.condition;
- busy46(false);syncOperator46();show('editFilter46');
- if(!matchMedia('(pointer:coarse)').matches){
-  (op.value==='range'?el('low46'):el('textInputs46').hidden?op:el('terms46')).focus()
- }
-}
-function syncOperator46(){
- const op=el('operator46').value;
- el('textInputs46').hidden=!['contains','exact','author'].includes(op);
- el('range46').hidden=op!=='range';
- el('termsHint46').textContent=op==='author'?'Enter one name per line. Initials and name order can vary.':'Enter one value per line. A run can match any line. Uppercase and lowercase letters match.';
- el('progress46').hidden=true;
- for(const x of ['low46','high46'])el(x).disabled=op!=='range'
-}
-function busy46(flag){
- for(const id of ['matchField46','operator46','terms46','low46','high46'])el(id).disabled=flag;
- el('matchField46').textContent=flag?'Checking…':'Apply'
-}
-function message46(text,fail=false){
- const msg=el('progress46');msg.hidden=false;msg.textContent=text;msg.dataset.alert=fail?'yes':'no'
-}
-async function runEditor46(event){
- event.preventDefault();
- const e=editing46,op=el('operator46').value,q={op};
- if(op==='range'){
-  q.low=el('low46').value;q.high=el('high46').value;
-  if(!q.low&&!q.high)return message46('Enter a lower or upper bound.',true);
-  const numeric=e.kind==='number';
-  if(q.low&&q.high&&(numeric?Number(q.low)>Number(q.high):q.low>q.high))return message46('The lower bound must come first.',true)
- }else if(['contains','exact','author'].includes(op)){
-  q.terms=[...new Set(el('terms46').value.split(/\r?\n/).map(s=>s.trim()).filter(Boolean))];
-  if(!q.terms.length)return message46('Enter at least one value.',true)
- }
- const ticket=++request46,active=()=>ticket===request46&&editor46.open;
- busy46(true);
- try{
-  const mask=await mask46(e,q,active,n=>message46('Checking archived records… '+n+'%'));
-  if(!active())return;
-  e.condition=q;activeMasks46.set(e.c,mask);reflect46(e);
-  editor46.close();refresh()
- }catch(err){
-  if(active()){console.error(err);message46('The filter could not be applied. The previous results are unchanged.',true)}
- }finally{if(ticket===request46){busy46(false);for(const x of ['low46','high46'])el(x).disabled=op!=='range'}}
-}
-async function mask46(e,q,active,progress=()=>{}){
- const result=new Uint8Array(data.count),c=e.c;
- if(q.op==='author'){
-  const codes=cols[authorColumn].i;
-  for(const term of q.terms){
-   const hits=authorMatches43(term);
-   for(const r of all)if(hits[codes[r]])result[r]=1
-  }
-  return result
- }
- const wide=rawViewFields.has(c),dataIndex=wide?await loadIndex46():null;
- const indexed=dataIndex?.columns[c],present=dataIndex?.present[c];
- if(present&&['blank','filled'].includes(q.op)){
-  const bits=atob(present);
-  for(const r of all)result[r]=!!(bits.charCodeAt(r>>3)&(1<<(r%8)))===(q.op==='filled');
-  return result
- }
- const terms=(q.terms||[]).map(x=>x.toLowerCase()),exact=new Set(terms),numeric=e.kind==='number';
- const low=numeric?Number(q.low):q.low,high=numeric?Number(q.high):q.high;
- const test=x=>{
-  if(q.op==='blank')return empty46(x);
-  if(empty46(x))return false;
-  if(q.op==='filled')return true;
-  if(q.op==='range'){
-   const value=numeric?Number(x):String(x).slice(0,10);
-   return (!q.low||value>=low)&&(!q.high||value<=high)
-  }
-  const text=String(x).trim().toLowerCase();
-  return q.op==='exact'?exact.has(text):terms.some(term=>text.includes(term))
- };
- if(indexed){
-  const yes=Uint8Array.from(indexed.d,test);
-  for(const r of all)result[r]=yes[indexed.i[r]]
- }else if(!wide){
-  for(const r of all)result[r]=test(resolved(c,r))
- }else{
-  // Search one field a few blocks at a time. Keep only the row bitmap.
-  const total=Math.ceil(data.count/data.step);let done=0;progress(0);
-  await rawBlocks(Array.from({length:total},(_,k)=>k),active,(n,batch)=>{
-   const offset=n*data.step;
-   batch.forEach((row,i)=>{result[offset+i]=test(resolved(c,offset+i,row))});
-   progress(Math.round(100*++done/total))
-  })
- }
- return result
-}
-function maskRows46(pool){
- for(const mask of activeMasks46.values())pool=pool.filter(r=>mask[r]);
- return pool
-}
-
 const facets=[];
 function createFilters(){
  for(const [id,c] of Object.entries(binds)){
@@ -2347,15 +2380,15 @@ function renderCounts(f){
 }
 function selected(){
  const comparing=!!groupFocus;
- for(const node of document.querySelectorAll('.filters input,.filters button.choice,#q,#searchField'))node.disabled=comparing;
+ for(const node of document.querySelectorAll('.filters input,.filters button.choice,#q,#searchField,#advancedButton47'))node.disabled=comparing;
  document.querySelector('.filters').classList.toggle('comparing',comparing);
  el('moreRecords').hidden=comparing;
  if(comparing)return all.filter(r=>v(56,r)===groupFocus);
- const min=Number(el('min').value)*1e9;
+ const query=prepareQuery47();feedback47(query);
  // Direct accession lookup includes copies and supplemental records. Other active criteria still apply.
- const exactID=['','run'].includes(el('searchField').value)&&/^"?(?:[sdec]rr)\d+"?$/i.test(el('q').value.trim());
+ const exactID=query.accessions;
  const runs=el('allRecords').checked||exactID?all:defaultRuns;
- const pool=maskRows46(searchRows(min>0?runs.filter(r=>v(7,r)>=min):runs));
+ const pool=searchRows(runs,query);
  // A run only passes when every active filter accepts it. Multiple
  // checked choices within one field allow any of the matching rows.
  // Record a sole failing filter by its index. -1 indicates two or more failures.
@@ -2507,7 +2540,7 @@ function openPicker(f){
  const fragment=document.createDocumentFragment();
  const menu=f.opts.slice(1).filter(opt=>f.counts[opt.index]>0||opt.selected);
  menu.sort((a,b)=>optionOrder(f.id,f.base[a.index],f.counts[a.index],f.base[b.index],f.counts[b.index])||a.index-b.index);
- const searchNotes=f.id==='sampleSource'||f.id==='scope';
+ const searchNotes=f.id==='sampleSource'||f.id==='scope'||!!optionalHelp47[binds[f.id]];
  el('pickHint').textContent=descriptionFor(f.id, f.showModels);
  rows=f.id==='instrument'?addModelChoices(f,menu,fragment):menu.map(opt=>{
   const i=opt.index,line=mk('label',null,'pickitem'),input=mk('input'),label=mk('span',f.base[i]),available=f.counts[i]>0,
@@ -2596,7 +2629,7 @@ const explain=[
  'The archive count in reads or sequencing spots. One paired-end spot can contain two reads. See Count unit before comparing depths.',
  'Total sequenced bases in billions. One Gb is one billion bases. The CSV contains the exact base count.',
  'The project ID grouping related sequencing experiments. A project may include several species, assays or studies.',
- 'The fungal strain or isolate named in the sample metadata, when available.',
+ 'The strain or isolate label from the submitted sample. Choose Sample strain in Advanced search for an exact label. The formal NCBI strain may differ.',
  'Choose an instrument family or switch to exact models. Each model belongs to one platform. Unspecified means the model is missing or could not be verified. Hover over an ⓘ or open the run for details.',
  'The starting material used to construct a library. Unspecified includes unlisted or unknown sources recorded as OTHER.',
  'The accession for the biological sample. Several libraries or sequencing runs may share a sample.',
@@ -3156,31 +3189,337 @@ function showAuthors43(dd,r){
   dd.append(item)
  }
 }
-const searchScopes43={
- '': ['All fields','Search by author, species, accession or keyword'],
- author:['Author','Surname or full name'],
+// Search the current catalog in this tab. The parser builds a small AND/OR tree.
+// Field references are checked against the displayed schema, never executed as code.
+const quick47={
+ '':['General search','Search with AND / OR'],
+ author:['Author','Surname, initials or full name'],
  organism:['Species','Scientific name or synonym'],
- strain:['Strain','Strain or isolate name'],
+ strain:['Strain','Submitted or NCBI strain label'],
+ ncbi_strain:['NCBI strain','Strain recorded in the NCBI taxonomy'],
+ sample_strain:['Sample strain','Type SC5314 or =SC5314 for an exact label'],
+ protocol:['Library protocol','Kit or protocol text'],
+ paper:['Linked papers','Title, PMID, PMCID or DOI'],
  run:['Run accession','Run accession'],
  project:['Project or study','BioProject, study ID or title'],
  sample:['Sample','Sample ID, title or alias'],
  experiment:['Experiment','Experiment ID or title'],
- paper:['Publication','Paper title, PMID, PMCID or DOI']
+ gb:['Bases (Gb)','For example, >=1 for at least one gigabase']
 };
+const searchSpecs47=new Map(),aliases47=new Map();
+const fieldKey47=s=>s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'_').replace(/^_|_$/g,'');
+function initSpecs47(){
+ const quickCols={ncbi_strain:rankFields.find(f=>f.rank==='strain').c,sample_strain:9,protocol:35,gb:45};
+ for(const [key,[name,hint]] of Object.entries(quick47)){
+  searchSpecs47.set(key,{key,name,hint,c:quickCols[key],group:'Common searches',kind:key==='gb'?'number':(key in quickCols?'text':'quick')});
+  aliases47.set(key,key)
+ }
+ for(const c of joinedCols){
+  const name=heading(c),title=fieldKey47(name);
+  let key=rawcol(c)?fieldKey47(data.raw[data.idx[rawIndex(c)]]):title;
+  if(c===9||c===35){
+   aliases47.set(title,c===9?'sample_strain':'protocol');continue
+  }
+  if(c===authorColumn)key='byline';
+  if(c===linkedPapers45)key='paper_record';
+  const kind=number46.has(c)?'number':date46.has(c)?'date':'text';
+  const spec={key,name:c===authorColumn?'Authors (byline text)':c===linkedPapers45?'Linked papers (record text)':name,c,kind,group:rawcol(c)?'SeqOut':'Additional information',hint:explain[c]};
+  if(searchSpecs47.has(key))throw Error('Duplicate search key '+key);
+  searchSpecs47.set(key,spec);
+  for(const a of [key,title])if(!aliases47.has(a))aliases47.set(a,key)
+ }
+ for(const [a,b]of Object.entries({all:'',authors:'author',species:'organism',publication:'paper',linked_papers:'paper',library_protocol:'protocol',sample_strain:'sample_strain',reads:'read_count',bases:'base_count',spots:'sra_spots',citations:'citation_count',released:'first_public',published:'first_published',updated:'last_updated',center:'center_name',lineage:'ncbi_lineage',taxid:'tax_id',primer:'cdna_priming',priming:'cdna_priming',enrichment:'rna_enrichment'})){
+  if(!searchSpecs47.has(b))throw Error('Unknown search alias '+a);
+  aliases47.set(a,b)
+ }
+ for(const id of ['searchField','partField47']){
+  const select=el(id);select.replaceChildren();
+  for(const name of ['Common searches','SeqOut','Additional information']){
+   const group=mk('optgroup');group.label=name;
+   for(const spec of searchSpecs47.values())if(spec.group===name){
+    const opt=new Option(spec.name,spec.key);opt.title=spec.hint;group.append(opt)
+   }
+   select.append(group)
+  }
+ }
+}
+function parse47(raw,scope=''){
+ const input=raw.trim().replace(/[“”]/g,'"');
+ if(!input)return {root:null,leaves:[],accessions:false};
+ const tokens=[],leaves=[];
+ let word='',quote=false,literal=0;
+ const emit=()=>{if(word.trim())tokens.push({value:word.trim()});word=''};
+ for(let i=0;i<input.length;i++){
+  const ch=input[i];
+  if(ch==='\\'&&input[i+1]==='"'){word+=ch+input[++i];continue}
+  if(ch==='"'){quote=!quote;word+=ch;continue}
+  if(quote){word+=ch;continue}
+  if(!literal&&(i===0||/[\s()]/.test(input[i-1]))&&/[ao]/i.test(ch)){
+   const op=/^(AND|OR)(?=$|[\s()])/i.exec(input.slice(i));
+   if(op){emit();tokens.push(op[1].toUpperCase());i+=op[1].length-1;continue}
+  }
+  // Parentheses inside a word (oligo(dT), poly(A)) are literal.
+  if(ch==='('){
+   if(literal||word&&!/[\s:=<>]$/.test(word)){literal++;word+=ch}
+   else{emit();tokens.push(ch)}
+  }else if(ch===')'){
+   if(literal){literal--;word+=ch}else{emit();tokens.push(ch)}
+  }else word+=ch
+ }
+ if(quote)throw Error('Close the quotation marks to finish the phrase.');
+ if(literal)throw Error('Close the parentheses or put the term in quotes.');
+ emit();
+ let pos=0;
+ function group(defaultField,depth){
+  if(depth>48)throw Error('Use fewer nested parentheses.');
+  function factor(){
+   const token=tokens[pos++];
+   if(token==='('){
+    const v=group(defaultField,depth+1);
+    if(tokens[pos++]!==')')throw Error('Add a closing parenthesis.');
+    return v
+   }
+   if(!token||typeof token==='string')throw Error('Enter a search term on both sides of AND or OR.');
+   let text=token.value,field=defaultField,op=':';
+   const m=/^([a-z][a-z0-9_.]*)\s*(:?<=|:?>=|:?=|:?<|:?>|:(?!\/\/))\s*/i.exec(text);
+   if(m){
+    const key=fieldKey47(m[1]);
+    if(!aliases47.has(key))throw Error('Unknown field “'+m[1]+'”. Choose a field in Advanced search or put the phrase in quotes.');
+    field=aliases47.get(key);op=m[2].replace(/^:(?=.)/,'');text=text.slice(m[0].length).trim();
+    if(!text&&op===':'&&tokens[pos]==='('){
+     pos++;const result=group(field,depth+1);
+     if(tokens[pos++]!==')')throw Error('Add a closing parenthesis.');
+     return result
+    }
+   }else{
+    const prefix=/^(>=|<=|=|>|<)\s*/.exec(text);
+    if(prefix){op=prefix[1];text=text.slice(prefix[0].length).trim()}
+   }
+   if(!text||!text.replace(/"/g,'').trim())throw Error('Enter a value for the selected field.');
+   const spec=searchSpecs47.get(field);
+   if(!spec)throw Error('Choose an available search field.');
+   const value=text.replace(/\\?"/g,s=>s.length===2?'"':'').trim();
+   if(spec.kind==='quick'&&op!==':'&&op!=='=')throw Error('Use a number or date field for comparisons.');
+   if(op==='='&&spec.kind==='quick'&&!['strain','run','organism'].includes(field))throw Error('Choose a single column for an exact match.');
+   if(spec.kind==='text'&&op!==':'&&op!=='=')throw Error('Choose a number or date field for comparisons.');
+   if(spec.kind==='number'&&(!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(value)||!Number.isFinite(Number(value))))throw Error('Use a nonnegative number for '+spec.name+'.');
+   if(spec.kind==='date'&&op!==':'&&(!/^\d{4}-\d{2}-\d{2}$/.test(value)||!Number.isFinite(Date.parse(value))||new Date(value).toISOString().slice(0,10)!==value))throw Error('Use a valid date in YYYY-MM-DD format.');
+   const leaf={spec,text,value,op};
+   leaves.push(leaf);return leaf
+  }
+  function andExpr(){
+   const nodes=[factor()];
+   while(tokens[pos]==='AND'){pos++;nodes.push(factor())}
+   return nodes.length===1?nodes[0]:{and:nodes}
+  }
+  const nodes=[andExpr()];
+  while(tokens[pos]==='OR'){pos++;nodes.push(andExpr())}
+  return nodes.length===1?nodes[0]:{or:nodes}
+ }
+ const root=group(scope,0);
+ if(pos!==tokens.length)throw Error('Check your parentheses and put AND or OR between conditions.');
+ const accessions=leaves.every(l=>['','run','run_accession'].includes(l.spec.key)&&/^[sdec]rr\d+$/i.test(l.value));
+ return {root,leaves,accessions}
+}
+function matcher47({spec,value,op}){
+ if(spec.kind==='number'||spec.kind==='date'&&op!==':'){
+  const num=spec.kind==='number',target=num?Number(value)*(spec.key==='gb'?1e9:1):value;
+  return x=>{
+   if(empty46(x))return false;
+   const item=num?Number(x):String(x).slice(0,10);
+   return op==='>'?item>target:op==='<'?item<target:op==='>='?item>=target:op==='<='?item<=target:item===target
+  }
+ }
+ const query=value.toLowerCase();
+ return x=>!empty46(x)&&(op==='='?String(x).trim().toLowerCase()===query:String(x).toLowerCase().includes(query))
+}
+let scan47=null;
+function prepareQuery47(){
+ const scope=el('searchField').value,raw=el('q').value.trim(),id=JSON.stringify([scope,raw]);
+ if(scan47?.id===id)return scan47;
+ const current=scan47={id};
+ if(!raw)return current;
+ try{
+  Object.assign(current,parse47(raw,scope));
+  const wide=[];
+  for(const l of current.leaves){
+   if(l.spec.kind==='quick')continue;
+   l.matches=matcher47(l);
+   if(rawViewFields.has(l.spec.c)&&!indexed46.columns[l.spec.c]){
+    l.bits=new Uint8Array(data.count);wide.push(l)
+   }
+  }
+  if(wide.length){
+   current.pending=true;
+   const total=Math.ceil(data.count/data.step);
+   let done=0;
+   const active=()=>current===scan47;
+   rawBlocks(Array.from({length:total},(_,n)=>n),active,(n,batch)=>{
+    for(let j=0;j<batch.length;j++){
+     const r=n*data.step+j;
+     for(const l of wide)l.bits[r]=l.matches(resolved(l.spec.c,r,batch[j]))
+    }
+    current.percent=Math.round(++done*100/total);feedback47(current)
+   }).then(()=>{
+    if(active()){current.pending=false;refresh()}
+   }).catch(error=>{
+    if(!active())return;
+    console.error(error);current.pending=false;current.error='The archived fields could not be read. Clear your search and try again.';refresh()
+   })
+  }
+ }catch(error){current.error=error.message}
+ return current
+}
+function feedback47(q){
+ const msg=el('feedback47');msg.hidden=!(q.error||q.pending);
+ msg.dataset.pending=q.pending?'yes':'no';
+ msg.firstElementChild.textContent=q.error||(q.pending?'Searching archived records in this browser… '+(q.percent||0)+'%':'');
+ el('q').setAttribute('aria-invalid',String(!!q.error))
+}
+function evaluate47(node,pool){
+ if(!node||!pool.length)return pool;
+ if(node.and){
+  for(const clause of node.and){pool=evaluate47(clause,pool);if(!pool.length)break}
+  return pool
+ }
+ if(node.or){
+  const yes=new Uint8Array(data.count);
+  for(const clause of node.or)for(const r of evaluate47(clause,pool))yes[r]=1;
+  return pool.filter(r=>yes[r])
+ }
+ if(node.bits)return pool.filter(r=>node.bits[r]);
+ const {spec,text,value,op}=node;
+ if(spec.kind==='quick'){
+  if(op==='='){
+   const same=matcher47(node),rank=rankFields.find(f=>f.rank===(spec.key==='strain'?'strain':'species')).c;
+   return pool.filter(r=>spec.key==='run'?same(v(0,r)):spec.key==='strain'?same(v(9,r))||same(v(rank,r)):
+     (v(member11,r)||'').split(' | ').some(same))
+  }
+  return simpleRows47(pool,spec.key,text)
+ }
+ const idx=indexed46.columns[spec.c];
+ if(idx){
+  const matches=Uint8Array.from(idx.d,node.matches);
+  return pool.filter(r=>matches[idx.i[r]])
+ }
+ return pool.filter(r=>node.matches(resolved(spec.c,r)))
+}
+function searchRows(subset,query){
+ if(query.error||query.pending)return [];
+ return evaluate47(query.root,subset)
+}
 function syncSearch43(){
- const [field,hint]=searchScopes43[el('searchField').value];
- el('q').placeholder=hint;el('q').setAttribute('aria-label','Search · '+field);
- el('q').setAttribute('aria-description',el('searchField').value==='author'?'Search linked paper authors by surname, full name or initials. Each word must match the same author.':hint);
+ const spec=searchSpecs47.get(el('searchField').value);
+ const box=el('q');
+ box.placeholder=spec.kind==='quick'||['gb','protocol','sample_strain'].includes(spec.key)?spec.hint:
+  spec.kind==='number'?'Number or comparison, e.g. >=100':spec.kind==='date'?'Year or date, e.g. >=2020-01-01':'Search '+spec.name.toLowerCase();
+ box.setAttribute('aria-label','Search · '+spec.name);
+ box.setAttribute('aria-description',spec.hint);
+ box.setAttribute('aria-describedby','feedback47');
+ el('searchField').title=spec.name+' · '+spec.hint
+}
+function startSearch47(scope,text){
+ el('searchField').value=scope;
+ el('q').value=text;
+ syncSearch43();refresh()
+}
+let strainLabels47;
+function suggestions47(){
+ const input=el('partValue47'),list=el('sampleLabels47');
+ list.replaceChildren();
+ if(el('partField47').value!=='sample_strain')return;
+ if(!strainLabels47){
+  const counts=new Map();
+  for(const r of defaultRuns){
+   const text=String(v(9,r)||'').trim();if(!text)continue;
+   const key=text.toLowerCase();
+   if(!counts.has(key))counts.set(key,{text,n:0});
+   counts.get(key).n++
+  }
+  strainLabels47=[...counts.entries()].sort((a,b)=>b[1].n-a[1].n)
+ }
+ const q=input.value.trim().toLowerCase();
+ for(const [key,item] of strainLabels47)if(key.includes(q)){
+  list.append(new Option(fmt(item.n)+' default '+(item.n===1?'run':'runs'),item.text));
+  if(list.children.length>=40)break
+ }
+}
+function part47(){
+ const spec=searchSpecs47.get(el('partField47').value),op=el('partOp47'),input=el('partValue47');
+ op.replaceChildren();input.value='';input.type='text';input.removeAttribute('list');
+ input.removeAttribute('min');input.removeAttribute('step');
+ if(spec.kind==='number'||spec.kind==='date'){
+  for(const [key,name]of [['>=','At least'],['<=','At most'],['=','Equals'],['>','Greater than'],['<','Less than']])op.append(new Option(name,key));
+  if(spec.kind==='date'){
+   input.type='date';
+   ['On or after','On or before','On','After','Before'].forEach((name,i)=>op.options[i].textContent=name)
+  }else{input.type='number';input.min='0';input.step='any'}
+ }else{
+  op.append(new Option(spec.kind==='quick'?'Matches':'Contains',':'));
+  if(spec.kind!=='quick'||['organism','strain','run'].includes(spec.key))op.append(new Option('Exact match','='))
+ }
+ if(spec.key==='sample_strain'){input.setAttribute('list','sampleLabels47');op.value='=';suggestions47()}
+ el('partHint47').textContent=spec.key==='sample_strain'?'Select a submitted label or type your own. Counts refer to the full default view. Exact matches ignore capitalization.':spec.hint;
+ input.placeholder=spec.key==='sample_strain'?'Try SC5314':spec.key==='author'?'Try Cramer':spec.key==='gb'?'1':'Enter a value'
+}
+function error47(msg=''){
+ el('error47').hidden=!msg;el('error47').textContent=msg
+}
+function showAdvanced47(){
+ closePicker();closeColumns();
+ if(chooser46.open)chooser46.close();
+ const scope=el('searchField').value,query=el('q').value.trim();
+ el('partField47').value=scope||'sample_strain';
+ part47();
+ const area=el('expression47');
+ if(scope&&query){
+  try{
+   const expr=parse47(query,scope);
+   const stringify=n=>n.and||n.or?'('+(n.and||n.or).map(stringify).join(n.and?' AND ':' OR ')+')':(n.spec.key?n.spec.key+n.op:'')+n.text;
+   area.value=stringify(expr.root)
+  }catch{area.value=scope+':'+query}
+ }else area.value=query;
+ error47();syncBuilder47();show('advanced47')
+}
+function syncBuilder47(){
+ const filled=!!el('expression47').value.trim();
+ el('or47').hidden=!filled;el('append47').textContent=filled?'Add with AND':'Add condition'
+}
+function addClause47(join){
+ const spec=searchSpecs47.get(el('partField47').value);
+ const input=el('partValue47'),value=input.value.trim(),op=el('partOp47').value,area=el('expression47');
+ if(!value||!input.checkValidity()){error47('Enter a valid value.');input.focus();return false}
+ const quoted=spec.kind==='date'||spec.kind==='number'?value:'"'+value.replaceAll('"','\\"')+'"';
+ const term=(spec.key?spec.key+op:'')+quoted;
+ const prior=area.value.trim();
+ area.value=prior?prior+' '+join+' '+term:term;
+ input.value='';error47();syncBuilder47();return true
 }
 function installSearch43(){
+ initSpecs47();
  const select=el('searchField');
- for(const [value,[name]] of Object.entries(searchScopes43))select.append(new Option(name,value));
  syncSearch43();select.disabled=false;
- select.onchange=()=>{syncSearch43();refresh();if(!matchMedia('(pointer:coarse)').matches)el('q').focus()}
+ select.onchange=()=>{syncSearch43();refresh();if(!matchMedia('(pointer:coarse)').matches)el('q').focus()};
+ el('advancedButton47').disabled=false;
+ el('advancedButton47').onclick=el('searchInstead47').onclick=showAdvanced47;
+ el('clearQuery47').onclick=()=>startSearch47('','');
+ el('partField47').onchange=()=>{error47();part47()};
+ el('partValue47').oninput=suggestions47;
+ el('append47').onclick=()=>addClause47('AND');el('or47').onclick=()=>addClause47('OR');
+ el('expression47').oninput=()=>{error47();syncBuilder47()};
+ for(const example of el('examples47').querySelectorAll('button'))example.onclick=()=>{
+  el('expression47').value=example.textContent;el('partValue47').value='';syncBuilder47();error47()
+ };
+ el('empty47').onclick=()=>{el('expression47').value=el('partValue47').value='';syncBuilder47();error47()};
+ el('run47').onclick=()=>{
+  if(el('partValue47').value.trim()&&!addClause47('AND'))return;
+  const raw=el('expression47').value.trim().replace(/\s*[\n\r]+\s*/g,' ');
+  try{parse47(raw)}catch(e){error47(e.message);return}
+  el('advanced47').close();startSearch47('',raw)
+ }
 }
-function searchRows(subset){
- const scope=el('searchField').value,query=el('q').value.trim();
- if(!query)return subset;
+
+function simpleRows47(subset,scope,query){
  const terms=(query.toLowerCase().match(/"[^"]+"|[^\s"]+/g)||[]).map(x=>x.replace(/^"|"$/g,'')).filter(Boolean);
  const codes=cols[authorColumn].i;
  if(scope==='author'){
@@ -3307,20 +3646,19 @@ async function start(){
  rawBacking=Object.fromEntries(Object.entries(rawRestore).map(([k,c])=>[k,cols[c]]));all=Array.from({length:data.count},(_,i)=>i);
  // Keep the raw backing intact for evidence and source export. Normalize only the derived assessment labels.
  for(const c of [69,73])cols[c]={...cols[c],d:cols[c].d.map(x=>['Unresolved','Unclear'].includes(x)?'Unknown':x)};
- await prepareCatalog();await initChecks();await sampleChecks();registerRawViews();await moreProof();await loadAuthors43();makeGroups();bindColumnControls();createFilters();setupTaxonomy();initHelp();installSearch43();configure46();
+ await prepareCatalog();await initChecks();await sampleChecks();registerRawViews();await moreProof();await loadAuthors43();makeGroups();bindColumnControls();createFilters();setupTaxonomy();initHelp();await loadIndex46();installSearch43();configure46();
  for(const f of facets)f.node.onchange=()=>{
   const {node}=f;
   groupFocus=null;el('groupbar').hidden=true;
   node.options[0].selected=false;
   refresh()
  };
- for(const id of ['q','min']){el(id).oninput=()=>{groupFocus=null;el('groupbar').hidden=true;clearTimeout(timer);timer=setTimeout(refresh,165)};el(id).onkeydown=e=>{if(e.key==='Enter')refresh()}}
+ for(const id of ['q']){el(id).oninput=()=>{groupFocus=null;el('groupbar').hidden=true;clearTimeout(timer);timer=setTimeout(refresh,165)};el(id).onkeydown=e=>{if(e.key==='Enter')refresh()}}
  el('allRecords').onchange=refresh;
  el('reset').onclick=()=>{
   closePicker();groupFocus=null;el('groupbar').hidden=true;
   for(const f of facets){f.node.selectedIndex=-1;f.showModels=false}
-  for(const e of fields46.values())if(e.condition)drop46(e);
-  el('q').value=el('min').value=el('searchField').value='';syncSearch43();defaults();
+  el('q').value=el('searchField').value='';syncSearch43();defaults();
   order=7;dir=-1;el('scroll').scrollLeft=0;refresh()
  };
 
