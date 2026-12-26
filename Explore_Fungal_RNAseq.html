@@ -552,7 +552,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <header><div class="meta">
 <svg class="logo" viewBox="0 0 56 56" aria-hidden="true"><rect x="1" y="1" width="54" height="54" rx="14" fill="#dceee6"/><g stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M10 28Q11 11 28 11Q44 11 46 28Q28 35 10 28Z" fill="#fbfdfa"/><path d="M10 28Q26 21 46 28M20 26L26 30M15 27L23 30M28 26V31M35 26L30 30M40 27L33 30M25 32Q25 39 21 44Q28 46 35 44Q31 39 31 32M18 21Q20 16 26 16"/></g></svg>
 <div><h1>Fungal <span style="white-space:nowrap">RNA-seq</span></h1><p class="subtitle">Last updated 25 Dec 2026</p></div></div>
-<div class="search43" role="search"><select id="searchField" aria-label="Search field" disabled></select><label class="find"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" placeholder="Search by author, species, accession or keyword" aria-label="Search all run metadata" autocomplete="off"></label><button id="advancedButton47" type="button" aria-haspopup="dialog" aria-controls="advanced47" disabled>Advanced</button></div>
+<div class="search43" role="search"><select id="searchField" aria-label="Search field" disabled></select><label class="find"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" placeholder="Search all fields, including hidden columns" aria-label="Search all run metadata" autocomplete="off"></label><button id="advancedButton47" type="button" aria-haspopup="dialog" aria-controls="advanced47" disabled>Advanced</button></div>
 <div class="action"><button id="about"><span>Explanations</span></button><button id="download" class="main" disabled><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10 2v11M5 8l5 5 5-5M3 13v4h14v-4"/></svg><span id="exportText">Export CSV</span></button></div>
 </header>
 <div id="feedback47" hidden role="status"><span></span><button type="button" id="clearQuery47">Clear search</button></div>
@@ -676,10 +676,10 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <dialog id="details"><div class="dhead"><h2 id="runTitle"></h2><button class="close" aria-label="Close">×</button></div><aside id="runWarnings51" role="note" aria-label="Sequencing warnings" hidden></aside><dl class="fields" id="fields"></dl></dialog>
 <dialog id="sources"><div class="dhead"><h2>Explanations</h2><button class="close" aria-label="Close">×</button></div>
 <div class="prose">
-<p>Each row is one sequencing run. Click a row for its full record, including hidden fields. Open any filter for its definition, or hover over a label or column heading. Within a filter, a run can match any selected value. Different filters apply together. Select a heading to sort. Complete run and BioProject accessions match exactly.</p>
+<p>Each row is one sequencing run. Click a row for its full record, including hidden fields. Open any filter for its definition, or hover over a label or column heading. Within a filter, a run can match any selected value. Different filters apply together. Select a heading to sort. To find one run by its ID, choose <b>Run accession</b> or enter <code>run=SRR6503046</code>.</p>
 <h3>How do I combine searches?</h3>
 <p>Select <b>Advanced</b> to build a search, or type directly into the search bar. <b>AND</b> requires both conditions. <b>OR</b> accepts either. AND runs first unless you use parentheses. Put phrases and literal words such as “and” in double quotes. Search ignores capitalization. Use <b>:</b> to search within a field and <b>=</b> to match a whole value.</p>
-<p>Try <code>author:Cramer AND species:"Aspergillus fumigatus"</code> or <code>(protocol:"Ribo-Zero" OR protocol:"RiboMinus") AND gb&gt;=1</code>. A field chosen beside the search bar applies to terms without a field name. The general search covers the main catalog fields. Select an archive column to scan its full text locally.</p>
+<p>Try <code>author:Cramer AND species:"Aspergillus fumigatus"</code> or <code>(protocol:"Ribo-Zero" OR protocol:"RiboMinus") AND gb&gt;=1</code>. A field chosen beside the search bar applies to terms without a field name. General search covers all 54 SeqOut columns, all 19 Additional information columns and the fields in the detailed CSV. It includes hidden columns. A run ID can also match a reference in another record, such as a duplicate link. Your browser scans the catalog locally and shows progress for new searches.</p>
 <h3>Where should I look for a strain?</h3>
 <p>Use <b>Taxonomy → Species</b> for named fungi, including members of a mixture. <b>NCBI strain</b> uses formal taxonomy entries. The submitted <b>Sample strain</b> can identify many more runs. Use <code>sample_strain=SC5314</code> for the exact label or <code>strain:SC5314</code> to include mentions in either strain field, including possible derivatives and mixtures.</p>
 <p>Keep <b>Reported fungal species</b> in the table to see which fungi were identified, and <b>NCBI lineage</b> to review the submitted taxon’s ranks. A single name cannot establish sample purity.</p>
@@ -691,7 +691,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <p>Open a run to see the records behind each assessment, individual taxonomy ranks and duplicate checks. The detailed CSV includes the run accession and 86 additional fields for the runs matching your filters. Filter first to keep the file small.</p>
 <p class="evidence45"><button type="button" id="detailExport45" class="main" disabled>Export detailed CSV</button> <a href="https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/blob/main/COLUMN_AUDIT.md" target="_blank" rel="noopener noreferrer">Where each field moved</a></p>
 <h3>How do I search for an author?</h3>
-<p><b>General search</b> includes authors, species, accessions and keywords. Choose <b>Author</b> beside the search box to search only the bylines of linked publications. Try <b>Cramer</b> to find everyone with that surname, or <b>Robert A. Cramer</b> to narrow the results. Name order, accents and periods in initials don’t matter. A surname works best when the record gives initials only.</p>
+<p><b>General search</b> can match names anywhere in a record. Choose <b>Author</b> beside the search box to search only the bylines of linked publications. Try <b>Cramer</b> to find everyone with that surname, or <b>Robert A. Cramer</b> to narrow the results. Name order, accents and periods in initials don’t matter. A surname works best when the record gives initials only.</p>
 <p>Open a run and expand <b>Additional information · Publications</b> for the authors and a link to each paper. To include names in the table and CSV, choose <b>Additional information → Publications → Authors</b>. The search works even when the column is hidden.</p>
 <p>We found bylines for all 106,811 default runs with linked papers. The other 45,929 have no linked paper in this catalog. A paper can reuse published data, so the authors may differ from the people who submitted the run. Some publication records list only initials or omit contributors.</p>
 <h3>Display options and colors</h3>
@@ -3437,7 +3437,10 @@ function paint(){
  if(hasColumns&&views[mode].some(c=>rawViewFields.has(c)))fillRawPage(rawEpoch,start,end);
  else el('body').removeAttribute('aria-busy');
  el('empty').hidden=hasColumns&&list.length>0;
- if(!hasColumns){
+ if(!groupFocus&&scan47?.pending){
+  el('empty').textContent='Searching the catalog…';
+  el('total').textContent='Searching…';
+ }else if(!hasColumns){
   const reset=mk('button','Reset default views');reset.onclick=()=>resetColumns();
   el('empty').replaceChildren(mk('p','No columns selected. Choose columns from either menu above.'),reset)
  }else if(!list.length){
@@ -3451,7 +3454,7 @@ function paint(){
   }
  }
  el('scroll').scrollTop=0;
- el('range').textContent=list.length?fmt(start+1)+'–'+fmt(end)+' of '+fmt(list.length)+' runs':'0 runs';
+ el('range').textContent=!groupFocus&&scan47?.pending?'Searching…':list.length?fmt(start+1)+'–'+fmt(end)+' of '+fmt(list.length)+' runs':'0 runs';
  el('prev').disabled=el('first').disabled=page===0;el('next').disabled=el('last').disabled=page===lastPage();
  el('page').value=page+1;el('pages').textContent='of '+fmt(lastPage()+1);
  el('page').disabled=!list.length;el('detailExport45').disabled=exporting||!list.length;el('download').disabled=exporting||!list.length||!hasColumns;
@@ -3508,7 +3511,7 @@ function showAuthors43(dd,r){
 // Search the current catalog in this tab. The parser builds a small AND/OR tree.
 // Field references are checked against the displayed schema, never executed as code.
 const quick47={
- '':['General search','Search with AND / OR'],
+ '':['General search','Search all fields, including hidden columns'],
  author:['Author','Surname, initials or full name'],
  organism:['Species','Scientific name or synonym'],
  strain:['Strain','Submitted or NCBI strain label'],
@@ -3651,6 +3654,84 @@ function matcher47({spec,value,op}){
   return x=>!!x&&x.toLowerCase().split(', ').includes(query);
  return x=>!empty46(x)&&(op==='='?String(x).trim().toLowerCase()===query:String(x).toLowerCase().includes(query))
 }
+// General search follows the same schema as the column glossary. A hidden
+// column is still searchable. The detailed export shares many of these fields.
+function searchable57(){
+ return [...new Set([...joinedCols,...detailColumns45])]
+}
+const termCache57=new Map();
+function makeTerm57(word){
+ const bits=termCache57.get(word);
+ if(bits)return {word,bits};
+ // An accession may appear in a reference or duplicate list. Do not
+ // confuse a complete accession with the prefix of a longer accession.
+ const accession=/^(?:[sdec]rr|prj[a-z]{2})\d+$/.test(word);
+ const id=accession?new RegExp('(?:^|[^a-z0-9])'+word+'(?![a-z0-9])'):null;
+ const people=authorMatches43(word),papers=publicationMatches43(word);
+ const found=new Uint8Array(data.count),ids=cols[authorColumn].i;
+ for(const r of all)if(people[ids[r]]||papers[ids[r]])found[r]=1;
+ const digits=/^\d{1,3}(,\d{3})+$/.test(word)?word.replaceAll(',',''):null;
+ return {word,bits:found,match:x=>x.includes(word)&&(!id||id.test(x)),digits}
+}
+function generalPlan57(leaves){
+ const terms=new Map();
+ for(const l of leaves){
+  if(l.spec.key!=='')continue;
+  const words=l.text.match(/"(?:\\.|[^"\\])*"|(?:\\.|[^\s"\\]|\\$)+/gu)||[];
+  l.anywhere=[...new Set(words.map(w=>w.replace(/^"|"$/g,'').replaceAll('\\"','"').toLowerCase()).filter(Boolean))].map(word=>{
+   if(!terms.has(word))terms.set(word,makeTerm57(word));
+   return terms.get(word)
+  });
+  if(!l.anywhere.length)throw Error('Enter a search term.')
+ }
+ const fresh=[...terms.values()].filter(t=>t.match);
+ if(!fresh.length)return null;
+ // Compare repeated textual values once per dictionary. For all SeqOut
+ // fields use resolved() so corrections and supplemented rows match the CSV.
+ const repeated=[],direct=[],late=[];
+ for(const c of searchable57()){
+  const k=cols[c];
+  if(rawViewFields.has(c))late.push(c);
+  else if(!rawcol(c)&&k.i&&k.d.length<data.count/2&&![8,12,14,15,27,61,72,79].includes(c)){
+   const values=k.d.map(x=>String(x??'').toLowerCase());
+   for(const t of fresh){
+    const matches=Uint8Array.from(values,t.match);
+    if(matches.includes(1))repeated.push({index:k.i,matches,bits:t.bits})
+   }
+  }else direct.push(c)
+ }
+ const fields=direct.concat(late);
+ function batch(start,rows){
+  const end=start+rows.length;
+  for(const {index,matches,bits} of repeated)
+   for(let r=start;r<end;r++)if(matches[index[r]])bits[r]=1;
+  for(let r=start;r<end;r++){
+   const row=rows[r-start];
+   let need=0;
+   for(const t of fresh)if(!t.bits[r])need++;
+   if(!need)continue;
+   for(const c of fields){
+    const x=resolved(c,r,row);
+    if(x==null||x==='')continue;
+    const value=String(x).toLowerCase();
+    for(const t of fresh){
+     if(t.bits[r])continue;
+     if(t.match(value)||(t.digits&&typeof x==='number'&&value===t.digits)){
+      t.bits[r]=1;need--
+     }
+    }
+    if(!need)break
+   }
+  }
+ }
+ return {batch,finish(){
+  // Cache completed term masks only, never whole expanded archive records.
+  for(const t of fresh){
+   termCache57.set(t.word,t.bits);
+   if(termCache57.size>24)termCache57.delete(termCache57.keys().next().value)
+  }
+ }}
+}
 let scan47=null;
 function prepareQuery47(){
  const scope=el('searchField').value,raw=el('q').value.trim(),id=JSON.stringify([scope,raw]);
@@ -3659,7 +3740,8 @@ function prepareQuery47(){
  if(!raw)return current;
  try{
   Object.assign(current,parse47(raw,scope));
-  const wide=[];
+  const general=generalPlan57(current.leaves),wide=[];
+  current.general=current.leaves.some(l=>l.anywhere);
   for(const l of current.leaves){
    if(l.spec.kind==='quick')continue;
    l.matches=matcher47(l);
@@ -3667,19 +3749,20 @@ function prepareQuery47(){
     l.bits=new Uint8Array(data.count);wide.push(l)
    }
   }
-  if(wide.length){
+  if(wide.length||general){
    current.pending=true;
    const total=Math.ceil(data.count/data.step);
    let done=0;
    const active=()=>current===scan47;
    rawBlocks(Array.from({length:total},(_,n)=>n),active,(n,batch)=>{
-    for(let j=0;j<batch.length;j++){
+    general?.batch(n*data.step,batch);
+    if(wide.length)for(let j=0;j<batch.length;j++){
      const r=n*data.step+j;
      for(const l of wide)l.bits[r]=l.matches(resolved(l.spec.c,r,batch[j]))
     }
     current.percent=Math.round(++done*100/total);feedback47(current)
    }).then(()=>{
-    if(active()){current.pending=false;refresh()}
+    if(active()){general?.finish();current.pending=false;refresh()}
    }).catch(error=>{
     if(!active())return;
     console.error(error);current.pending=false;current.error='The archived fields could not be read. Clear your search and try again.';refresh()
@@ -3691,7 +3774,7 @@ function prepareQuery47(){
 function feedback47(q){
  const msg=el('feedback47');msg.hidden=!(q.error||q.pending);
  msg.dataset.pending=q.pending?'yes':'no';
- msg.firstElementChild.textContent=q.error||(q.pending?'Searching archived records in this browser… '+(q.percent||0)+'%':'');
+ msg.firstElementChild.textContent=q.error||(q.pending?(q.general?'Searching all fields… ':'Searching archive records… ')+(q.percent||0)+'%':'');
  el('q').setAttribute('aria-invalid',String(!!q.error))
 }
 function evaluate47(node,pool){
@@ -3705,6 +3788,7 @@ function evaluate47(node,pool){
   for(const clause of node.or)for(const r of evaluate47(clause,pool))yes[r]=1;
   return pool.filter(r=>yes[r])
  }
+ if(node.anywhere)return pool.filter(r=>node.anywhere.every(t=>t.bits[r]));
  if(node.bits)return pool.filter(r=>node.bits[r]);
  const {spec,text,value,op}=node;
  if(spec.kind==='quick'){
@@ -3849,11 +3933,10 @@ function simpleRows47(subset,scope,query){
   strain:[9,rankFields.find(t=>t.rank==='strain')?.c].filter(c=>c!=null),
   run:[0],project:[8,14,15,19,46,49,50],sample:[12,18,27,28,47],experiment:[13,21,48]
  };
- const missing=new Map();
  for(const target of terms){
   if(!subset.length)break;
-  const singleAcc=(!scope||scope==='run')&&/^(?:[sdec]rr)\d+$/i.test(target);
-  if((!scope||scope==='project')&&/^prj[a-z]{2}\d+$/i.test(target)){
+  const singleAcc=scope==='run'&&/^(?:[sdec]rr)\d+$/i.test(target);
+  if(scope==='project'&&/^prj[a-z]{2}\d+$/i.test(target)){
    subset=subset.filter(r=>(v(8,r)||'').toLowerCase().split(/[^a-z0-9]+/).includes(target));
    continue
   }
@@ -3862,9 +3945,7 @@ function simpleRows47(subset,scope,query){
    const byPaper=publicationMatches43(target);
    subset=subset.filter(r=>byPaper[codes[r]]);continue
   }
-  const searchCols=scope?columns[scope]:[1,0,9,22,34,8,14,12,13,15,16,19,18,21,4,20,28,27,35,3,10,11,5,2,17,23,24,25,26,30,29,31,32,33,37,38,39,40,41,42,43,46,47,48,49,50,51,52,53,54,55,56,58,59,60,61,62,67,69,70,71,72,73,74,75,76,77,78,79,80,...appendFields.slice(4).map(f=>f.c).filter(c=>c>80)];
-  const hits=new Uint8Array(data.count);
-  if(!scope)for(const [r,row]of patches)if(Object.values(row).some(p=>String(p.value).toLowerCase().includes(target)))hits[r]=1;
+  const searchCols=columns[scope],hits=new Uint8Array(data.count);
   for(const c of searchCols){
     const k=cols[c],id=({4:'selection',5:'strategy',11:'source',72:'evidence',79:'compare'})[c];
     const lc=cache[c]||(cache[c]=k.d.map(x=>{
@@ -3876,29 +3957,7 @@ function simpleRows47(subset,scope,query){
      if(yes)for(const r of subset)if(found[k.i[r]])hits[r]=1
     }else for(const r of subset)if(!hits[r]&&lc[k.i?k.i[r]:r].includes(target))hits[r]=1
   }
-  if(scope){subset=subset.filter(r=>hits[r]);continue}
-  // Each term can match any indexed field. All terms that require an author
-  // must be found together in the same name within a single byline.
-  const paper=publicationMatches43(target),people=authorMatches43(target);
-  subset=subset.filter(r=>{
-   if(hits[r]||paper[codes[r]])return true;
-   if(!people[codes[r]])return false;
-   if(terms.length>1)missing.set(r,((missing.get(r)||'')+' '+target).trim());
-   return true
-  })
- }
- if(missing.size){
-  const memo=new Map();
-  subset=subset.filter(r=>{
-   const words=missing.get(r);
-   if(!words)return true;
-   const code=codes[r],key=code+' '+words;
-   if(!memo.has(key)){
-    const parts=tokens43(words);
-    memo.set(key,citations43[code].some(id=>authorIndex43[id].some(name=>parts.every(word=>name.has(word)))))
-   }
-   return memo.get(key)
-  })
+  subset=subset.filter(r=>hits[r])
  }
  return subset
 }
@@ -3991,7 +4050,7 @@ async function start(){
  el('download').onclick=()=>download();const requested=(new URLSearchParams(location.search).get('run')||'').trim().toUpperCase();
  const validRun=/^[SDCE]RR[0-9]{3,14}$/.test(requested);
  const person=(new URLSearchParams(location.search).get('author')||'').trim();
- if(validRun)el('q').value=requested;
+ if(validRun){el('searchField').value='run';el('q').value=requested;syncSearch43()}
  else if(person){el('searchField').value='author';el('q').value=person;syncSearch43()}
  defaults();refresh();
  if(validRun&&list.length===1&&v(0,list[0])===requested){
