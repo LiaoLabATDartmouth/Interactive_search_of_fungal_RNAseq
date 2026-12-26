@@ -1,4 +1,4 @@
-﻿Original number,Original group,Detailed CSV heading,Action,Current menu heading,Run details section,Default runs filled,Default distinct values,All runs filled,All distinct values,Reason
+﻿Original number,Original group,Original detailed CSV heading,Action,Current menu heading,Run details section,Default runs filled,Default distinct values,All runs filled,All distinct values,Reason
 1,Composition,Sample composition,Keep,Sample composition,Composition,153109,13,157116,13,Shows how many fungal species and strains the evidence supports. A name alone cannot establish this.
 2,Composition,Species counted,Rename,Reported fungal species,Composition,147801,2302,151636,2324,"Names the fungi used for filtering. In 3,417 runs the list contains more than one fungus. A submitted scientific name can omit members of a mixture."
 3,Composition,Fungal sample source,Keep,Fungal sample source,Composition,153109,6,157116,6,Describes the material used for RNA extraction. The original isolate’s host can differ from that material.
@@ -44,16 +44,16 @@
 43,Archive links,Metadata sources,Details,,Archive links,153109,19,157116,21,Lists other databases consulted for verification. They need not be the primary run archive.
 44,Archive links,Review notes,Details,,Archive links,13403,117,13611,118,Keeps exceptions and review comments with the record.
 45,Archive links,Correction basis,Details,,Archive links,16048,14,17605,16,Explains supported corrections. Original values and reasons also remain available in the run view.
-46,Instrument and depth checks,Instrument family,Details,,Instrument and depth checks,153109,36,157116,36,Each of 58 instrument labels maps to one of 36 families. Use the Instrument filter for families or the SeqOut model for detail.
-47,Instrument and depth checks,Instrument note,Details,,Instrument and depth checks,1182,403,1597,757,"Explains model exceptions for 1,182 runs. The table retains the model itself."
-48,Instrument and depth checks,Read check,Merge,Read and depth checks,Instrument and depth checks,153109,4,157116,4,Show read length warnings beside the depth check. An ordinary result needs no separate success flag.
-49,Instrument and depth checks,Read evidence,Details,,Instrument and depth checks,153109,5,157116,5,Keeps the reason for a read warning with the underlying metadata.
-50,Instrument and depth checks,Depth source,Merge,Read and depth checks,Instrument and depth checks,149992,2,152022,2,The count unit already identifies ENA or SRA wherever the source is present.
-51,Instrument and depth checks,Depth unit,Merge,Read and depth checks,Instrument and depth checks,149992,2,152022,2,Keep the unit with the archive and count comparison so reads and spots remain distinguishable.
-52,Instrument and depth checks,SRA spots,Keep,SRA spots,Instrument and depth checks,149915,146973,151942,147329,SRA spots can differ from read counts. They can also be available when the SeqOut count is missing.
-53,Instrument and depth checks,SRA spots with mates,Keep,SRA spots with mates,Instrument and depth checks,149915,95979,151942,96297,Identifies how many spots have mates. Layout alone cannot give this number.
-54,Instrument and depth checks,Depth comparison,Merge,Read and depth checks,Instrument and depth checks,153109,10,157116,10,Keep disagreements about counts and bases next to the units being compared.
-55,Instrument and depth checks,Date source,Details,,Instrument and depth checks,153109,4,157116,5,Describes the origin of the release date. The date itself stays in SeqOut.
+46,Instrument and depth checks,Instrument family,Details,,Instrument and counts,153109,36,157116,36,Each of 58 instrument labels maps to one of 36 families. Use the Instrument filter for families or the SeqOut model for detail.
+47,Instrument and depth checks,Instrument note,Details,,Instrument and counts,1182,403,1597,757,"Explains model exceptions for 1,182 runs. The table retains the model itself."
+48,Instrument and depth checks,Read check,Warning only,,Run warning,153109,4,157116,4,Show a warning in the run only if the estimated length or read description needs review.
+49,Instrument and depth checks,Read evidence,Warning only,,Run warning,153109,5,157116,5,Explain the issue next to the warning. Omit routine confirmations.
+50,Instrument and depth checks,Depth source,Details,,Instrument and counts,149992,2,152022,2,Keep the archive name alongside the original measurements.
+51,Instrument and depth checks,Depth unit,Details,,Instrument and counts,149992,2,152022,2,Identify whether the archive reports ENA reads or SRA spots.
+52,Instrument and depth checks,SRA spots,Keep,SRA spots,Instrument and counts,149915,146973,151942,147329,SRA spots can differ from read counts. They can also be available when the SeqOut count is missing.
+53,Instrument and depth checks,SRA spots with mates,Keep,SRA spots with mates,Instrument and counts,149915,95979,151942,96297,Identifies how many spots have mates. Layout alone cannot give this number.
+54,Instrument and depth checks,Depth comparison,Warning only,,Run warning,153109,10,157116,10,Show any unexplained difference in the run with the archive counts and units.
+55,Instrument and depth checks,Date source,Details,,Instrument and counts,153109,4,157116,5,Describes the origin of the release date. The date itself stays in SeqOut.
 56,Taxonomy,Kingdom,Merge,NCBI lineage,Taxonomy,153109,1,157116,1,All default records have the same kingdom. The lineage still identifies it.
 57,Taxonomy,Subkingdom,Merge,NCBI lineage,Taxonomy,149151,1,153093,1,Only one subkingdom appears where assigned. Missing ranks stay blank in detailed exports.
 58,Taxonomy,NCBI phylum,Merge,NCBI lineage,Taxonomy,152802,17,156803,17,Place the phylum in the lineage with the other named ancestors. The phylum filter remains available.

@@ -1,21 +1,22 @@
 # Fungal RNA-seq column audit
 
-25 December 2026 · [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-50) · [Additional column map](Additional_columns_audit.csv) · [54 source fields](SeqOut_fields.csv) · [All 8,722 field comparisons](Column_pairs.tsv)
+25 December 2026 · [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-51) · [Additional column map](Additional_columns_audit.csv) · [54 source fields](SeqOut_fields.csv) · [All 8,722 field comparisons](Column_pairs.tsv)
 
-The **Additional information** menu went from **89 fields to 20**. The browser still opens with the same 14 columns. The change affects how you view and export existing information. Sample assessments and original SeqOut values are preserved. The Run archive field now lists every matching archive.
+The **Additional information** menu went from **89 fields to 19**. The browser still opens with the same 14 columns. The change affects how you view and export existing information. Sample assessments and original SeqOut values are preserved. The Run archive field now lists every matching archive.
 
 | Decision | Original fields | Menu options now |
 |---|---:|---:|
 | Keep individually, including one clearer name | 15 | 15 |
-| Combine related information | 34 | 5 |
-| Show supporting material in run details and detailed exports | 40 | 0 |
-| **Total** | **89** | **20** |
+| Combine related information | 30 | 4 |
+| Show supporting material in run details and detailed exports | 41 | 0 |
+| Show a warning in the run only if needed | 3 | 0 |
+| **Total** | **89** | **19** |
 
 ## Choosing a view
 
 - **Compare runs** with the two column menus and **Export CSV**. Select Run accession if you plan to join files.
 - **Check a finding** by opening a run and expanding the section shown below. The record includes source links, intermediate checks and separate taxonomy ranks.
-- **Work with the original fields** using **Explanations → Export detailed CSV**. This exports the run accession and all 89 previous additional fields, under their original headings, for the current search and filters. The column checkboxes do not limit this file. Join files by `run_accession`. A full export is large, so try one study first.
+- **Export the supporting fields** using **Explanations → Export detailed CSV**. This exports the run accession and 86 additional fields, under their original headings, for the current search and filters. The column checkboxes do not limit this file. Join files by `run_accession`. A full export is large, so try one study first.
 
 ## Why these fields changed
 
@@ -25,7 +26,12 @@ The **Additional information** menu went from **89 fields to 20**. The browser s
 | Linked papers | Composition and library references, cross-checked against the existing citation index | Each citation appears once, in the same order as Authors. A link may apply to the study as a whole. Open the run to check which paper supports each claim. |
 | Other study IDs | BioProject, archive study and GEO series | Distinct additional accessions for the study. |
 | Other sample IDs | BioSample and archive sample | Distinct additional accessions for the sample. |
-| Read and depth checks | Read flags, depth source, unit and comparison | Warnings appear with the source and units. ENA read counts and SRA spots have different meanings. |
+
+### When a run shows a warning
+
+Open a run for any differences in reported base totals and unexplained differences between ENA reads and SRA spots. The browser accounts for the number of spots with mates, including partially paired runs. It also flags unusually long estimated reads or a description that mentions long reads for a short-read instrument. A missing count alone does not trigger a warning.
+
+The current snapshot has 818 runs with at least one warning. Three original fields now supply these notices. They no longer appear as columns, search fields or filters. The original data and historical comparisons remain available for the audit.
 
 In the default view, 94,312 runs had both paper URLs. Of 10,964 pairs with different URLs, 6,961 referred to the same citation and 4,003 referred to distinct citations. The new column retains all 111,094 original run–citation pairs and includes 4,766 additional links already present in the catalog’s PMID and DOI index. A total of 8,738 runs have more than one citation. We used identifiers because separate publications can have identical titles.
 
@@ -124,19 +130,19 @@ Each heading below also names the section to expand in a run. **Filled** counts 
 | 44 | Review notes | 13,403 | Details | Keeps exceptions and review comments with the record. |
 | 45 | Correction basis | 16,048 | Details | Explains supported corrections. Original values and reasons also remain available in the run view. |
 
-### Instrument and depth checks
+### Instrument and counts
 
 | # | Original field | Filled | Decision | Reason |
 |---:|---|---:|---|---|
 | 46 | Instrument family | 153,109 | Details | Each of 58 instrument labels maps to one of 36 families. Use the Instrument filter for families or the SeqOut model for detail. |
 | 47 | Instrument note | 1,182 | Details | Explains model exceptions for 1,182 runs. The table retains the model itself. |
-| 48 | Read check | 153,109 | Merge into Read and depth checks | Show read length warnings beside the depth check. An ordinary result needs no separate success flag. |
-| 49 | Read evidence | 153,109 | Details | Keeps the reason for a read warning with the underlying metadata. |
-| 50 | Depth source | 149,992 | Merge into Read and depth checks | The count unit already identifies ENA or SRA wherever the source is present. |
-| 51 | Depth unit | 149,992 | Merge into Read and depth checks | Keep the unit with the archive and count comparison so reads and spots remain distinguishable. |
+| 48 | Read check | 153,109 | Warning only | Show a warning in the run only if the estimated length or read description needs review. |
+| 49 | Read evidence | 153,109 | Warning only | Explain the issue next to the warning. Omit routine confirmations. |
+| 50 | Depth source | 149,992 | Details | Keep the archive name alongside the original measurements. |
+| 51 | Depth unit | 149,992 | Details | Identify whether the archive reports ENA reads or SRA spots. |
 | 52 | SRA spots | 149,915 | Keep | SRA spots can differ from read counts. They can also be available when the SeqOut count is missing. |
 | 53 | SRA spots with mates | 149,915 | Keep | Identifies how many spots have mates. Layout alone cannot give this number. |
-| 54 | Depth comparison | 153,109 | Merge into Read and depth checks | Keep disagreements about counts and bases next to the units being compared. |
+| 54 | Depth comparison | 153,109 | Warning only | Show any unexplained difference in the run with the archive counts and units. |
 | 55 | Date source | 153,109 | Details | Describes the origin of the release date. The date itself stays in SeqOut. |
 
 ### Taxonomy
