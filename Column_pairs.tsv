@@ -54,7 +54,7 @@
 1	SeqOut	53	Sample composition	GSA study neighbors	3015	0	0	154101
 1	SeqOut	54	Sample composition	SeqOut linked studies	61316	0	0	95800
 2	SeqOut	1	Species counted	Run accession	151636	0	0	5480
-2	SeqOut	2	Species counted	Scientific name	151636	133882	130629	5480
+2	SeqOut	2	Species counted	Scientific name	151636	133882	130301	5480
 2	SeqOut	3	Species counted	Layout	151636	0	0	5480
 2	SeqOut	4	Species counted	Library selection	151636	0	0	5480
 2	SeqOut	5	Species counted	Assay type	151636	0	0	5480
@@ -394,7 +394,7 @@
 7	SeqOut	54	Run cellular resolution	SeqOut linked studies	61316	0	0	95800
 7	Additional information	1	Run cellular resolution	Sample composition	157116	0	0	0
 7	Additional information	2	Run cellular resolution	Species counted	151636	0	0	5480
-7	Additional information	3	Run cellular resolution	Fungal sample source	157116	53279	51133	0
+7	Additional information	3	Run cellular resolution	Fungal sample source	157116	53279	51000	0
 7	Additional information	4	Run cellular resolution	Sample source evidence	157116	0	0	0
 7	Additional information	5	Run cellular resolution	Composition evidence	157116	0	0	0
 7	Additional information	6	Run cellular resolution	Species evidence	22598	0	0	134518
@@ -454,11 +454,11 @@
 8	SeqOut	54	Strandedness	SeqOut linked studies	61316	0	0	95800
 8	Additional information	1	Strandedness	Sample composition	157116	0	0	0
 8	Additional information	2	Strandedness	Species counted	151636	0	0	5480
-8	Additional information	3	Strandedness	Fungal sample source	157116	47891	45788	0
+8	Additional information	3	Strandedness	Fungal sample source	157116	47891	45661	0
 8	Additional information	4	Strandedness	Sample source evidence	157116	0	0	0
 8	Additional information	5	Strandedness	Composition evidence	157116	0	0	0
 8	Additional information	6	Strandedness	Species evidence	22598	0	0	134518
-8	Additional information	7	Strandedness	Run cellular resolution	157116	110452	107318	0
+8	Additional information	7	Strandedness	Run cellular resolution	157116	110452	107026	0
 9	SeqOut	1	Library selection explained	Run accession	157116	0	0	0
 9	SeqOut	2	Library selection explained	Scientific name	157116	0	0	0
 9	SeqOut	3	Library selection explained	Layout	157116	0	0	0
@@ -524,7 +524,7 @@
 10	SeqOut	1	RNA enrichment	Run accession	157116	0	0	0
 10	SeqOut	2	RNA enrichment	Scientific name	157116	0	0	0
 10	SeqOut	3	RNA enrichment	Layout	157116	0	0	0
-10	SeqOut	4	RNA enrichment	Library selection	157116	16183	15223	0
+10	SeqOut	4	RNA enrichment	Library selection	157116	16183	15208	0
 10	SeqOut	5	RNA enrichment	Assay type	157116	0	0	0
 10	SeqOut	6	RNA enrichment	Library source	157116	0	0	0
 10	SeqOut	7	RNA enrichment	Platform	157116	0	0	0
@@ -577,12 +577,12 @@
 10	SeqOut	54	RNA enrichment	SeqOut linked studies	61316	0	0	95800
 10	Additional information	1	RNA enrichment	Sample composition	157116	0	0	0
 10	Additional information	2	RNA enrichment	Species counted	151636	0	0	5480
-10	Additional information	3	RNA enrichment	Fungal sample source	157116	42842	41069	0
+10	Additional information	3	RNA enrichment	Fungal sample source	157116	42842	40959	0
 10	Additional information	4	RNA enrichment	Sample source evidence	157116	0	0	0
 10	Additional information	5	RNA enrichment	Composition evidence	157116	0	0	0
 10	Additional information	6	RNA enrichment	Species evidence	22598	0	0	134518
-10	Additional information	7	RNA enrichment	Run cellular resolution	157116	98120	95430	0
-10	Additional information	8	RNA enrichment	Strandedness	157116	87682	85221	0
+10	Additional information	7	RNA enrichment	Run cellular resolution	157116	98120	95213	0
+10	Additional information	8	RNA enrichment	Strandedness	157116	87682	85022	0
 10	Additional information	9	RNA enrichment	Library selection explained	157116	0	0	0
 11	SeqOut	1	Enrichment source	Run accession	157116	0	0	0
 11	SeqOut	2	Enrichment source	Scientific name	157116	0	0	0
@@ -704,19 +704,19 @@
 12	SeqOut	54	cDNA priming	SeqOut linked studies	61316	0	0	95800
 12	Additional information	1	cDNA priming	Sample composition	157116	0	0	0
 12	Additional information	2	cDNA priming	Species counted	151636	0	0	5480
-12	Additional information	3	cDNA priming	Fungal sample source	157116	50239	48117	0
+12	Additional information	3	cDNA priming	Fungal sample source	157116	50239	47996	0
 12	Additional information	4	cDNA priming	Sample source evidence	157116	0	0	0
 12	Additional information	5	cDNA priming	Composition evidence	157116	0	0	0
 12	Additional information	6	cDNA priming	Species evidence	22598	0	0	134518
-12	Additional information	7	cDNA priming	Run cellular resolution	157116	127301	123909	0
-12	Additional information	8	cDNA priming	Strandedness	157116	104592	101126	0
+12	Additional information	7	cDNA priming	Run cellular resolution	157116	127301	123624	0
+12	Additional information	8	cDNA priming	Strandedness	157116	104592	100860	0
 12	Additional information	9	cDNA priming	Library selection explained	157116	0	0	0
-12	Additional information	10	cDNA priming	RNA enrichment	157116	91345	88780	0
+12	Additional information	10	cDNA priming	RNA enrichment	157116	91345	88589	0
 12	Additional information	11	cDNA priming	Enrichment source	157116	0	0	0
 13	SeqOut	1	Amplification	Run accession	157116	0	0	0
 13	SeqOut	2	Amplification	Scientific name	157116	0	0	0
 13	SeqOut	3	Amplification	Layout	157116	0	0	0
-13	SeqOut	4	Amplification	Library selection	157116	27721	26964	0
+13	SeqOut	4	Amplification	Library selection	157116	27721	26947	0
 13	SeqOut	5	Amplification	Assay type	157116	0	0	0
 13	SeqOut	6	Amplification	Library source	157116	0	0	0
 13	SeqOut	7	Amplification	Platform	157116	0	0	0
@@ -769,16 +769,16 @@
 13	SeqOut	54	Amplification	SeqOut linked studies	61316	0	0	95800
 13	Additional information	1	Amplification	Sample composition	157116	0	0	0
 13	Additional information	2	Amplification	Species counted	151636	0	0	5480
-13	Additional information	3	Amplification	Fungal sample source	157116	35973	34487	0
+13	Additional information	3	Amplification	Fungal sample source	157116	35973	34368	0
 13	Additional information	4	Amplification	Sample source evidence	157116	0	0	0
 13	Additional information	5	Amplification	Composition evidence	157116	0	0	0
 13	Additional information	6	Amplification	Species evidence	22598	0	0	134518
-13	Additional information	7	Amplification	Run cellular resolution	157116	114043	111299	0
-13	Additional information	8	Amplification	Strandedness	157116	94776	91992	0
+13	Additional information	7	Amplification	Run cellular resolution	157116	114043	111011	0
+13	Additional information	8	Amplification	Strandedness	157116	94776	91723	0
 13	Additional information	9	Amplification	Library selection explained	157116	0	0	0
-13	Additional information	10	Amplification	RNA enrichment	157116	77168	75262	0
+13	Additional information	10	Amplification	RNA enrichment	157116	77168	75068	0
 13	Additional information	11	Amplification	Enrichment source	157116	0	0	0
-13	Additional information	12	Amplification	cDNA priming	157116	109752	106705	0
+13	Additional information	12	Amplification	cDNA priming	157116	109752	106373	0
 14	SeqOut	1	Run assay evidence	Run accession	157116	0	0	0
 14	SeqOut	2	Run assay evidence	Scientific name	157116	0	0	0
 14	SeqOut	3	Run assay evidence	Layout	157116	0	0	0
@@ -1056,7 +1056,7 @@
 18	SeqOut	1	Prep clues in archive	Run accession	157116	0	0	0
 18	SeqOut	2	Prep clues in archive	Scientific name	157116	0	0	0
 18	SeqOut	3	Prep clues in archive	Layout	157116	0	0	0
-18	SeqOut	4	Prep clues in archive	Library selection	157116	15595	14635	0
+18	SeqOut	4	Prep clues in archive	Library selection	157116	15595	14620	0
 18	SeqOut	5	Prep clues in archive	Assay type	157116	0	0	0
 18	SeqOut	6	Prep clues in archive	Library source	157116	0	0	0
 18	SeqOut	7	Prep clues in archive	Platform	157116	0	0	0
@@ -1109,17 +1109,17 @@
 18	SeqOut	54	Prep clues in archive	SeqOut linked studies	61316	0	0	95800
 18	Additional information	1	Prep clues in archive	Sample composition	157116	0	0	0
 18	Additional information	2	Prep clues in archive	Species counted	151636	0	0	5480
-18	Additional information	3	Prep clues in archive	Fungal sample source	157116	37841	36181	0
+18	Additional information	3	Prep clues in archive	Fungal sample source	157116	37841	36070	0
 18	Additional information	4	Prep clues in archive	Sample source evidence	157116	0	0	0
 18	Additional information	5	Prep clues in archive	Composition evidence	157116	0	0	0
 18	Additional information	6	Prep clues in archive	Species evidence	22598	0	0	134518
-18	Additional information	7	Prep clues in archive	Run cellular resolution	157116	87439	85104	0
-18	Additional information	8	Prep clues in archive	Strandedness	157116	84936	82680	0
+18	Additional information	7	Prep clues in archive	Run cellular resolution	157116	87439	84856	0
+18	Additional information	8	Prep clues in archive	Strandedness	157116	84936	82443	0
 18	Additional information	9	Prep clues in archive	Library selection explained	157116	0	0	0
-18	Additional information	10	Prep clues in archive	RNA enrichment	157116	115041	111571	0
+18	Additional information	10	Prep clues in archive	RNA enrichment	157116	115041	111289	0
 18	Additional information	11	Prep clues in archive	Enrichment source	157116	0	0	0
-18	Additional information	12	Prep clues in archive	cDNA priming	157116	85609	83363	0
-18	Additional information	13	Prep clues in archive	Amplification	157116	67269	65719	0
+18	Additional information	12	Prep clues in archive	cDNA priming	157116	85609	83140	0
+18	Additional information	13	Prep clues in archive	Amplification	157116	67269	65494	0
 18	Additional information	14	Prep clues in archive	Run assay evidence	157116	0	0	0
 18	Additional information	15	Prep clues in archive	Strandedness evidence	157116	0	0	0
 18	Additional information	16	Prep clues in archive	Enrichment evidence	157116	0	0	0
@@ -1428,7 +1428,7 @@
 23	SeqOut	8	Composition article accession	Instrument model	98114	0	0	59002
 23	SeqOut	9	Composition article accession	Read count	94010	0	0	56316
 23	SeqOut	10	Composition article accession	Base count	95882	0	0	58372
-23	SeqOut	11	Composition article accession	Study accession	98114	30857	29963	59002
+23	SeqOut	11	Composition article accession	Study accession	98114	30857	29940	59002
 23	SeqOut	12	Composition article accession	Sample accession	98114	28	28	59002
 23	SeqOut	13	Composition article accession	Experiment accession	98114	65	65	59002
 23	SeqOut	14	Composition article accession	Library name	67765	222	222	77504
@@ -1447,7 +1447,7 @@
 23	SeqOut	27	Composition article accession	Developmental stage	1359	0	0	97444
 23	SeqOut	28	Composition article accession	Run alias	67691	1	1	68409
 23	SeqOut	29	Composition article accession	Sample description	92719	14	14	56077
-23	SeqOut	30	Composition article accession	Canonical accession	97200	35945	35499	57699
+23	SeqOut	30	Composition article accession	Canonical accession	97200	35945	35296	57699
 23	SeqOut	31	Composition article accession	Study source	97200	0	0	57699
 23	SeqOut	32	Composition article accession	Study title	98044	0	0	58816
 23	SeqOut	33	Composition article accession	PMID	80512	0	0	27669
@@ -1627,22 +1627,22 @@
 25	SeqOut	54	Methods check	SeqOut linked studies	61316	0	0	95800
 25	Additional information	1	Methods check	Sample composition	157116	0	0	0
 25	Additional information	2	Methods check	Species counted	151636	0	0	5480
-25	Additional information	3	Methods check	Fungal sample source	157116	40344	38454	0
+25	Additional information	3	Methods check	Fungal sample source	157116	40344	38351	0
 25	Additional information	4	Methods check	Sample source evidence	157116	0	0	0
 25	Additional information	5	Methods check	Composition evidence	157116	0	0	0
 25	Additional information	6	Methods check	Species evidence	22598	0	0	134518
-25	Additional information	7	Methods check	Run cellular resolution	157116	89424	86462	0
-25	Additional information	8	Methods check	Strandedness	157116	75459	72796	0
+25	Additional information	7	Methods check	Run cellular resolution	157116	89424	86309	0
+25	Additional information	8	Methods check	Strandedness	157116	75459	72646	0
 25	Additional information	9	Methods check	Library selection explained	157116	0	0	0
-25	Additional information	10	Methods check	RNA enrichment	157116	68589	66257	0
+25	Additional information	10	Methods check	RNA enrichment	157116	68589	66154	0
 25	Additional information	11	Methods check	Enrichment source	157116	0	0	0
-25	Additional information	12	Methods check	cDNA priming	157116	85352	82539	0
-25	Additional information	13	Methods check	Amplification	157116	71837	69496	0
+25	Additional information	12	Methods check	cDNA priming	157116	85352	82329	0
+25	Additional information	13	Methods check	Amplification	157116	71837	69290	0
 25	Additional information	14	Methods check	Run assay evidence	157116	0	0	0
 25	Additional information	15	Methods check	Strandedness evidence	157116	0	0	0
 25	Additional information	16	Methods check	Enrichment evidence	157116	0	0	0
 25	Additional information	17	Methods check	Selection evidence	1764	0	0	155352
-25	Additional information	18	Methods check	Prep clues in archive	157116	60764	58782	0
+25	Additional information	18	Methods check	Prep clues in archive	157116	60764	58660	0
 25	Additional information	19	Methods check	Archive evidence	63344	0	0	93772
 25	Additional information	20	Methods check	Library protocol	77981	15	15	79135
 25	Additional information	21	Methods check	Authors	109097	0	0	48019
@@ -2129,7 +2129,7 @@
 31	Additional information	19	Library article	Archive evidence	40102	0	0	79173
 31	Additional information	20	Library article	Library protocol	50956	0	0	72102
 31	Additional information	21	Library article	Authors	96033	0	0	13064
-31	Additional information	22	Library article	Composition publication	96033	84872	83348	13064
+31	Additional information	22	Library article	Composition publication	96033	84872	83120	13064
 31	Additional information	23	Library article	Composition article accession	85966	0	0	22215
 31	Additional information	24	Library article	Article assessment	96033	0	0	61083
 31	Additional information	25	Library article	Methods check	96033	0	0	61083
@@ -2148,7 +2148,7 @@
 32	SeqOut	8	Library article accession	Instrument model	81758	0	0	75358
 32	SeqOut	9	Library article accession	Read count	78494	0	0	70992
 32	SeqOut	10	Library article accession	Base count	79646	0	0	74488
-32	SeqOut	11	Library article accession	Study accession	81758	35182	34197	75358
+32	SeqOut	11	Library article accession	Study accession	81758	35182	34173	75358
 32	SeqOut	12	Library article accession	Sample accession	81758	27	27	75358
 32	SeqOut	13	Library article accession	Experiment accession	81758	64	64	75358
 32	SeqOut	14	Library article accession	Library name	54628	0	0	87422
@@ -2167,7 +2167,7 @@
 32	SeqOut	27	Library article accession	Developmental stage	1101	0	0	81604
 32	SeqOut	28	Library article accession	Run alias	59014	1	1	69407
 32	SeqOut	29	Library article accession	Sample description	77616	14	14	69927
-32	SeqOut	30	Library article accession	Canonical accession	81006	42890	42347	73731
+32	SeqOut	30	Library article accession	Canonical accession	81006	42890	42111	73731
 32	SeqOut	31	Library article accession	Study source	81006	0	0	73731
 32	SeqOut	32	Library article accession	Study title	81704	0	0	75140
 32	SeqOut	33	Library article accession	PMID	75035	0	0	22267
@@ -2214,7 +2214,7 @@
 32	Additional information	20	Library article accession	Library protocol	39735	0	0	80269
 32	Additional information	21	Library article accession	Authors	81758	0	0	27339
 32	Additional information	22	Library article accession	Composition publication	81758	0	0	27339
-32	Additional information	23	Library article accession	Composition article accession	81700	65672	64343	16472
+32	Additional information	23	Library article accession	Composition article accession	81700	65672	64128	16472
 32	Additional information	24	Library article accession	Article assessment	81758	0	0	75358
 32	Additional information	25	Library article accession	Methods check	81758	0	0	75358
 32	Additional information	26	Library article accession	Methods comparison	74098	0	0	17211
@@ -2459,7 +2459,7 @@
 35	Additional information	7	Library study signal	Run cellular resolution	23344	0	0	133772
 35	Additional information	8	Library study signal	Strandedness	23344	0	0	133772
 35	Additional information	9	Library study signal	Library selection explained	23344	0	0	133772
-35	Additional information	10	Library study signal	RNA enrichment	23344	11909	11797	133772
+35	Additional information	10	Library study signal	RNA enrichment	23344	11909	11766	133772
 35	Additional information	11	Library study signal	Enrichment source	23344	0	0	133772
 35	Additional information	12	Library study signal	cDNA priming	23344	0	0	133772
 35	Additional information	13	Library study signal	Amplification	23344	0	0	133772
@@ -2467,7 +2467,7 @@
 35	Additional information	15	Library study signal	Strandedness evidence	23344	0	0	133772
 35	Additional information	16	Library study signal	Enrichment evidence	23344	0	0	133772
 35	Additional information	17	Library study signal	Selection evidence	173	0	0	24762
-35	Additional information	18	Library study signal	Prep clues in archive	23344	10971	10866	133772
+35	Additional information	18	Library study signal	Prep clues in archive	23344	10971	10846	133772
 35	Additional information	19	Library study signal	Archive evidence	14713	0	0	57262
 35	Additional information	20	Library study signal	Library protocol	12659	0	0	76007
 35	Additional information	21	Library study signal	Authors	23344	0	0	85753
@@ -2952,10 +2952,10 @@
 41	SeqOut	11	Sample strain	Study accession	100033	0	0	57083
 41	SeqOut	12	Sample strain	Sample accession	100033	0	0	57083
 41	SeqOut	13	Sample strain	Experiment accession	100033	0	0	57083
-41	SeqOut	14	Sample strain	Library name	77861	1176	1139	59231
+41	SeqOut	14	Sample strain	Library name	77861	1176	1137	59231
 41	SeqOut	15	Sample strain	Experiment title	100033	96	93	57083
 41	SeqOut	16	Sample strain	Sample title	96787	1203	1190	59422
-41	SeqOut	17	Sample strain	Sample alias	100033	4260	4146	57018
+41	SeqOut	17	Sample strain	Sample alias	100033	4260	4145	57018
 41	SeqOut	18	Sample strain	TaxID	100021	20	20	57095
 41	SeqOut	19	Sample strain	First public	100033	0	0	57083
 41	SeqOut	20	Sample strain	Last updated	91864	0	0	56863
@@ -3426,7 +3426,7 @@
 46	SeqOut	5	Instrument family	Assay type	157116	0	0	0
 46	SeqOut	6	Instrument family	Library source	157116	0	0	0
 46	SeqOut	7	Instrument family	Platform	157116	0	0	0
-46	SeqOut	8	Instrument family	Instrument model	157116	9330	9046	0
+46	SeqOut	8	Instrument family	Instrument model	157116	9330	9027	0
 46	SeqOut	9	Instrument family	Read count	146222	0	0	10894
 46	SeqOut	10	Instrument family	Base count	152022	0	0	5094
 46	SeqOut	11	Instrument family	Study accession	157116	0	0	0
@@ -4036,7 +4036,7 @@
 52	SeqOut	6	SRA spots	Library source	151942	0	0	5174
 52	SeqOut	7	SRA spots	Platform	151942	0	0	5174
 52	SeqOut	8	SRA spots	Instrument model	151942	0	0	5174
-52	SeqOut	9	SRA spots	Read count	146131	139378	137882	5902
+52	SeqOut	9	SRA spots	Read count	146131	139378	137606	5902
 52	SeqOut	10	SRA spots	Base count	151931	0	0	102
 52	SeqOut	11	SRA spots	Study accession	151942	0	0	5174
 52	SeqOut	12	SRA spots	Sample accession	151942	0	0	5174
@@ -4141,7 +4141,7 @@
 53	SeqOut	6	SRA spots with mates	Library source	151942	0	0	5174
 53	SeqOut	7	SRA spots with mates	Platform	151942	0	0	5174
 53	SeqOut	8	SRA spots with mates	Instrument model	151942	0	0	5174
-53	SeqOut	9	SRA spots with mates	Read count	146131	86429	85363	5902
+53	SeqOut	9	SRA spots with mates	Read count	146131	86429	85201	5902
 53	SeqOut	10	SRA spots with mates	Base count	151931	0	0	102
 53	SeqOut	11	SRA spots with mates	Study accession	151942	0	0	5174
 53	SeqOut	12	SRA spots with mates	Sample accession	151942	0	0	5174
@@ -4168,7 +4168,7 @@
 53	SeqOut	33	SRA spots with mates	PMID	88861	0	0	64799
 53	SeqOut	34	SRA spots with mates	DOI	88733	0	0	64927
 53	SeqOut	35	SRA spots with mates	Journal	86938	0	0	66171
-53	SeqOut	36	SRA spots with mates	Citation count	86874	2119	2107	66235
+53	SeqOut	36	SRA spots with mates	Citation count	86874	2119	2043	66235
 53	SeqOut	37	SRA spots with mates	First published	142878	0	0	12582
 53	SeqOut	38	SRA spots with mates	Study includes single cells	8976	0	0	143276
 53	SeqOut	39	SRA spots with mates	Study single-cell modality	4226	0	0	147716
@@ -4238,7 +4238,7 @@
 53	Additional information	49	SRA spots with mates	Read evidence	151942	0	0	5174
 53	Additional information	50	SRA spots with mates	Depth source	151931	0	0	102
 53	Additional information	51	SRA spots with mates	Depth unit	151931	0	0	102
-53	Additional information	52	SRA spots with mates	SRA spots	151942	97953	96426	0
+53	Additional information	52	SRA spots with mates	SRA spots	151942	97953	96261	0
 54	SeqOut	1	Depth comparison	Run accession	157116	0	0	0
 54	SeqOut	2	Depth comparison	Scientific name	157116	0	0	0
 54	SeqOut	3	Depth comparison	Layout	157116	0	0	0
@@ -4478,7 +4478,7 @@
 56	SeqOut	22	Kingdom	Country	72139	0	0	84977
 56	SeqOut	23	Kingdom	Host	20787	110	110	136329
 56	SeqOut	24	Kingdom	Tissue type	10353	54	54	146763
-56	SeqOut	25	Kingdom	Cell type	10533	62	62	146583
+56	SeqOut	25	Kingdom	Cell type	10533	62	56	146583
 56	SeqOut	26	Kingdom	Disease	0	0	0	157116
 56	SeqOut	27	Kingdom	Developmental stage	2048	0	0	155068
 56	SeqOut	28	Kingdom	Run alias	105677	0	0	51439
@@ -6195,7 +6195,7 @@
 70	Additional information	68	Species group	Subgenus	0	0	0	22648
 70	Additional information	69	Species group	Section	485	0	0	13371
 71	SeqOut	1	NCBI species	Run accession	155182	0	0	1934
-71	SeqOut	2	NCBI species	Scientific name	155182	140801	137374	1934
+71	SeqOut	2	NCBI species	Scientific name	155182	140801	137045	1934
 71	SeqOut	3	NCBI species	Layout	155182	0	0	1934
 71	SeqOut	4	NCBI species	Library selection	155182	0	0	1934
 71	SeqOut	5	NCBI species	Assay type	155182	0	0	1934
@@ -6249,7 +6249,7 @@
 71	SeqOut	53	NCBI species	GSA study neighbors	2979	0	0	152239
 71	SeqOut	54	NCBI species	SeqOut linked studies	61260	0	0	93978
 71	Additional information	1	NCBI species	Sample composition	155182	0	0	1934
-71	Additional information	2	NCBI species	Species counted	151320	147926	144125	4178
+71	Additional information	2	NCBI species	Species counted	151320	147926	143757	4178
 71	Additional information	3	NCBI species	Fungal sample source	155182	0	0	1934
 71	Additional information	4	NCBI species	Sample source evidence	155182	0	0	1934
 71	Additional information	5	NCBI species	Composition evidence	155182	0	0	1934
@@ -6697,7 +6697,7 @@
 74	Additional information	72	Form	Subspecies	0	0	0	183
 74	Additional information	73	Form	Variety	0	0	0	259
 75	SeqOut	1	Forma specialis	Run accession	2020	0	0	155096
-75	SeqOut	2	Forma specialis	Scientific name	2020	1955	1930	155096
+75	SeqOut	2	Forma specialis	Scientific name	2020	1955	1924	155096
 75	SeqOut	3	Forma specialis	Layout	2020	0	0	155096
 75	SeqOut	4	Forma specialis	Library selection	2020	0	0	155096
 75	SeqOut	5	Forma specialis	Assay type	2020	0	0	155096
@@ -6825,7 +6825,7 @@
 75	Additional information	73	Forma specialis	Variety	33	0	0	2110
 75	Additional information	74	Forma specialis	Form	0	0	0	2123
 76	SeqOut	1	NCBI strain	Run accession	10616	0	0	146500
-76	SeqOut	2	NCBI strain	Scientific name	10616	10537	10370	146500
+76	SeqOut	2	NCBI strain	Scientific name	10616	10537	10345	146500
 76	SeqOut	3	NCBI strain	Layout	10616	0	0	146500
 76	SeqOut	4	NCBI strain	Library selection	10616	0	0	146500
 76	SeqOut	5	NCBI strain	Assay type	10616	0	0	146500
@@ -7214,138 +7214,138 @@
 78	Additional information	75	Named clades	Forma specialis	2020	0	0	155096
 78	Additional information	76	Named clades	NCBI strain	10616	0	0	146500
 78	Additional information	77	Named clades	Isolate	1	0	0	157115
-79	SeqOut	1	Duplicate run IDs	Run accession	6969	0	0	150147
-79	SeqOut	2	Duplicate run IDs	Scientific name	6969	0	0	150147
-79	SeqOut	3	Duplicate run IDs	Layout	6969	0	0	150147
-79	SeqOut	4	Duplicate run IDs	Library selection	6969	0	0	150147
-79	SeqOut	5	Duplicate run IDs	Assay type	6969	0	0	150147
-79	SeqOut	6	Duplicate run IDs	Library source	6969	0	0	150147
-79	SeqOut	7	Duplicate run IDs	Platform	6969	0	0	150147
-79	SeqOut	8	Duplicate run IDs	Instrument model	6969	0	0	150147
-79	SeqOut	9	Duplicate run IDs	Read count	4008	0	0	145175
-79	SeqOut	10	Duplicate run IDs	Base count	4977	0	0	149037
-79	SeqOut	11	Duplicate run IDs	Study accession	6969	0	0	150147
-79	SeqOut	12	Duplicate run IDs	Sample accession	6969	0	0	150147
-79	SeqOut	13	Duplicate run IDs	Experiment accession	6969	0	0	150147
-79	SeqOut	14	Duplicate run IDs	Library name	4194	0	0	113501
-79	SeqOut	15	Duplicate run IDs	Experiment title	6969	0	0	150147
-79	SeqOut	16	Duplicate run IDs	Sample title	6855	0	0	146222
-79	SeqOut	17	Duplicate run IDs	Sample alias	6969	0	0	150082
-79	SeqOut	18	Duplicate run IDs	TaxID	6957	0	0	150159
-79	SeqOut	19	Duplicate run IDs	First public	6969	0	0	150147
-79	SeqOut	20	Duplicate run IDs	Last updated	3869	0	0	139789
-79	SeqOut	21	Duplicate run IDs	Center name	3297	0	0	103862
-79	SeqOut	22	Duplicate run IDs	Country	3911	0	0	71286
-79	SeqOut	23	Duplicate run IDs	Host	956	0	0	25844
-79	SeqOut	24	Duplicate run IDs	Tissue type	381	0	0	16560
-79	SeqOut	25	Duplicate run IDs	Cell type	249	0	0	17004
-79	SeqOut	26	Duplicate run IDs	Disease	0	0	0	6969
-79	SeqOut	27	Duplicate run IDs	Developmental stage	78	0	0	8861
-79	SeqOut	28	Duplicate run IDs	Run alias	3084	194	194	106478
-79	SeqOut	29	Duplicate run IDs	Sample description	5318	0	0	139734
-79	SeqOut	30	Duplicate run IDs	Canonical accession	5633	0	0	149688
-79	SeqOut	31	Duplicate run IDs	Study source	5633	0	0	149688
-79	SeqOut	32	Duplicate run IDs	Study title	6969	0	0	149821
-79	SeqOut	33	Duplicate run IDs	PMID	2279	0	0	92990
-79	SeqOut	34	Duplicate run IDs	DOI	2279	0	0	92862
-79	SeqOut	35	Duplicate run IDs	Journal	1741	0	0	91592
-79	SeqOut	36	Duplicate run IDs	Citation count	1741	0	0	91528
-79	SeqOut	37	Duplicate run IDs	First published	5485	0	0	142395
-79	SeqOut	38	Duplicate run IDs	Study includes single cells	1218	0	0	13819
-79	SeqOut	39	Duplicate run IDs	Study single-cell modality	14	0	0	11167
-79	SeqOut	40	Duplicate run IDs	Study aliases	5633	0	0	149688
-79	SeqOut	41	Duplicate run IDs	Organism counts	5633	0	0	149688
-79	SeqOut	42	Duplicate run IDs	Strategy counts	5633	0	0	149688
-79	SeqOut	43	Duplicate run IDs	Study description	5505	0	0	146179
-79	SeqOut	44	Duplicate run IDs	Country code	4958	0	0	141235
-79	SeqOut	45	Duplicate run IDs	SRA runs	4970	0	0	148511
-79	SeqOut	46	Duplicate run IDs	SRA experiments	4970	0	0	148511
-79	SeqOut	47	Duplicate run IDs	SRA samples	4970	0	0	148511
-79	SeqOut	48	Duplicate run IDs	DRA runs	1875	0	0	6569
-79	SeqOut	49	Duplicate run IDs	DRA experiments	1875	0	0	6569
-79	SeqOut	50	Duplicate run IDs	DRA samples	1875	0	0	6569
-79	SeqOut	51	Duplicate run IDs	GSA samples	1971	0	0	8089
-79	SeqOut	52	Duplicate run IDs	GSA studies	1971	0	0	8089
-79	SeqOut	53	Duplicate run IDs	GSA study neighbors	661	0	0	8662
-79	SeqOut	54	Duplicate run IDs	SeqOut linked studies	1609	0	0	65067
-79	Additional information	1	Duplicate run IDs	Sample composition	6969	0	0	150147
-79	Additional information	2	Duplicate run IDs	Species counted	6507	0	0	145591
-79	Additional information	3	Duplicate run IDs	Fungal sample source	6969	0	0	150147
-79	Additional information	4	Duplicate run IDs	Sample source evidence	6969	0	0	150147
-79	Additional information	5	Duplicate run IDs	Composition evidence	6969	0	0	150147
-79	Additional information	6	Duplicate run IDs	Species evidence	771	0	0	28025
-79	Additional information	7	Duplicate run IDs	Run cellular resolution	6969	0	0	150147
-79	Additional information	8	Duplicate run IDs	Strandedness	6969	0	0	150147
-79	Additional information	9	Duplicate run IDs	Library selection explained	6969	0	0	150147
-79	Additional information	10	Duplicate run IDs	RNA enrichment	6969	0	0	150147
-79	Additional information	11	Duplicate run IDs	Enrichment source	6969	0	0	150147
-79	Additional information	12	Duplicate run IDs	cDNA priming	6969	0	0	150147
-79	Additional information	13	Duplicate run IDs	Amplification	6969	0	0	150147
-79	Additional information	14	Duplicate run IDs	Run assay evidence	6969	0	0	150147
-79	Additional information	15	Duplicate run IDs	Strandedness evidence	6969	0	0	150147
-79	Additional information	16	Duplicate run IDs	Enrichment evidence	6969	0	0	150147
-79	Additional information	17	Duplicate run IDs	Selection evidence	0	0	0	8733
-79	Additional information	18	Duplicate run IDs	Prep clues in archive	6969	0	0	150147
-79	Additional information	19	Duplicate run IDs	Archive evidence	2859	0	0	64595
-79	Additional information	20	Duplicate run IDs	Library protocol	2133	0	0	80684
-79	Additional information	21	Duplicate run IDs	Authors	3405	0	0	109256
-79	Additional information	22	Duplicate run IDs	Composition publication	3405	0	0	109256
-79	Additional information	23	Duplicate run IDs	Composition article accession	3132	0	0	98819
-79	Additional information	24	Duplicate run IDs	Article assessment	6969	0	0	150147
-79	Additional information	25	Duplicate run IDs	Methods check	6969	0	0	150147
-79	Additional information	26	Duplicate run IDs	Methods comparison	2661	0	0	85296
-79	Additional information	27	Duplicate run IDs	Prior library review	6969	0	0	150147
-79	Additional information	28	Duplicate run IDs	Reviewed library prep	44	0	0	17306
-79	Additional information	29	Duplicate run IDs	Library paper notes	709	0	0	42000
-79	Additional information	30	Duplicate run IDs	Library paper section	615	0	0	39508
-79	Additional information	31	Duplicate run IDs	Library article	2507	0	0	97988
-79	Additional information	32	Duplicate run IDs	Library article accession	2233	0	0	84261
-79	Additional information	33	Duplicate run IDs	Library platform evidence	1789	0	0	63466
-79	Additional information	34	Duplicate run IDs	Paper vs. archive	406	0	0	26103
-79	Additional information	35	Duplicate run IDs	Library study signal	571	0	0	29171
-79	Additional information	36	Duplicate run IDs	Linked BioProject	3100	0	0	16674
-79	Additional information	37	Duplicate run IDs	Linked archive study	1162	0	0	61999
-79	Additional information	38	Duplicate run IDs	Linked BioSample	1124	0	0	15835
-79	Additional information	39	Duplicate run IDs	Linked archive sample	3874	0	0	140194
-79	Additional information	40	Duplicate run IDs	Linked GEO series	20	0	0	8149
-79	Additional information	41	Duplicate run IDs	Sample strain	3330	0	0	100342
-79	Additional information	42	Duplicate run IDs	Run archive	6969	0	0	150147
-79	Additional information	43	Duplicate run IDs	Metadata sources	6969	0	0	150147
-79	Additional information	44	Duplicate run IDs	Review notes	259	0	0	20062
-79	Additional information	45	Duplicate run IDs	Correction basis	2288	0	0	19998
-79	Additional information	46	Duplicate run IDs	Instrument family	6969	0	0	150147
-79	Additional information	47	Duplicate run IDs	Instrument note	770	0	0	7026
-79	Additional information	48	Duplicate run IDs	Read check	6969	0	0	150147
-79	Additional information	49	Duplicate run IDs	Read evidence	6969	0	0	150147
-79	Additional information	50	Duplicate run IDs	Depth source	4977	0	0	149037
-79	Additional information	51	Duplicate run IDs	Depth unit	4977	0	0	149037
-79	Additional information	52	Duplicate run IDs	SRA spots	4975	0	0	148961
-79	Additional information	53	Duplicate run IDs	SRA spots with mates	4975	0	0	148961
-79	Additional information	54	Duplicate run IDs	Depth comparison	6969	0	0	150147
-79	Additional information	55	Duplicate run IDs	Date source	6969	0	0	150147
-79	Additional information	56	Duplicate run IDs	Kingdom	6969	0	0	150147
-79	Additional information	57	Duplicate run IDs	Subkingdom	6844	0	0	146374
-79	Additional information	58	Duplicate run IDs	NCBI phylum	6957	0	0	149858
-79	Additional information	59	Duplicate run IDs	Subphylum	6947	0	0	148339
-79	Additional information	60	Duplicate run IDs	Class	6944	0	0	149329
-79	Additional information	61	Duplicate run IDs	Subclass	2765	0	0	51446
-79	Additional information	62	Duplicate run IDs	Order	6938	0	0	149093
-79	Additional information	63	Duplicate run IDs	Suborder	694	0	0	15842
-79	Additional information	64	Duplicate run IDs	Superfamily	0	0	0	7055
-79	Additional information	65	Duplicate run IDs	Family	6902	0	0	148065
-79	Additional information	66	Duplicate run IDs	Subfamily	3	0	0	7087
-79	Additional information	67	Duplicate run IDs	NCBI genus	6938	0	0	149452
-79	Additional information	68	Duplicate run IDs	Subgenus	456	0	0	16047
-79	Additional information	69	Duplicate run IDs	Section	82	0	0	8488
-79	Additional information	70	Duplicate run IDs	Species group	693	0	0	18241
-79	Additional information	71	Duplicate run IDs	NCBI species	6924	0	0	148303
-79	Additional information	72	Duplicate run IDs	Subspecies	0	0	0	7049
-79	Additional information	73	Duplicate run IDs	Variety	0	0	0	7125
-79	Additional information	74	Duplicate run IDs	Form	0	0	0	7072
-79	Additional information	75	Duplicate run IDs	Forma specialis	25	0	0	8939
-79	Additional information	76	Duplicate run IDs	NCBI strain	206	0	0	17173
-79	Additional information	77	Duplicate run IDs	Isolate	0	0	0	6970
-79	Additional information	78	Duplicate run IDs	Named clades	6969	0	0	150147
+79	SeqOut	1	Duplicate run IDs	Run accession	7675	0	0	149441
+79	SeqOut	2	Duplicate run IDs	Scientific name	7675	0	0	149441
+79	SeqOut	3	Duplicate run IDs	Layout	7675	0	0	149441
+79	SeqOut	4	Duplicate run IDs	Library selection	7675	0	0	149441
+79	SeqOut	5	Duplicate run IDs	Assay type	7675	0	0	149441
+79	SeqOut	6	Duplicate run IDs	Library source	7675	0	0	149441
+79	SeqOut	7	Duplicate run IDs	Platform	7675	0	0	149441
+79	SeqOut	8	Duplicate run IDs	Instrument model	7675	0	0	149441
+79	SeqOut	9	Duplicate run IDs	Read count	4621	0	0	144655
+79	SeqOut	10	Duplicate run IDs	Base count	5590	0	0	148517
+79	SeqOut	11	Duplicate run IDs	Study accession	7675	0	0	149441
+79	SeqOut	12	Duplicate run IDs	Sample accession	7675	0	0	149441
+79	SeqOut	13	Duplicate run IDs	Experiment accession	7675	0	0	149441
+79	SeqOut	14	Duplicate run IDs	Library name	4512	0	0	113571
+79	SeqOut	15	Duplicate run IDs	Experiment title	7675	0	0	149441
+79	SeqOut	16	Duplicate run IDs	Sample title	7561	0	0	145516
+79	SeqOut	17	Duplicate run IDs	Sample alias	7675	0	0	149376
+79	SeqOut	18	Duplicate run IDs	TaxID	7663	0	0	149453
+79	SeqOut	19	Duplicate run IDs	First public	7675	0	0	149441
+79	SeqOut	20	Duplicate run IDs	Last updated	4480	0	0	139273
+79	SeqOut	21	Duplicate run IDs	Center name	3687	0	0	103788
+79	SeqOut	22	Duplicate run IDs	Country	4174	0	0	71466
+79	SeqOut	23	Duplicate run IDs	Host	1050	0	0	26362
+79	SeqOut	24	Duplicate run IDs	Tissue type	447	0	0	17134
+79	SeqOut	25	Duplicate run IDs	Cell type	314	0	0	17580
+79	SeqOut	26	Duplicate run IDs	Disease	0	0	0	7675
+79	SeqOut	27	Duplicate run IDs	Developmental stage	79	0	0	9565
+79	SeqOut	28	Duplicate run IDs	Run alias	3672	194	194	106008
+79	SeqOut	29	Duplicate run IDs	Sample description	6024	0	0	139028
+79	SeqOut	30	Duplicate run IDs	Canonical accession	6338	0	0	148984
+79	SeqOut	31	Duplicate run IDs	Study source	6338	0	0	148984
+79	SeqOut	32	Duplicate run IDs	Study title	7675	0	0	149115
+79	SeqOut	33	Duplicate run IDs	PMID	2737	0	0	92780
+79	SeqOut	34	Duplicate run IDs	DOI	2737	0	0	92652
+79	SeqOut	35	Duplicate run IDs	Journal	2199	0	0	91382
+79	SeqOut	36	Duplicate run IDs	Citation count	2199	0	0	91318
+79	SeqOut	37	Duplicate run IDs	First published	6184	0	0	141703
+79	SeqOut	38	Duplicate run IDs	Study includes single cells	1237	0	0	14487
+79	SeqOut	39	Duplicate run IDs	Study single-cell modality	14	0	0	11873
+79	SeqOut	40	Duplicate run IDs	Study aliases	6338	0	0	148984
+79	SeqOut	41	Duplicate run IDs	Organism counts	6338	0	0	148984
+79	SeqOut	42	Duplicate run IDs	Strategy counts	6338	0	0	148984
+79	SeqOut	43	Duplicate run IDs	Study description	6202	0	0	145491
+79	SeqOut	44	Duplicate run IDs	Country code	5574	0	0	140709
+79	SeqOut	45	Duplicate run IDs	SRA runs	5583	0	0	147991
+79	SeqOut	46	Duplicate run IDs	SRA experiments	5583	0	0	147991
+79	SeqOut	47	Duplicate run IDs	SRA samples	5583	0	0	147991
+79	SeqOut	48	Duplicate run IDs	DRA runs	1875	0	0	7275
+79	SeqOut	49	Duplicate run IDs	DRA experiments	1875	0	0	7275
+79	SeqOut	50	Duplicate run IDs	DRA samples	1875	0	0	7275
+79	SeqOut	51	Duplicate run IDs	GSA samples	2064	0	0	8609
+79	SeqOut	52	Duplicate run IDs	GSA studies	2064	0	0	8609
+79	SeqOut	53	Duplicate run IDs	GSA study neighbors	734	0	0	9222
+79	SeqOut	54	Duplicate run IDs	SeqOut linked studies	2042	0	0	64907
+79	Additional information	1	Duplicate run IDs	Sample composition	7675	0	0	149441
+79	Additional information	2	Duplicate run IDs	Species counted	7211	0	0	144889
+79	Additional information	3	Duplicate run IDs	Fungal sample source	7675	0	0	149441
+79	Additional information	4	Duplicate run IDs	Sample source evidence	7675	0	0	149441
+79	Additional information	5	Duplicate run IDs	Composition evidence	7675	0	0	149441
+79	Additional information	6	Duplicate run IDs	Species evidence	809	0	0	28655
+79	Additional information	7	Duplicate run IDs	Run cellular resolution	7675	0	0	149441
+79	Additional information	8	Duplicate run IDs	Strandedness	7675	0	0	149441
+79	Additional information	9	Duplicate run IDs	Library selection explained	7675	0	0	149441
+79	Additional information	10	Duplicate run IDs	RNA enrichment	7675	0	0	149441
+79	Additional information	11	Duplicate run IDs	Enrichment source	7675	0	0	149441
+79	Additional information	12	Duplicate run IDs	cDNA priming	7675	0	0	149441
+79	Additional information	13	Duplicate run IDs	Amplification	7675	0	0	149441
+79	Additional information	14	Duplicate run IDs	Run assay evidence	7675	0	0	149441
+79	Additional information	15	Duplicate run IDs	Strandedness evidence	7675	0	0	149441
+79	Additional information	16	Duplicate run IDs	Enrichment evidence	7675	0	0	149441
+79	Additional information	17	Duplicate run IDs	Selection evidence	0	0	0	9439
+79	Additional information	18	Duplicate run IDs	Prep clues in archive	7675	0	0	149441
+79	Additional information	19	Duplicate run IDs	Archive evidence	3095	0	0	64829
+79	Additional information	20	Duplicate run IDs	Library protocol	2635	0	0	80386
+79	Additional information	21	Duplicate run IDs	Authors	3927	0	0	108918
+79	Additional information	22	Duplicate run IDs	Composition publication	3927	0	0	108918
+79	Additional information	23	Duplicate run IDs	Composition article accession	3619	0	0	98551
+79	Additional information	24	Duplicate run IDs	Article assessment	7675	0	0	149441
+79	Additional information	25	Duplicate run IDs	Methods check	7675	0	0	149441
+79	Additional information	26	Duplicate run IDs	Methods comparison	3062	0	0	85200
+79	Additional information	27	Duplicate run IDs	Prior library review	7675	0	0	149441
+79	Additional information	28	Duplicate run IDs	Reviewed library prep	44	0	0	18012
+79	Additional information	29	Duplicate run IDs	Library paper notes	875	0	0	42374
+79	Additional information	30	Duplicate run IDs	Library paper section	768	0	0	39908
+79	Additional information	31	Duplicate run IDs	Library article	3001	0	0	97706
+79	Additional information	32	Duplicate run IDs	Library article accession	2692	0	0	84049
+79	Additional information	33	Duplicate run IDs	Library platform evidence	2063	0	0	63624
+79	Additional information	34	Duplicate run IDs	Paper vs. archive	447	0	0	26727
+79	Additional information	35	Duplicate run IDs	Library study signal	724	0	0	29571
+79	Additional information	36	Duplicate run IDs	Linked BioProject	3195	0	0	17190
+79	Additional information	37	Duplicate run IDs	Linked archive study	1595	0	0	61839
+79	Additional information	38	Duplicate run IDs	Linked BioSample	1126	0	0	16537
+79	Additional information	39	Duplicate run IDs	Linked archive sample	4485	0	0	139678
+79	Additional information	40	Duplicate run IDs	Linked GEO series	20	0	0	8855
+79	Additional information	41	Duplicate run IDs	Sample strain	3802	0	0	100104
+79	Additional information	42	Duplicate run IDs	Run archive	7675	0	0	149441
+79	Additional information	43	Duplicate run IDs	Metadata sources	7675	0	0	149441
+79	Additional information	44	Duplicate run IDs	Review notes	266	0	0	20754
+79	Additional information	45	Duplicate run IDs	Correction basis	2302	0	0	20676
+79	Additional information	46	Duplicate run IDs	Instrument family	7675	0	0	149441
+79	Additional information	47	Duplicate run IDs	Instrument note	779	0	0	7714
+79	Additional information	48	Duplicate run IDs	Read check	7675	0	0	149441
+79	Additional information	49	Duplicate run IDs	Read evidence	7675	0	0	149441
+79	Additional information	50	Duplicate run IDs	Depth source	5590	0	0	148517
+79	Additional information	51	Duplicate run IDs	Depth unit	5590	0	0	148517
+79	Additional information	52	Duplicate run IDs	SRA spots	5588	0	0	148441
+79	Additional information	53	Duplicate run IDs	SRA spots with mates	5588	0	0	148441
+79	Additional information	54	Duplicate run IDs	Depth comparison	7675	0	0	149441
+79	Additional information	55	Duplicate run IDs	Date source	7675	0	0	149441
+79	Additional information	56	Duplicate run IDs	Kingdom	7675	0	0	149441
+79	Additional information	57	Duplicate run IDs	Subkingdom	7496	0	0	145776
+79	Additional information	58	Duplicate run IDs	NCBI phylum	7663	0	0	149152
+79	Additional information	59	Duplicate run IDs	Subphylum	7653	0	0	147633
+79	Additional information	60	Duplicate run IDs	Class	7650	0	0	148623
+79	Additional information	61	Duplicate run IDs	Subclass	2903	0	0	51876
+79	Additional information	62	Duplicate run IDs	Order	7644	0	0	148387
+79	Additional information	63	Duplicate run IDs	Suborder	700	0	0	16536
+79	Additional information	64	Duplicate run IDs	Superfamily	0	0	0	7761
+79	Additional information	65	Duplicate run IDs	Family	7608	0	0	147359
+79	Additional information	66	Duplicate run IDs	Subfamily	3	0	0	7793
+79	Additional information	67	Duplicate run IDs	NCBI genus	7644	0	0	148746
+79	Additional information	68	Duplicate run IDs	Subgenus	472	0	0	16721
+79	Additional information	69	Duplicate run IDs	Section	82	0	0	9194
+79	Additional information	70	Duplicate run IDs	Species group	985	0	0	18363
+79	Additional information	71	Duplicate run IDs	NCBI species	7630	0	0	147597
+79	Additional information	72	Duplicate run IDs	Subspecies	0	0	0	7755
+79	Additional information	73	Duplicate run IDs	Variety	0	0	0	7831
+79	Additional information	74	Duplicate run IDs	Form	0	0	0	7778
+79	Additional information	75	Duplicate run IDs	Forma specialis	37	0	0	9621
+79	Additional information	76	Duplicate run IDs	NCBI strain	248	0	0	17795
+79	Additional information	77	Duplicate run IDs	Isolate	0	0	0	7676
+79	Additional information	78	Duplicate run IDs	Named clades	7675	0	0	149441
 80	SeqOut	1	Duplicate status	Run accession	157116	0	0	0
 80	SeqOut	2	Duplicate status	Scientific name	157116	0	0	0
 80	SeqOut	3	Duplicate status	Layout	157116	0	0	0
@@ -7400,7 +7400,7 @@
 80	SeqOut	52	Duplicate status	GSA studies	5062	0	0	152054
 80	SeqOut	53	Duplicate status	GSA study neighbors	3015	0	0	154101
 80	SeqOut	54	Duplicate status	SeqOut linked studies	61316	0	0	95800
-80	Additional information	1	Duplicate status	Sample composition	157116	109	109	0
+80	Additional information	1	Duplicate status	Sample composition	157116	1	1	0
 80	Additional information	2	Duplicate status	Species counted	151636	0	0	5480
 80	Additional information	3	Duplicate status	Fungal sample source	157116	0	0	0
 80	Additional information	4	Duplicate status	Sample source evidence	157116	0	0	0
@@ -7478,276 +7478,276 @@
 80	Additional information	76	Duplicate status	NCBI strain	10616	0	0	146500
 80	Additional information	77	Duplicate status	Isolate	1	0	0	157115
 80	Additional information	78	Duplicate status	Named clades	157116	0	0	0
-80	Additional information	79	Duplicate status	Duplicate run IDs	6969	0	0	150147
-81	SeqOut	1	Representative	Run accession	6969	3373	3372	150147
-81	SeqOut	2	Representative	Scientific name	6969	0	0	150147
-81	SeqOut	3	Representative	Layout	6969	0	0	150147
-81	SeqOut	4	Representative	Library selection	6969	0	0	150147
-81	SeqOut	5	Representative	Assay type	6969	0	0	150147
-81	SeqOut	6	Representative	Library source	6969	0	0	150147
-81	SeqOut	7	Representative	Platform	6969	0	0	150147
-81	SeqOut	8	Representative	Instrument model	6969	0	0	150147
-81	SeqOut	9	Representative	Read count	4008	0	0	145175
-81	SeqOut	10	Representative	Base count	4977	0	0	149037
-81	SeqOut	11	Representative	Study accession	6969	0	0	150147
-81	SeqOut	12	Representative	Sample accession	6969	0	0	150147
-81	SeqOut	13	Representative	Experiment accession	6969	0	0	150147
-81	SeqOut	14	Representative	Library name	4194	0	0	113501
-81	SeqOut	15	Representative	Experiment title	6969	0	0	150147
-81	SeqOut	16	Representative	Sample title	6855	0	0	146222
-81	SeqOut	17	Representative	Sample alias	6969	0	0	150082
-81	SeqOut	18	Representative	TaxID	6957	0	0	150159
-81	SeqOut	19	Representative	First public	6969	0	0	150147
-81	SeqOut	20	Representative	Last updated	3869	0	0	139789
-81	SeqOut	21	Representative	Center name	3297	0	0	103862
-81	SeqOut	22	Representative	Country	3911	0	0	71286
-81	SeqOut	23	Representative	Host	956	0	0	25844
-81	SeqOut	24	Representative	Tissue type	381	0	0	16560
-81	SeqOut	25	Representative	Cell type	249	0	0	17004
-81	SeqOut	26	Representative	Disease	0	0	0	6969
-81	SeqOut	27	Representative	Developmental stage	78	0	0	8861
-81	SeqOut	28	Representative	Run alias	3084	580	580	106478
-81	SeqOut	29	Representative	Sample description	5318	0	0	139734
-81	SeqOut	30	Representative	Canonical accession	5633	0	0	149688
-81	SeqOut	31	Representative	Study source	5633	0	0	149688
-81	SeqOut	32	Representative	Study title	6969	0	0	149821
-81	SeqOut	33	Representative	PMID	2279	0	0	92990
-81	SeqOut	34	Representative	DOI	2279	0	0	92862
-81	SeqOut	35	Representative	Journal	1741	0	0	91592
-81	SeqOut	36	Representative	Citation count	1741	0	0	91528
-81	SeqOut	37	Representative	First published	5485	0	0	142395
-81	SeqOut	38	Representative	Study includes single cells	1218	0	0	13819
-81	SeqOut	39	Representative	Study single-cell modality	14	0	0	11167
-81	SeqOut	40	Representative	Study aliases	5633	0	0	149688
-81	SeqOut	41	Representative	Organism counts	5633	0	0	149688
-81	SeqOut	42	Representative	Strategy counts	5633	0	0	149688
-81	SeqOut	43	Representative	Study description	5505	0	0	146179
-81	SeqOut	44	Representative	Country code	4958	0	0	141235
-81	SeqOut	45	Representative	SRA runs	4970	0	0	148511
-81	SeqOut	46	Representative	SRA experiments	4970	0	0	148511
-81	SeqOut	47	Representative	SRA samples	4970	0	0	148511
-81	SeqOut	48	Representative	DRA runs	1875	0	0	6569
-81	SeqOut	49	Representative	DRA experiments	1875	0	0	6569
-81	SeqOut	50	Representative	DRA samples	1875	0	0	6569
-81	SeqOut	51	Representative	GSA samples	1971	0	0	8089
-81	SeqOut	52	Representative	GSA studies	1971	0	0	8089
-81	SeqOut	53	Representative	GSA study neighbors	661	0	0	8662
-81	SeqOut	54	Representative	SeqOut linked studies	1609	0	0	65067
-81	Additional information	1	Representative	Sample composition	6969	0	0	150147
-81	Additional information	2	Representative	Species counted	6507	0	0	145591
-81	Additional information	3	Representative	Fungal sample source	6969	0	0	150147
-81	Additional information	4	Representative	Sample source evidence	6969	0	0	150147
-81	Additional information	5	Representative	Composition evidence	6969	0	0	150147
-81	Additional information	6	Representative	Species evidence	771	0	0	28025
-81	Additional information	7	Representative	Run cellular resolution	6969	0	0	150147
-81	Additional information	8	Representative	Strandedness	6969	0	0	150147
-81	Additional information	9	Representative	Library selection explained	6969	0	0	150147
-81	Additional information	10	Representative	RNA enrichment	6969	0	0	150147
-81	Additional information	11	Representative	Enrichment source	6969	0	0	150147
-81	Additional information	12	Representative	cDNA priming	6969	0	0	150147
-81	Additional information	13	Representative	Amplification	6969	0	0	150147
-81	Additional information	14	Representative	Run assay evidence	6969	0	0	150147
-81	Additional information	15	Representative	Strandedness evidence	6969	0	0	150147
-81	Additional information	16	Representative	Enrichment evidence	6969	0	0	150147
-81	Additional information	17	Representative	Selection evidence	0	0	0	8733
-81	Additional information	18	Representative	Prep clues in archive	6969	0	0	150147
-81	Additional information	19	Representative	Archive evidence	2859	0	0	64595
-81	Additional information	20	Representative	Library protocol	2133	0	0	80684
-81	Additional information	21	Representative	Authors	3405	0	0	109256
-81	Additional information	22	Representative	Composition publication	3405	0	0	109256
-81	Additional information	23	Representative	Composition article accession	3132	0	0	98819
-81	Additional information	24	Representative	Article assessment	6969	0	0	150147
-81	Additional information	25	Representative	Methods check	6969	0	0	150147
-81	Additional information	26	Representative	Methods comparison	2661	0	0	85296
-81	Additional information	27	Representative	Prior library review	6969	0	0	150147
-81	Additional information	28	Representative	Reviewed library prep	44	0	0	17306
-81	Additional information	29	Representative	Library paper notes	709	0	0	42000
-81	Additional information	30	Representative	Library paper section	615	0	0	39508
-81	Additional information	31	Representative	Library article	2507	0	0	97988
-81	Additional information	32	Representative	Library article accession	2233	0	0	84261
-81	Additional information	33	Representative	Library platform evidence	1789	0	0	63466
-81	Additional information	34	Representative	Paper vs. archive	406	0	0	26103
-81	Additional information	35	Representative	Library study signal	571	0	0	29171
-81	Additional information	36	Representative	Linked BioProject	3100	0	0	16674
-81	Additional information	37	Representative	Linked archive study	1162	0	0	61999
-81	Additional information	38	Representative	Linked BioSample	1124	0	0	15835
-81	Additional information	39	Representative	Linked archive sample	3874	0	0	140194
-81	Additional information	40	Representative	Linked GEO series	20	0	0	8149
-81	Additional information	41	Representative	Sample strain	3330	0	0	100342
-81	Additional information	42	Representative	Run archive	6969	0	0	150147
-81	Additional information	43	Representative	Metadata sources	6969	0	0	150147
-81	Additional information	44	Representative	Review notes	259	0	0	20062
-81	Additional information	45	Representative	Correction basis	2288	0	0	19998
-81	Additional information	46	Representative	Instrument family	6969	0	0	150147
-81	Additional information	47	Representative	Instrument note	770	0	0	7026
-81	Additional information	48	Representative	Read check	6969	0	0	150147
-81	Additional information	49	Representative	Read evidence	6969	0	0	150147
-81	Additional information	50	Representative	Depth source	4977	0	0	149037
-81	Additional information	51	Representative	Depth unit	4977	0	0	149037
-81	Additional information	52	Representative	SRA spots	4975	0	0	148961
-81	Additional information	53	Representative	SRA spots with mates	4975	0	0	148961
-81	Additional information	54	Representative	Depth comparison	6969	0	0	150147
-81	Additional information	55	Representative	Date source	6969	0	0	150147
-81	Additional information	56	Representative	Kingdom	6969	0	0	150147
-81	Additional information	57	Representative	Subkingdom	6844	0	0	146374
-81	Additional information	58	Representative	NCBI phylum	6957	0	0	149858
-81	Additional information	59	Representative	Subphylum	6947	0	0	148339
-81	Additional information	60	Representative	Class	6944	0	0	149329
-81	Additional information	61	Representative	Subclass	2765	0	0	51446
-81	Additional information	62	Representative	Order	6938	0	0	149093
-81	Additional information	63	Representative	Suborder	694	0	0	15842
-81	Additional information	64	Representative	Superfamily	0	0	0	7055
-81	Additional information	65	Representative	Family	6902	0	0	148065
-81	Additional information	66	Representative	Subfamily	3	0	0	7087
-81	Additional information	67	Representative	NCBI genus	6938	0	0	149452
-81	Additional information	68	Representative	Subgenus	456	0	0	16047
-81	Additional information	69	Representative	Section	82	0	0	8488
-81	Additional information	70	Representative	Species group	693	0	0	18241
-81	Additional information	71	Representative	NCBI species	6924	0	0	148303
-81	Additional information	72	Representative	Subspecies	0	0	0	7049
-81	Additional information	73	Representative	Variety	0	0	0	7125
-81	Additional information	74	Representative	Form	0	0	0	7072
-81	Additional information	75	Representative	Forma specialis	25	0	0	8939
-81	Additional information	76	Representative	NCBI strain	206	0	0	17173
-81	Additional information	77	Representative	Isolate	0	0	0	6970
-81	Additional information	78	Representative	Named clades	6969	0	0	150147
-81	Additional information	79	Representative	Duplicate run IDs	6969	3186	0	0
-81	Additional information	80	Representative	Duplicate status	6969	0	0	150147
-82	SeqOut	1	Group size	Run accession	6969	0	0	150147
-82	SeqOut	2	Group size	Scientific name	6969	0	0	150147
-82	SeqOut	3	Group size	Layout	6969	0	0	150147
-82	SeqOut	4	Group size	Library selection	6969	0	0	150147
-82	SeqOut	5	Group size	Assay type	6969	0	0	150147
-82	SeqOut	6	Group size	Library source	6969	0	0	150147
-82	SeqOut	7	Group size	Platform	6969	0	0	150147
-82	SeqOut	8	Group size	Instrument model	6969	0	0	150147
-82	SeqOut	9	Group size	Read count	4008	0	0	145175
-82	SeqOut	10	Group size	Base count	4977	0	0	149037
-82	SeqOut	11	Group size	Study accession	6969	0	0	150147
-82	SeqOut	12	Group size	Sample accession	6969	0	0	150147
-82	SeqOut	13	Group size	Experiment accession	6969	0	0	150147
-82	SeqOut	14	Group size	Library name	4194	2	1	113501
-82	SeqOut	15	Group size	Experiment title	6969	0	0	150147
-82	SeqOut	16	Group size	Sample title	6855	0	0	146222
-82	SeqOut	17	Group size	Sample alias	6969	0	0	150082
-82	SeqOut	18	Group size	TaxID	6957	0	0	150159
-82	SeqOut	19	Group size	First public	6969	0	0	150147
-82	SeqOut	20	Group size	Last updated	3869	0	0	139789
-82	SeqOut	21	Group size	Center name	3297	0	0	103862
-82	SeqOut	22	Group size	Country	3911	0	0	71286
-82	SeqOut	23	Group size	Host	956	0	0	25844
-82	SeqOut	24	Group size	Tissue type	381	0	0	16560
-82	SeqOut	25	Group size	Cell type	249	0	0	17004
-82	SeqOut	26	Group size	Disease	0	0	0	6969
-82	SeqOut	27	Group size	Developmental stage	78	0	0	8861
-82	SeqOut	28	Group size	Run alias	3084	0	0	106478
-82	SeqOut	29	Group size	Sample description	5318	0	0	139734
-82	SeqOut	30	Group size	Canonical accession	5633	0	0	149688
-82	SeqOut	31	Group size	Study source	5633	0	0	149688
-82	SeqOut	32	Group size	Study title	6969	0	0	149821
-82	SeqOut	33	Group size	PMID	2279	0	0	92990
-82	SeqOut	34	Group size	DOI	2279	0	0	92862
-82	SeqOut	35	Group size	Journal	1741	0	0	91592
-82	SeqOut	36	Group size	Citation count	1741	79	44	91528
-82	SeqOut	37	Group size	First published	5485	0	0	142395
-82	SeqOut	38	Group size	Study includes single cells	1218	0	0	13819
-82	SeqOut	39	Group size	Study single-cell modality	14	0	0	11167
-82	SeqOut	40	Group size	Study aliases	5633	0	0	149688
-82	SeqOut	41	Group size	Organism counts	5633	0	0	149688
-82	SeqOut	42	Group size	Strategy counts	5633	0	0	149688
-82	SeqOut	43	Group size	Study description	5505	0	0	146179
-82	SeqOut	44	Group size	Country code	4958	0	0	141235
-82	SeqOut	45	Group size	SRA runs	4970	0	0	148511
-82	SeqOut	46	Group size	SRA experiments	4970	0	0	148511
-82	SeqOut	47	Group size	SRA samples	4970	0	0	148511
-82	SeqOut	48	Group size	DRA runs	1875	0	0	6569
-82	SeqOut	49	Group size	DRA experiments	1875	0	0	6569
-82	SeqOut	50	Group size	DRA samples	1875	0	0	6569
-82	SeqOut	51	Group size	GSA samples	1971	0	0	8089
-82	SeqOut	52	Group size	GSA studies	1971	0	0	8089
-82	SeqOut	53	Group size	GSA study neighbors	661	0	0	8662
-82	SeqOut	54	Group size	SeqOut linked studies	1609	0	0	65067
-82	Additional information	1	Group size	Sample composition	6969	0	0	150147
-82	Additional information	2	Group size	Species counted	6507	0	0	145591
-82	Additional information	3	Group size	Fungal sample source	6969	0	0	150147
-82	Additional information	4	Group size	Sample source evidence	6969	0	0	150147
-82	Additional information	5	Group size	Composition evidence	6969	0	0	150147
-82	Additional information	6	Group size	Species evidence	771	0	0	28025
-82	Additional information	7	Group size	Run cellular resolution	6969	0	0	150147
-82	Additional information	8	Group size	Strandedness	6969	0	0	150147
-82	Additional information	9	Group size	Library selection explained	6969	0	0	150147
-82	Additional information	10	Group size	RNA enrichment	6969	0	0	150147
-82	Additional information	11	Group size	Enrichment source	6969	0	0	150147
-82	Additional information	12	Group size	cDNA priming	6969	0	0	150147
-82	Additional information	13	Group size	Amplification	6969	0	0	150147
-82	Additional information	14	Group size	Run assay evidence	6969	0	0	150147
-82	Additional information	15	Group size	Strandedness evidence	6969	0	0	150147
-82	Additional information	16	Group size	Enrichment evidence	6969	0	0	150147
-82	Additional information	17	Group size	Selection evidence	0	0	0	8733
-82	Additional information	18	Group size	Prep clues in archive	6969	0	0	150147
-82	Additional information	19	Group size	Archive evidence	2859	0	0	64595
-82	Additional information	20	Group size	Library protocol	2133	0	0	80684
-82	Additional information	21	Group size	Authors	3405	0	0	109256
-82	Additional information	22	Group size	Composition publication	3405	0	0	109256
-82	Additional information	23	Group size	Composition article accession	3132	0	0	98819
-82	Additional information	24	Group size	Article assessment	6969	0	0	150147
-82	Additional information	25	Group size	Methods check	6969	0	0	150147
-82	Additional information	26	Group size	Methods comparison	2661	0	0	85296
-82	Additional information	27	Group size	Prior library review	6969	0	0	150147
-82	Additional information	28	Group size	Reviewed library prep	44	0	0	17306
-82	Additional information	29	Group size	Library paper notes	709	0	0	42000
-82	Additional information	30	Group size	Library paper section	615	0	0	39508
-82	Additional information	31	Group size	Library article	2507	0	0	97988
-82	Additional information	32	Group size	Library article accession	2233	0	0	84261
-82	Additional information	33	Group size	Library platform evidence	1789	0	0	63466
-82	Additional information	34	Group size	Paper vs. archive	406	0	0	26103
-82	Additional information	35	Group size	Library study signal	571	0	0	29171
-82	Additional information	36	Group size	Linked BioProject	3100	0	0	16674
-82	Additional information	37	Group size	Linked archive study	1162	0	0	61999
-82	Additional information	38	Group size	Linked BioSample	1124	0	0	15835
-82	Additional information	39	Group size	Linked archive sample	3874	0	0	140194
-82	Additional information	40	Group size	Linked GEO series	20	0	0	8149
-82	Additional information	41	Group size	Sample strain	3330	0	0	100342
-82	Additional information	42	Group size	Run archive	6969	0	0	150147
-82	Additional information	43	Group size	Metadata sources	6969	0	0	150147
-82	Additional information	44	Group size	Review notes	259	0	0	20062
-82	Additional information	45	Group size	Correction basis	2288	0	0	19998
-82	Additional information	46	Group size	Instrument family	6969	0	0	150147
-82	Additional information	47	Group size	Instrument note	770	0	0	7026
-82	Additional information	48	Group size	Read check	6969	0	0	150147
-82	Additional information	49	Group size	Read evidence	6969	0	0	150147
-82	Additional information	50	Group size	Depth source	4977	0	0	149037
-82	Additional information	51	Group size	Depth unit	4977	0	0	149037
-82	Additional information	52	Group size	SRA spots	4975	0	0	148961
-82	Additional information	53	Group size	SRA spots with mates	4975	0	0	148961
-82	Additional information	54	Group size	Depth comparison	6969	0	0	150147
-82	Additional information	55	Group size	Date source	6969	0	0	150147
-82	Additional information	56	Group size	Kingdom	6969	0	0	150147
-82	Additional information	57	Group size	Subkingdom	6844	0	0	146374
-82	Additional information	58	Group size	NCBI phylum	6957	0	0	149858
-82	Additional information	59	Group size	Subphylum	6947	0	0	148339
-82	Additional information	60	Group size	Class	6944	0	0	149329
-82	Additional information	61	Group size	Subclass	2765	0	0	51446
-82	Additional information	62	Group size	Order	6938	0	0	149093
-82	Additional information	63	Group size	Suborder	694	0	0	15842
-82	Additional information	64	Group size	Superfamily	0	0	0	7055
-82	Additional information	65	Group size	Family	6902	0	0	148065
-82	Additional information	66	Group size	Subfamily	3	0	0	7087
-82	Additional information	67	Group size	NCBI genus	6938	0	0	149452
-82	Additional information	68	Group size	Subgenus	456	0	0	16047
-82	Additional information	69	Group size	Section	82	0	0	8488
-82	Additional information	70	Group size	Species group	693	0	0	18241
-82	Additional information	71	Group size	NCBI species	6924	0	0	148303
-82	Additional information	72	Group size	Subspecies	0	0	0	7049
-82	Additional information	73	Group size	Variety	0	0	0	7125
-82	Additional information	74	Group size	Form	0	0	0	7072
-82	Additional information	75	Group size	Forma specialis	25	0	0	8939
-82	Additional information	76	Group size	NCBI strain	206	0	0	17173
-82	Additional information	77	Group size	Isolate	0	0	0	6970
-82	Additional information	78	Group size	Named clades	6969	0	0	150147
-82	Additional information	79	Group size	Duplicate run IDs	6969	0	0	0
-82	Additional information	80	Group size	Duplicate status	6969	0	0	150147
-82	Additional information	81	Group size	Representative	6969	0	0	0
+80	Additional information	79	Duplicate status	Duplicate run IDs	7675	0	0	149441
+81	SeqOut	1	Representative	Run accession	7675	3710	3709	149441
+81	SeqOut	2	Representative	Scientific name	7675	0	0	149441
+81	SeqOut	3	Representative	Layout	7675	0	0	149441
+81	SeqOut	4	Representative	Library selection	7675	0	0	149441
+81	SeqOut	5	Representative	Assay type	7675	0	0	149441
+81	SeqOut	6	Representative	Library source	7675	0	0	149441
+81	SeqOut	7	Representative	Platform	7675	0	0	149441
+81	SeqOut	8	Representative	Instrument model	7675	0	0	149441
+81	SeqOut	9	Representative	Read count	4621	0	0	144655
+81	SeqOut	10	Representative	Base count	5590	0	0	148517
+81	SeqOut	11	Representative	Study accession	7675	0	0	149441
+81	SeqOut	12	Representative	Sample accession	7675	0	0	149441
+81	SeqOut	13	Representative	Experiment accession	7675	0	0	149441
+81	SeqOut	14	Representative	Library name	4512	0	0	113571
+81	SeqOut	15	Representative	Experiment title	7675	0	0	149441
+81	SeqOut	16	Representative	Sample title	7561	0	0	145516
+81	SeqOut	17	Representative	Sample alias	7675	0	0	149376
+81	SeqOut	18	Representative	TaxID	7663	0	0	149453
+81	SeqOut	19	Representative	First public	7675	0	0	149441
+81	SeqOut	20	Representative	Last updated	4480	0	0	139273
+81	SeqOut	21	Representative	Center name	3687	0	0	103788
+81	SeqOut	22	Representative	Country	4174	0	0	71466
+81	SeqOut	23	Representative	Host	1050	0	0	26362
+81	SeqOut	24	Representative	Tissue type	447	0	0	17134
+81	SeqOut	25	Representative	Cell type	314	0	0	17580
+81	SeqOut	26	Representative	Disease	0	0	0	7675
+81	SeqOut	27	Representative	Developmental stage	79	0	0	9565
+81	SeqOut	28	Representative	Run alias	3672	580	580	106008
+81	SeqOut	29	Representative	Sample description	6024	0	0	139028
+81	SeqOut	30	Representative	Canonical accession	6338	0	0	148984
+81	SeqOut	31	Representative	Study source	6338	0	0	148984
+81	SeqOut	32	Representative	Study title	7675	0	0	149115
+81	SeqOut	33	Representative	PMID	2737	0	0	92780
+81	SeqOut	34	Representative	DOI	2737	0	0	92652
+81	SeqOut	35	Representative	Journal	2199	0	0	91382
+81	SeqOut	36	Representative	Citation count	2199	0	0	91318
+81	SeqOut	37	Representative	First published	6184	0	0	141703
+81	SeqOut	38	Representative	Study includes single cells	1237	0	0	14487
+81	SeqOut	39	Representative	Study single-cell modality	14	0	0	11873
+81	SeqOut	40	Representative	Study aliases	6338	0	0	148984
+81	SeqOut	41	Representative	Organism counts	6338	0	0	148984
+81	SeqOut	42	Representative	Strategy counts	6338	0	0	148984
+81	SeqOut	43	Representative	Study description	6202	0	0	145491
+81	SeqOut	44	Representative	Country code	5574	0	0	140709
+81	SeqOut	45	Representative	SRA runs	5583	0	0	147991
+81	SeqOut	46	Representative	SRA experiments	5583	0	0	147991
+81	SeqOut	47	Representative	SRA samples	5583	0	0	147991
+81	SeqOut	48	Representative	DRA runs	1875	0	0	7275
+81	SeqOut	49	Representative	DRA experiments	1875	0	0	7275
+81	SeqOut	50	Representative	DRA samples	1875	0	0	7275
+81	SeqOut	51	Representative	GSA samples	2064	0	0	8609
+81	SeqOut	52	Representative	GSA studies	2064	0	0	8609
+81	SeqOut	53	Representative	GSA study neighbors	734	0	0	9222
+81	SeqOut	54	Representative	SeqOut linked studies	2042	0	0	64907
+81	Additional information	1	Representative	Sample composition	7675	0	0	149441
+81	Additional information	2	Representative	Species counted	7211	0	0	144889
+81	Additional information	3	Representative	Fungal sample source	7675	0	0	149441
+81	Additional information	4	Representative	Sample source evidence	7675	0	0	149441
+81	Additional information	5	Representative	Composition evidence	7675	0	0	149441
+81	Additional information	6	Representative	Species evidence	809	0	0	28655
+81	Additional information	7	Representative	Run cellular resolution	7675	0	0	149441
+81	Additional information	8	Representative	Strandedness	7675	0	0	149441
+81	Additional information	9	Representative	Library selection explained	7675	0	0	149441
+81	Additional information	10	Representative	RNA enrichment	7675	0	0	149441
+81	Additional information	11	Representative	Enrichment source	7675	0	0	149441
+81	Additional information	12	Representative	cDNA priming	7675	0	0	149441
+81	Additional information	13	Representative	Amplification	7675	0	0	149441
+81	Additional information	14	Representative	Run assay evidence	7675	0	0	149441
+81	Additional information	15	Representative	Strandedness evidence	7675	0	0	149441
+81	Additional information	16	Representative	Enrichment evidence	7675	0	0	149441
+81	Additional information	17	Representative	Selection evidence	0	0	0	9439
+81	Additional information	18	Representative	Prep clues in archive	7675	0	0	149441
+81	Additional information	19	Representative	Archive evidence	3095	0	0	64829
+81	Additional information	20	Representative	Library protocol	2635	0	0	80386
+81	Additional information	21	Representative	Authors	3927	0	0	108918
+81	Additional information	22	Representative	Composition publication	3927	0	0	108918
+81	Additional information	23	Representative	Composition article accession	3619	5	5	98551
+81	Additional information	24	Representative	Article assessment	7675	0	0	149441
+81	Additional information	25	Representative	Methods check	7675	0	0	149441
+81	Additional information	26	Representative	Methods comparison	3062	0	0	85200
+81	Additional information	27	Representative	Prior library review	7675	0	0	149441
+81	Additional information	28	Representative	Reviewed library prep	44	0	0	18012
+81	Additional information	29	Representative	Library paper notes	875	0	0	42374
+81	Additional information	30	Representative	Library paper section	768	0	0	39908
+81	Additional information	31	Representative	Library article	3001	0	0	97706
+81	Additional information	32	Representative	Library article accession	2692	1	1	84049
+81	Additional information	33	Representative	Library platform evidence	2063	0	0	63624
+81	Additional information	34	Representative	Paper vs. archive	447	0	0	26727
+81	Additional information	35	Representative	Library study signal	724	0	0	29571
+81	Additional information	36	Representative	Linked BioProject	3195	0	0	17190
+81	Additional information	37	Representative	Linked archive study	1595	0	0	61839
+81	Additional information	38	Representative	Linked BioSample	1126	0	0	16537
+81	Additional information	39	Representative	Linked archive sample	4485	0	0	139678
+81	Additional information	40	Representative	Linked GEO series	20	0	0	8855
+81	Additional information	41	Representative	Sample strain	3802	0	0	100104
+81	Additional information	42	Representative	Run archive	7675	0	0	149441
+81	Additional information	43	Representative	Metadata sources	7675	0	0	149441
+81	Additional information	44	Representative	Review notes	266	0	0	20754
+81	Additional information	45	Representative	Correction basis	2302	0	0	20676
+81	Additional information	46	Representative	Instrument family	7675	0	0	149441
+81	Additional information	47	Representative	Instrument note	779	0	0	7714
+81	Additional information	48	Representative	Read check	7675	0	0	149441
+81	Additional information	49	Representative	Read evidence	7675	0	0	149441
+81	Additional information	50	Representative	Depth source	5590	0	0	148517
+81	Additional information	51	Representative	Depth unit	5590	0	0	148517
+81	Additional information	52	Representative	SRA spots	5588	0	0	148441
+81	Additional information	53	Representative	SRA spots with mates	5588	0	0	148441
+81	Additional information	54	Representative	Depth comparison	7675	0	0	149441
+81	Additional information	55	Representative	Date source	7675	0	0	149441
+81	Additional information	56	Representative	Kingdom	7675	0	0	149441
+81	Additional information	57	Representative	Subkingdom	7496	0	0	145776
+81	Additional information	58	Representative	NCBI phylum	7663	0	0	149152
+81	Additional information	59	Representative	Subphylum	7653	0	0	147633
+81	Additional information	60	Representative	Class	7650	0	0	148623
+81	Additional information	61	Representative	Subclass	2903	0	0	51876
+81	Additional information	62	Representative	Order	7644	0	0	148387
+81	Additional information	63	Representative	Suborder	700	0	0	16536
+81	Additional information	64	Representative	Superfamily	0	0	0	7761
+81	Additional information	65	Representative	Family	7608	0	0	147359
+81	Additional information	66	Representative	Subfamily	3	0	0	7793
+81	Additional information	67	Representative	NCBI genus	7644	0	0	148746
+81	Additional information	68	Representative	Subgenus	472	0	0	16721
+81	Additional information	69	Representative	Section	82	0	0	9194
+81	Additional information	70	Representative	Species group	985	0	0	18363
+81	Additional information	71	Representative	NCBI species	7630	0	0	147597
+81	Additional information	72	Representative	Subspecies	0	0	0	7755
+81	Additional information	73	Representative	Variety	0	0	0	7831
+81	Additional information	74	Representative	Form	0	0	0	7778
+81	Additional information	75	Representative	Forma specialis	37	0	0	9621
+81	Additional information	76	Representative	NCBI strain	248	0	0	17795
+81	Additional information	77	Representative	Isolate	0	0	0	7676
+81	Additional information	78	Representative	Named clades	7675	0	0	149441
+81	Additional information	79	Representative	Duplicate run IDs	7675	3497	0	0
+81	Additional information	80	Representative	Duplicate status	7675	0	0	149441
+82	SeqOut	1	Group size	Run accession	7675	0	0	149441
+82	SeqOut	2	Group size	Scientific name	7675	0	0	149441
+82	SeqOut	3	Group size	Layout	7675	0	0	149441
+82	SeqOut	4	Group size	Library selection	7675	0	0	149441
+82	SeqOut	5	Group size	Assay type	7675	0	0	149441
+82	SeqOut	6	Group size	Library source	7675	0	0	149441
+82	SeqOut	7	Group size	Platform	7675	0	0	149441
+82	SeqOut	8	Group size	Instrument model	7675	0	0	149441
+82	SeqOut	9	Group size	Read count	4621	0	0	144655
+82	SeqOut	10	Group size	Base count	5590	0	0	148517
+82	SeqOut	11	Group size	Study accession	7675	0	0	149441
+82	SeqOut	12	Group size	Sample accession	7675	0	0	149441
+82	SeqOut	13	Group size	Experiment accession	7675	0	0	149441
+82	SeqOut	14	Group size	Library name	4512	2	1	113571
+82	SeqOut	15	Group size	Experiment title	7675	0	0	149441
+82	SeqOut	16	Group size	Sample title	7561	0	0	145516
+82	SeqOut	17	Group size	Sample alias	7675	0	0	149376
+82	SeqOut	18	Group size	TaxID	7663	0	0	149453
+82	SeqOut	19	Group size	First public	7675	0	0	149441
+82	SeqOut	20	Group size	Last updated	4480	0	0	139273
+82	SeqOut	21	Group size	Center name	3687	0	0	103788
+82	SeqOut	22	Group size	Country	4174	0	0	71466
+82	SeqOut	23	Group size	Host	1050	0	0	26362
+82	SeqOut	24	Group size	Tissue type	447	0	0	17134
+82	SeqOut	25	Group size	Cell type	314	0	0	17580
+82	SeqOut	26	Group size	Disease	0	0	0	7675
+82	SeqOut	27	Group size	Developmental stage	79	0	0	9565
+82	SeqOut	28	Group size	Run alias	3672	0	0	106008
+82	SeqOut	29	Group size	Sample description	6024	0	0	139028
+82	SeqOut	30	Group size	Canonical accession	6338	0	0	148984
+82	SeqOut	31	Group size	Study source	6338	0	0	148984
+82	SeqOut	32	Group size	Study title	7675	0	0	149115
+82	SeqOut	33	Group size	PMID	2737	0	0	92780
+82	SeqOut	34	Group size	DOI	2737	0	0	92652
+82	SeqOut	35	Group size	Journal	2199	0	0	91382
+82	SeqOut	36	Group size	Citation count	2199	80	44	91318
+82	SeqOut	37	Group size	First published	6184	0	0	141703
+82	SeqOut	38	Group size	Study includes single cells	1237	0	0	14487
+82	SeqOut	39	Group size	Study single-cell modality	14	0	0	11873
+82	SeqOut	40	Group size	Study aliases	6338	0	0	148984
+82	SeqOut	41	Group size	Organism counts	6338	0	0	148984
+82	SeqOut	42	Group size	Strategy counts	6338	0	0	148984
+82	SeqOut	43	Group size	Study description	6202	0	0	145491
+82	SeqOut	44	Group size	Country code	5574	0	0	140709
+82	SeqOut	45	Group size	SRA runs	5583	0	0	147991
+82	SeqOut	46	Group size	SRA experiments	5583	0	0	147991
+82	SeqOut	47	Group size	SRA samples	5583	0	0	147991
+82	SeqOut	48	Group size	DRA runs	1875	0	0	7275
+82	SeqOut	49	Group size	DRA experiments	1875	0	0	7275
+82	SeqOut	50	Group size	DRA samples	1875	0	0	7275
+82	SeqOut	51	Group size	GSA samples	2064	0	0	8609
+82	SeqOut	52	Group size	GSA studies	2064	0	0	8609
+82	SeqOut	53	Group size	GSA study neighbors	734	0	0	9222
+82	SeqOut	54	Group size	SeqOut linked studies	2042	0	0	64907
+82	Additional information	1	Group size	Sample composition	7675	0	0	149441
+82	Additional information	2	Group size	Species counted	7211	0	0	144889
+82	Additional information	3	Group size	Fungal sample source	7675	0	0	149441
+82	Additional information	4	Group size	Sample source evidence	7675	0	0	149441
+82	Additional information	5	Group size	Composition evidence	7675	0	0	149441
+82	Additional information	6	Group size	Species evidence	809	0	0	28655
+82	Additional information	7	Group size	Run cellular resolution	7675	0	0	149441
+82	Additional information	8	Group size	Strandedness	7675	0	0	149441
+82	Additional information	9	Group size	Library selection explained	7675	0	0	149441
+82	Additional information	10	Group size	RNA enrichment	7675	0	0	149441
+82	Additional information	11	Group size	Enrichment source	7675	0	0	149441
+82	Additional information	12	Group size	cDNA priming	7675	0	0	149441
+82	Additional information	13	Group size	Amplification	7675	0	0	149441
+82	Additional information	14	Group size	Run assay evidence	7675	0	0	149441
+82	Additional information	15	Group size	Strandedness evidence	7675	0	0	149441
+82	Additional information	16	Group size	Enrichment evidence	7675	0	0	149441
+82	Additional information	17	Group size	Selection evidence	0	0	0	9439
+82	Additional information	18	Group size	Prep clues in archive	7675	0	0	149441
+82	Additional information	19	Group size	Archive evidence	3095	0	0	64829
+82	Additional information	20	Group size	Library protocol	2635	0	0	80386
+82	Additional information	21	Group size	Authors	3927	0	0	108918
+82	Additional information	22	Group size	Composition publication	3927	0	0	108918
+82	Additional information	23	Group size	Composition article accession	3619	0	0	98551
+82	Additional information	24	Group size	Article assessment	7675	0	0	149441
+82	Additional information	25	Group size	Methods check	7675	0	0	149441
+82	Additional information	26	Group size	Methods comparison	3062	0	0	85200
+82	Additional information	27	Group size	Prior library review	7675	0	0	149441
+82	Additional information	28	Group size	Reviewed library prep	44	0	0	18012
+82	Additional information	29	Group size	Library paper notes	875	0	0	42374
+82	Additional information	30	Group size	Library paper section	768	0	0	39908
+82	Additional information	31	Group size	Library article	3001	0	0	97706
+82	Additional information	32	Group size	Library article accession	2692	0	0	84049
+82	Additional information	33	Group size	Library platform evidence	2063	0	0	63624
+82	Additional information	34	Group size	Paper vs. archive	447	0	0	26727
+82	Additional information	35	Group size	Library study signal	724	0	0	29571
+82	Additional information	36	Group size	Linked BioProject	3195	0	0	17190
+82	Additional information	37	Group size	Linked archive study	1595	0	0	61839
+82	Additional information	38	Group size	Linked BioSample	1126	0	0	16537
+82	Additional information	39	Group size	Linked archive sample	4485	0	0	139678
+82	Additional information	40	Group size	Linked GEO series	20	0	0	8855
+82	Additional information	41	Group size	Sample strain	3802	0	0	100104
+82	Additional information	42	Group size	Run archive	7675	0	0	149441
+82	Additional information	43	Group size	Metadata sources	7675	0	0	149441
+82	Additional information	44	Group size	Review notes	266	0	0	20754
+82	Additional information	45	Group size	Correction basis	2302	0	0	20676
+82	Additional information	46	Group size	Instrument family	7675	0	0	149441
+82	Additional information	47	Group size	Instrument note	779	0	0	7714
+82	Additional information	48	Group size	Read check	7675	0	0	149441
+82	Additional information	49	Group size	Read evidence	7675	0	0	149441
+82	Additional information	50	Group size	Depth source	5590	0	0	148517
+82	Additional information	51	Group size	Depth unit	5590	0	0	148517
+82	Additional information	52	Group size	SRA spots	5588	0	0	148441
+82	Additional information	53	Group size	SRA spots with mates	5588	0	0	148441
+82	Additional information	54	Group size	Depth comparison	7675	0	0	149441
+82	Additional information	55	Group size	Date source	7675	0	0	149441
+82	Additional information	56	Group size	Kingdom	7675	0	0	149441
+82	Additional information	57	Group size	Subkingdom	7496	0	0	145776
+82	Additional information	58	Group size	NCBI phylum	7663	0	0	149152
+82	Additional information	59	Group size	Subphylum	7653	0	0	147633
+82	Additional information	60	Group size	Class	7650	0	0	148623
+82	Additional information	61	Group size	Subclass	2903	0	0	51876
+82	Additional information	62	Group size	Order	7644	0	0	148387
+82	Additional information	63	Group size	Suborder	700	0	0	16536
+82	Additional information	64	Group size	Superfamily	0	0	0	7761
+82	Additional information	65	Group size	Family	7608	0	0	147359
+82	Additional information	66	Group size	Subfamily	3	0	0	7793
+82	Additional information	67	Group size	NCBI genus	7644	0	0	148746
+82	Additional information	68	Group size	Subgenus	472	0	0	16721
+82	Additional information	69	Group size	Section	82	0	0	9194
+82	Additional information	70	Group size	Species group	985	0	0	18363
+82	Additional information	71	Group size	NCBI species	7630	0	0	147597
+82	Additional information	72	Group size	Subspecies	0	0	0	7755
+82	Additional information	73	Group size	Variety	0	0	0	7831
+82	Additional information	74	Group size	Form	0	0	0	7778
+82	Additional information	75	Group size	Forma specialis	37	0	0	9621
+82	Additional information	76	Group size	NCBI strain	248	0	0	17795
+82	Additional information	77	Group size	Isolate	0	0	0	7676
+82	Additional information	78	Group size	Named clades	7675	0	0	149441
+82	Additional information	79	Group size	Duplicate run IDs	7675	0	0	0
+82	Additional information	80	Group size	Duplicate status	7675	0	0	149441
+82	Additional information	81	Group size	Representative	7675	0	0	0
 83	SeqOut	1	Match evidence	Run accession	157116	0	0	0
 83	SeqOut	2	Match evidence	Scientific name	157116	0	0	0
 83	SeqOut	3	Match evidence	Layout	157116	0	0	0
@@ -7880,285 +7880,285 @@
 83	Additional information	76	Match evidence	NCBI strain	10616	0	0	146500
 83	Additional information	77	Match evidence	Isolate	1	0	0	157115
 83	Additional information	78	Match evidence	Named clades	157116	0	0	0
-83	Additional information	79	Match evidence	Duplicate run IDs	6969	0	0	150147
+83	Additional information	79	Match evidence	Duplicate run IDs	7675	0	0	149441
 83	Additional information	80	Match evidence	Duplicate status	157116	0	0	0
-83	Additional information	81	Match evidence	Representative	6969	0	0	150147
-83	Additional information	82	Match evidence	Group size	6969	0	0	150147
-84	SeqOut	1	Audit notes	Run accession	4932	0	0	152184
-84	SeqOut	2	Audit notes	Scientific name	4932	0	0	152184
-84	SeqOut	3	Audit notes	Layout	4932	0	0	152184
-84	SeqOut	4	Audit notes	Library selection	4932	0	0	152184
-84	SeqOut	5	Audit notes	Assay type	4932	0	0	152184
-84	SeqOut	6	Audit notes	Library source	4932	0	0	152184
-84	SeqOut	7	Audit notes	Platform	4932	0	0	152184
-84	SeqOut	8	Audit notes	Instrument model	4932	0	0	152184
-84	SeqOut	9	Audit notes	Read count	2051	0	0	147052
-84	SeqOut	10	Audit notes	Base count	2940	0	0	151074
-84	SeqOut	11	Audit notes	Study accession	4932	0	0	152184
-84	SeqOut	12	Audit notes	Sample accession	4932	0	0	152184
-84	SeqOut	13	Audit notes	Experiment accession	4932	0	0	152184
-84	SeqOut	14	Audit notes	Library name	2583	0	0	114686
-84	SeqOut	15	Audit notes	Experiment title	4932	0	0	152184
-84	SeqOut	16	Audit notes	Sample title	4878	0	0	148139
-84	SeqOut	17	Audit notes	Sample alias	4932	0	0	152119
-84	SeqOut	18	Audit notes	TaxID	4920	0	0	152196
-84	SeqOut	19	Audit notes	First public	4932	0	0	152184
-84	SeqOut	20	Audit notes	Last updated	1984	0	0	141522
-84	SeqOut	21	Audit notes	Center name	1679	0	0	105061
-84	SeqOut	22	Audit notes	Country	2790	0	0	71491
-84	SeqOut	23	Audit notes	Host	559	0	0	24601
-84	SeqOut	24	Audit notes	Tissue type	102	0	0	15081
-84	SeqOut	25	Audit notes	Cell type	75	0	0	15315
-84	SeqOut	26	Audit notes	Disease	0	0	0	4932
-84	SeqOut	27	Audit notes	Developmental stage	7	0	0	6966
-84	SeqOut	28	Audit notes	Run alias	1614	0	0	107381
-84	SeqOut	29	Audit notes	Sample description	3433	0	0	141467
-84	SeqOut	30	Audit notes	Canonical accession	3621	0	0	151675
-84	SeqOut	31	Audit notes	Study source	3621	0	0	151675
-84	SeqOut	32	Audit notes	Study title	4932	0	0	151858
-84	SeqOut	33	Audit notes	PMID	1273	0	0	92965
-84	SeqOut	34	Audit notes	DOI	1273	0	0	92837
-84	SeqOut	35	Audit notes	Journal	730	0	0	91577
-84	SeqOut	36	Audit notes	Citation count	730	0	0	91513
-84	SeqOut	37	Audit notes	First published	3521	0	0	144286
-84	SeqOut	38	Audit notes	Study includes single cells	1180	0	0	11858
-84	SeqOut	39	Audit notes	Study single-cell modality	0	0	0	9158
-84	SeqOut	40	Audit notes	Study aliases	3621	0	0	151675
-84	SeqOut	41	Audit notes	Organism counts	3621	0	0	151675
-84	SeqOut	42	Audit notes	Strategy counts	3621	0	0	151675
-84	SeqOut	43	Audit notes	Study description	3605	0	0	147942
-84	SeqOut	44	Audit notes	Country code	2875	0	0	143364
-84	SeqOut	45	Audit notes	SRA runs	2940	0	0	150534
-84	SeqOut	46	Audit notes	SRA experiments	2940	0	0	150534
-84	SeqOut	47	Audit notes	SRA samples	2940	0	0	150534
-84	SeqOut	48	Audit notes	DRA runs	1862	0	0	4558
-84	SeqOut	49	Audit notes	DRA experiments	1862	0	0	4558
-84	SeqOut	50	Audit notes	DRA samples	1862	0	0	4558
-84	SeqOut	51	Audit notes	GSA samples	1971	0	0	6052
-84	SeqOut	52	Audit notes	GSA studies	1971	0	0	6052
-84	SeqOut	53	Audit notes	GSA study neighbors	641	0	0	6665
-84	SeqOut	54	Audit notes	SeqOut linked studies	872	0	0	64504
-84	Additional information	1	Audit notes	Sample composition	4932	0	0	152184
-84	Additional information	2	Audit notes	Species counted	4620	0	0	147328
-84	Additional information	3	Audit notes	Fungal sample source	4932	0	0	152184
-84	Additional information	4	Audit notes	Sample source evidence	4932	0	0	152184
-84	Additional information	5	Audit notes	Composition evidence	4932	0	0	152184
-84	Additional information	6	Audit notes	Species evidence	443	0	0	26644
-84	Additional information	7	Audit notes	Run cellular resolution	4932	0	0	152184
-84	Additional information	8	Audit notes	Strandedness	4932	0	0	152184
-84	Additional information	9	Audit notes	Library selection explained	4932	0	0	152184
-84	Additional information	10	Audit notes	RNA enrichment	4932	0	0	152184
-84	Additional information	11	Audit notes	Enrichment source	4932	0	0	152184
-84	Additional information	12	Audit notes	cDNA priming	4932	0	0	152184
-84	Additional information	13	Audit notes	Amplification	4932	0	0	152184
-84	Additional information	14	Audit notes	Run assay evidence	4932	0	0	152184
-84	Additional information	15	Audit notes	Strandedness evidence	4932	0	0	152184
-84	Additional information	16	Audit notes	Enrichment evidence	4932	0	0	152184
-84	Additional information	17	Audit notes	Selection evidence	0	0	0	6696
-84	Additional information	18	Audit notes	Prep clues in archive	4932	0	0	152184
-84	Additional information	19	Audit notes	Archive evidence	2127	0	0	64022
-84	Additional information	20	Audit notes	Library protocol	1454	0	0	80005
-84	Additional information	21	Audit notes	Authors	2236	0	0	109557
-84	Additional information	22	Audit notes	Composition publication	2236	0	0	109557
-84	Additional information	23	Audit notes	Composition article accession	2126	0	0	98794
-84	Additional information	24	Audit notes	Article assessment	4932	0	0	152184
-84	Additional information	25	Audit notes	Methods check	4932	0	0	152184
-84	Additional information	26	Audit notes	Methods comparison	1899	0	0	84783
-84	Additional information	27	Audit notes	Prior library review	4932	0	0	152184
-84	Additional information	28	Audit notes	Reviewed library prep	0	0	0	15357
-84	Additional information	29	Audit notes	Library paper notes	418	0	0	40545
-84	Additional information	30	Audit notes	Library paper section	401	0	0	37899
-84	Additional information	31	Audit notes	Library article	1526	0	0	97913
-84	Additional information	32	Audit notes	Library article accession	1414	0	0	83862
-84	Additional information	33	Audit notes	Library platform evidence	1097	0	0	62813
-84	Additional information	34	Audit notes	Paper vs. archive	156	0	0	24566
-84	Additional information	35	Audit notes	Library study signal	401	0	0	27474
-84	Additional information	36	Audit notes	Linked BioProject	2948	0	0	14941
-84	Additional information	37	Audit notes	Linked archive study	466	0	0	61354
-84	Additional information	38	Audit notes	Linked BioSample	977	0	0	14092
-84	Additional information	39	Audit notes	Linked archive sample	1984	0	0	141937
-84	Additional information	40	Audit notes	Linked GEO series	0	0	0	6152
-84	Additional information	41	Audit notes	Sample strain	1989	0	0	100987
-84	Additional information	42	Audit notes	Run archive	4932	0	0	152184
-84	Additional information	43	Audit notes	Metadata sources	4932	0	0	152184
-84	Additional information	44	Audit notes	Review notes	119	0	0	18305
-84	Additional information	45	Audit notes	Correction basis	2129	0	0	18279
-84	Additional information	46	Audit notes	Instrument family	4932	0	0	152184
-84	Additional information	47	Audit notes	Instrument note	212	0	0	6105
-84	Additional information	48	Audit notes	Read check	4932	0	0	152184
-84	Additional information	49	Audit notes	Read evidence	4932	0	0	152184
-84	Additional information	50	Audit notes	Depth source	2940	0	0	151074
-84	Additional information	51	Audit notes	Depth unit	2940	0	0	151074
-84	Additional information	52	Audit notes	SRA spots	2940	0	0	150994
-84	Additional information	53	Audit notes	SRA spots with mates	2940	0	0	150994
-84	Additional information	54	Audit notes	Depth comparison	4932	0	0	152184
-84	Additional information	55	Audit notes	Date source	4932	0	0	152184
-84	Additional information	56	Audit notes	Kingdom	4932	0	0	152184
-84	Additional information	57	Audit notes	Subkingdom	4842	0	0	148341
-84	Additional information	58	Audit notes	NCBI phylum	4932	0	0	151871
-84	Additional information	59	Audit notes	Subphylum	4932	0	0	150332
-84	Additional information	60	Audit notes	Class	4927	0	0	151326
-84	Additional information	61	Audit notes	Subclass	1782	0	0	51375
-84	Additional information	62	Audit notes	Order	4923	0	0	151086
-84	Additional information	63	Audit notes	Suborder	340	0	0	14513
-84	Additional information	64	Audit notes	Superfamily	0	0	0	5018
-84	Additional information	65	Audit notes	Family	4899	0	0	150034
-84	Additional information	66	Audit notes	Subfamily	1	0	0	5054
-84	Additional information	67	Audit notes	NCBI genus	4923	0	0	151445
-84	Additional information	68	Audit notes	Subgenus	314	0	0	14294
-84	Additional information	69	Audit notes	Section	24	0	0	6567
-84	Additional information	70	Audit notes	Species group	738	0	0	16114
-84	Additional information	71	Audit notes	NCBI species	4920	0	0	150274
-84	Additional information	72	Audit notes	Subspecies	0	0	0	5012
-84	Additional information	73	Audit notes	Variety	0	0	0	5088
-84	Additional information	74	Audit notes	Form	0	0	0	5035
-84	Additional information	75	Audit notes	Forma specialis	37	0	0	6878
-84	Additional information	76	Audit notes	NCBI strain	85	0	0	15378
-84	Additional information	77	Audit notes	Isolate	0	0	0	4933
-84	Additional information	78	Audit notes	Named clades	4932	0	0	152184
-84	Additional information	79	Audit notes	Duplicate run IDs	4158	0	0	3585
-84	Additional information	80	Audit notes	Duplicate status	4932	0	0	152184
-84	Additional information	81	Audit notes	Representative	4158	0	0	3585
-84	Additional information	82	Audit notes	Group size	4158	0	0	3585
-84	Additional information	83	Audit notes	Match evidence	4932	0	0	152184
-85	SeqOut	1	Review links	Run accession	808	0	0	156308
-85	SeqOut	2	Review links	Scientific name	808	0	0	156308
-85	SeqOut	3	Review links	Layout	808	0	0	156308
-85	SeqOut	4	Review links	Library selection	808	0	0	156308
-85	SeqOut	5	Review links	Assay type	808	0	0	156308
-85	SeqOut	6	Review links	Library source	808	0	0	156308
-85	SeqOut	7	Review links	Platform	808	0	0	156308
-85	SeqOut	8	Review links	Instrument model	808	0	0	156308
-85	SeqOut	9	Review links	Read count	754	0	0	145522
-85	SeqOut	10	Review links	Base count	754	0	0	151322
-85	SeqOut	11	Review links	Study accession	808	0	0	156308
-85	SeqOut	12	Review links	Sample accession	808	0	0	156308
-85	SeqOut	13	Review links	Experiment accession	808	0	0	156308
-85	SeqOut	14	Review links	Library name	403	0	0	114922
-85	SeqOut	15	Review links	Experiment title	808	0	0	156308
-85	SeqOut	16	Review links	Sample title	808	0	0	152155
-85	SeqOut	17	Review links	Sample alias	808	0	0	156243
-85	SeqOut	18	Review links	TaxID	808	0	0	156296
-85	SeqOut	19	Review links	First public	808	0	0	156308
-85	SeqOut	20	Review links	Last updated	752	0	0	139862
-85	SeqOut	21	Review links	Center name	495	0	0	103305
-85	SeqOut	22	Review links	Country	277	0	0	72393
-85	SeqOut	23	Review links	Host	123	0	0	21349
-85	SeqOut	24	Review links	Tissue type	75	0	0	11011
-85	SeqOut	25	Review links	Cell type	65	0	0	11211
-85	SeqOut	26	Review links	Disease	0	0	0	808
-85	SeqOut	27	Review links	Developmental stage	7	0	0	2842
-85	SeqOut	28	Review links	Run alias	626	0	0	105233
-85	SeqOut	29	Review links	Sample description	808	0	0	142593
-85	SeqOut	30	Review links	Canonical accession	798	0	0	153197
-85	SeqOut	31	Review links	Study source	798	0	0	153197
-85	SeqOut	32	Review links	Study title	808	0	0	155982
-85	SeqOut	33	Review links	PMID	460	0	0	90467
-85	SeqOut	34	Review links	DOI	460	0	0	90339
-85	SeqOut	35	Review links	Journal	460	0	0	87993
-85	SeqOut	36	Review links	Citation count	460	0	0	87929
-85	SeqOut	37	Review links	First published	698	0	0	145808
-85	SeqOut	38	Review links	Study includes single cells	19	0	0	10056
-85	SeqOut	39	Review links	Study single-cell modality	0	0	0	5034
-85	SeqOut	40	Review links	Study aliases	798	0	0	153197
-85	SeqOut	41	Review links	Organism counts	798	0	0	153197
-85	SeqOut	42	Review links	Strategy counts	798	0	0	153197
-85	SeqOut	43	Review links	Study description	790	0	0	149448
-85	SeqOut	44	Review links	Country code	635	0	0	143720
-85	SeqOut	45	Review links	SRA runs	754	0	0	150782
-85	SeqOut	46	Review links	SRA experiments	754	0	0	150782
-85	SeqOut	47	Review links	SRA samples	754	0	0	150782
-85	SeqOut	48	Review links	DRA runs	0	0	0	4158
-85	SeqOut	49	Review links	DRA experiments	0	0	0	4158
-85	SeqOut	50	Review links	DRA samples	0	0	0	4158
-85	SeqOut	51	Review links	GSA samples	54	0	0	5762
-85	SeqOut	52	Review links	GSA studies	54	0	0	5762
-85	SeqOut	53	Review links	GSA study neighbors	25	0	0	3773
-85	SeqOut	54	Review links	SeqOut linked studies	428	0	0	61268
-85	Additional information	1	Review links	Sample composition	808	0	0	156308
-85	Additional information	2	Review links	Species counted	799	0	0	150846
-85	Additional information	3	Review links	Fungal sample source	808	0	0	156308
-85	Additional information	4	Review links	Sample source evidence	808	0	0	156308
-85	Additional information	5	Review links	Composition evidence	808	0	0	156308
-85	Additional information	6	Review links	Species evidence	42	0	0	23322
-85	Additional information	7	Review links	Run cellular resolution	808	0	0	156308
-85	Additional information	8	Review links	Strandedness	808	0	0	156308
-85	Additional information	9	Review links	Library selection explained	808	0	0	156308
-85	Additional information	10	Review links	RNA enrichment	808	0	0	156308
-85	Additional information	11	Review links	Enrichment source	808	0	0	156308
-85	Additional information	12	Review links	cDNA priming	808	0	0	156308
-85	Additional information	13	Review links	Amplification	808	0	0	156308
-85	Additional information	14	Review links	Run assay evidence	808	0	0	156308
-85	Additional information	15	Review links	Strandedness evidence	808	0	0	156308
-85	Additional information	16	Review links	Enrichment evidence	808	0	0	156308
-85	Additional information	17	Review links	Selection evidence	0	0	0	2572
-85	Additional information	18	Review links	Prep clues in archive	808	0	0	156308
-85	Additional information	19	Review links	Archive evidence	341	0	0	63470
-85	Additional information	20	Review links	Library protocol	626	0	0	77537
-85	Additional information	21	Review links	Authors	618	0	0	108669
-85	Additional information	22	Review links	Composition publication	618	0	0	108669
-85	Additional information	23	Review links	Composition article accession	549	0	0	97824
-85	Additional information	24	Review links	Article assessment	808	0	0	156308
-85	Additional information	25	Review links	Methods check	808	0	0	156308
-85	Additional information	26	Review links	Methods comparison	513	0	0	83431
-85	Additional information	27	Review links	Prior library review	808	0	0	156308
-85	Additional information	28	Review links	Reviewed library prep	0	0	0	11233
-85	Additional information	29	Review links	Library paper notes	188	0	0	36881
-85	Additional information	30	Review links	Library paper section	171	0	0	34235
-85	Additional information	31	Review links	Library article	492	0	0	95857
-85	Additional information	32	Review links	Library article accession	422	0	0	81722
-85	Additional information	33	Review links	Library platform evidence	237	0	0	60409
-85	Additional information	34	Review links	Paper vs. archive	41	0	0	20672
-85	Additional information	35	Review links	Library study signal	171	0	0	23810
-85	Additional information	36	Review links	Linked BioProject	56	0	0	16601
-85	Additional information	37	Review links	Linked archive study	428	0	0	57306
-85	Additional information	38	Review links	Linked BioSample	2	0	0	11918
-85	Additional information	39	Review links	Linked archive sample	752	0	0	140277
-85	Additional information	40	Review links	Linked GEO series	0	0	0	2028
-85	Additional information	41	Review links	Sample strain	580	0	0	99681
-85	Additional information	42	Review links	Run archive	808	0	0	156308
-85	Additional information	43	Review links	Metadata sources	808	0	0	156308
-85	Additional information	44	Review links	Review notes	65	0	0	14289
-85	Additional information	45	Review links	Correction basis	80	0	0	18253
-85	Additional information	46	Review links	Instrument family	808	0	0	156308
-85	Additional information	47	Review links	Instrument note	19	0	0	2367
-85	Additional information	48	Review links	Read check	808	0	0	156308
-85	Additional information	49	Review links	Read evidence	808	0	0	156308
-85	Additional information	50	Review links	Depth source	754	0	0	151322
-85	Additional information	51	Review links	Depth unit	754	0	0	151322
-85	Additional information	52	Review links	SRA spots	754	0	0	151242
-85	Additional information	53	Review links	SRA spots with mates	754	0	0	151242
-85	Additional information	54	Review links	Depth comparison	808	0	0	156308
-85	Additional information	55	Review links	Date source	808	0	0	156308
-85	Additional information	56	Review links	Kingdom	808	0	0	156308
-85	Additional information	57	Review links	Subkingdom	754	0	0	152393
-85	Additional information	58	Review links	NCBI phylum	808	0	0	155995
-85	Additional information	59	Review links	Subphylum	808	0	0	154456
-85	Additional information	60	Review links	Class	808	0	0	155440
-85	Additional information	61	Review links	Subclass	212	0	0	50391
-85	Additional information	62	Review links	Order	808	0	0	155192
-85	Additional information	63	Review links	Suborder	8	0	0	11053
-85	Additional information	64	Review links	Superfamily	0	0	0	894
-85	Additional information	65	Review links	Family	808	0	0	154092
-85	Additional information	66	Review links	Subfamily	0	0	0	932
-85	Additional information	67	Review links	NCBI genus	808	0	0	155551
-85	Additional information	68	Review links	Subgenus	16	0	0	10766
-85	Additional information	69	Review links	Section	0	0	0	2491
-85	Additional information	70	Review links	Species group	324	0	0	12818
-85	Additional information	71	Review links	NCBI species	807	0	0	154376
-85	Additional information	72	Review links	Subspecies	0	0	0	888
-85	Additional information	73	Review links	Variety	0	0	0	964
-85	Additional information	74	Review links	Form	0	0	0	911
-85	Additional information	75	Review links	Forma specialis	12	0	0	2804
-85	Additional information	76	Review links	NCBI strain	57	0	0	11310
-85	Additional information	77	Review links	Isolate	0	0	0	809
-85	Additional information	78	Review links	Named clades	808	0	0	156308
-85	Additional information	79	Review links	Duplicate run IDs	44	0	0	7689
-85	Additional information	80	Review links	Duplicate status	808	0	0	156308
-85	Additional information	81	Review links	Representative	44	0	0	7689
-85	Additional information	82	Review links	Group size	44	0	0	7689
-85	Additional information	83	Review links	Match evidence	808	0	0	156308
-85	Additional information	84	Review links	Audit notes	808	0	0	4124
+83	Additional information	81	Match evidence	Representative	7675	0	0	149441
+83	Additional information	82	Match evidence	Group size	7675	0	0	149441
+84	SeqOut	1	Audit notes	Run accession	980	0	0	156136
+84	SeqOut	2	Audit notes	Scientific name	980	0	0	156136
+84	SeqOut	3	Audit notes	Layout	980	0	0	156136
+84	SeqOut	4	Audit notes	Library selection	980	0	0	156136
+84	SeqOut	5	Audit notes	Assay type	980	0	0	156136
+84	SeqOut	6	Audit notes	Library source	980	0	0	156136
+84	SeqOut	7	Audit notes	Platform	980	0	0	156136
+84	SeqOut	8	Audit notes	Instrument model	980	0	0	156136
+84	SeqOut	9	Audit notes	Read count	970	0	0	145262
+84	SeqOut	10	Audit notes	Base count	979	0	0	151044
+84	SeqOut	11	Audit notes	Study accession	980	0	0	156136
+84	SeqOut	12	Audit notes	Sample accession	980	0	0	156136
+84	SeqOut	13	Audit notes	Experiment accession	980	0	0	156136
+84	SeqOut	14	Audit notes	Library name	617	0	0	114666
+84	SeqOut	15	Audit notes	Experiment title	980	0	0	156136
+84	SeqOut	16	Audit notes	Sample title	974	0	0	151995
+84	SeqOut	17	Audit notes	Sample alias	980	0	0	156071
+84	SeqOut	18	Audit notes	TaxID	980	0	0	156124
+84	SeqOut	19	Audit notes	First public	980	0	0	156136
+84	SeqOut	20	Audit notes	Last updated	956	0	0	139626
+84	SeqOut	21	Audit notes	Center name	655	0	0	103157
+84	SeqOut	22	Audit notes	Country	401	0	0	72317
+84	SeqOut	23	Audit notes	Host	156	0	0	21455
+84	SeqOut	24	Audit notes	Tissue type	102	0	0	11129
+84	SeqOut	25	Audit notes	Cell type	75	0	0	11363
+84	SeqOut	26	Audit notes	Disease	0	0	0	980
+84	SeqOut	27	Audit notes	Developmental stage	7	0	0	3014
+84	SeqOut	28	Audit notes	Run alias	799	0	0	105059
+84	SeqOut	29	Audit notes	Sample description	968	0	0	142445
+84	SeqOut	30	Audit notes	Canonical accession	980	0	0	153005
+84	SeqOut	31	Audit notes	Study source	980	0	0	153005
+84	SeqOut	32	Audit notes	Study title	980	0	0	155810
+84	SeqOut	33	Audit notes	PMID	516	0	0	90527
+84	SeqOut	34	Audit notes	DOI	516	0	0	90399
+84	SeqOut	35	Audit notes	Journal	516	0	0	88053
+84	SeqOut	36	Audit notes	Citation count	516	0	0	87989
+84	SeqOut	37	Audit notes	First published	886	0	0	145604
+84	SeqOut	38	Audit notes	Study includes single cells	10	0	0	10246
+84	SeqOut	39	Audit notes	Study single-cell modality	0	0	0	5206
+84	SeqOut	40	Audit notes	Study aliases	980	0	0	153005
+84	SeqOut	41	Audit notes	Organism counts	980	0	0	153005
+84	SeqOut	42	Audit notes	Strategy counts	980	0	0	153005
+84	SeqOut	43	Audit notes	Study description	964	0	0	149272
+84	SeqOut	44	Audit notes	Country code	836	0	0	143490
+84	SeqOut	45	Audit notes	SRA runs	979	0	0	150504
+84	SeqOut	46	Audit notes	SRA experiments	979	0	0	150504
+84	SeqOut	47	Audit notes	SRA samples	979	0	0	150504
+84	SeqOut	48	Audit notes	DRA runs	0	0	0	4330
+84	SeqOut	49	Audit notes	DRA experiments	0	0	0	4330
+84	SeqOut	50	Audit notes	DRA samples	0	0	0	4330
+84	SeqOut	51	Audit notes	GSA samples	1	0	0	6040
+84	SeqOut	52	Audit notes	GSA studies	1	0	0	6040
+84	SeqOut	53	Audit notes	GSA study neighbors	1	0	0	3993
+84	SeqOut	54	Audit notes	SeqOut linked studies	470	0	0	61356
+84	Additional information	1	Audit notes	Sample composition	980	0	0	156136
+84	Additional information	2	Audit notes	Species counted	912	0	0	150792
+84	Additional information	3	Audit notes	Fungal sample source	980	0	0	156136
+84	Additional information	4	Audit notes	Sample source evidence	980	0	0	156136
+84	Additional information	5	Audit notes	Composition evidence	980	0	0	156136
+84	Additional information	6	Audit notes	Species evidence	185	0	0	23208
+84	Additional information	7	Audit notes	Run cellular resolution	980	0	0	156136
+84	Additional information	8	Audit notes	Strandedness	980	0	0	156136
+84	Additional information	9	Audit notes	Library selection explained	980	0	0	156136
+84	Additional information	10	Audit notes	RNA enrichment	980	0	0	156136
+84	Additional information	11	Audit notes	Enrichment source	980	0	0	156136
+84	Additional information	12	Audit notes	cDNA priming	980	0	0	156136
+84	Additional information	13	Audit notes	Amplification	980	0	0	156136
+84	Additional information	14	Audit notes	Run assay evidence	980	0	0	156136
+84	Additional information	15	Audit notes	Strandedness evidence	980	0	0	156136
+84	Additional information	16	Audit notes	Enrichment evidence	980	0	0	156136
+84	Additional information	17	Audit notes	Selection evidence	0	0	0	2744
+84	Additional information	18	Audit notes	Prep clues in archive	980	0	0	156136
+84	Additional information	19	Audit notes	Archive evidence	418	0	0	63488
+84	Additional information	20	Audit notes	Library protocol	668	0	0	77625
+84	Additional information	21	Audit notes	Authors	725	0	0	108627
+84	Additional information	22	Audit notes	Composition publication	725	0	0	108627
+84	Additional information	23	Audit notes	Composition article accession	659	0	0	97776
+84	Additional information	24	Audit notes	Article assessment	980	0	0	156136
+84	Additional information	25	Audit notes	Methods check	980	0	0	156136
+84	Additional information	26	Audit notes	Methods comparison	615	0	0	83399
+84	Additional information	27	Audit notes	Prior library review	980	0	0	156136
+84	Additional information	28	Audit notes	Reviewed library prep	0	0	0	11405
+84	Additional information	29	Audit notes	Library paper notes	186	0	0	37057
+84	Additional information	30	Audit notes	Library paper section	169	0	0	34411
+84	Additional information	31	Audit notes	Library article	590	0	0	95833
+84	Additional information	32	Audit notes	Library article accession	523	0	0	81692
+84	Additional information	33	Audit notes	Library platform evidence	308	0	0	60439
+84	Additional information	34	Audit notes	Paper vs. archive	47	0	0	20832
+84	Additional information	35	Audit notes	Library study signal	169	0	0	23986
+84	Additional information	36	Audit notes	Linked BioProject	24	0	0	16837
+84	Additional information	37	Audit notes	Linked archive study	452	0	0	57430
+84	Additional information	38	Audit notes	Linked BioSample	23	0	0	12048
+84	Additional information	39	Audit notes	Linked archive sample	956	0	0	140041
+84	Additional information	40	Audit notes	Linked GEO series	0	0	0	2200
+84	Additional information	41	Audit notes	Sample strain	723	0	0	99567
+84	Additional information	42	Audit notes	Run archive	980	0	0	156136
+84	Additional information	43	Audit notes	Metadata sources	980	0	0	156136
+84	Additional information	44	Audit notes	Review notes	62	0	0	14467
+84	Additional information	45	Audit notes	Correction basis	60	0	0	18465
+84	Additional information	46	Audit notes	Instrument family	980	0	0	156136
+84	Additional information	47	Audit notes	Instrument note	56	0	0	2465
+84	Additional information	48	Audit notes	Read check	980	0	0	156136
+84	Additional information	49	Audit notes	Read evidence	980	0	0	156136
+84	Additional information	50	Audit notes	Depth source	979	0	0	151044
+84	Additional information	51	Audit notes	Depth unit	979	0	0	151044
+84	Additional information	52	Audit notes	SRA spots	979	0	0	150964
+84	Additional information	53	Audit notes	SRA spots with mates	979	0	0	150964
+84	Additional information	54	Audit notes	Depth comparison	980	0	0	156136
+84	Additional information	55	Audit notes	Date source	980	0	0	156136
+84	Additional information	56	Audit notes	Kingdom	980	0	0	156136
+84	Additional information	57	Audit notes	Subkingdom	914	0	0	152245
+84	Additional information	58	Audit notes	NCBI phylum	980	0	0	155823
+84	Additional information	59	Audit notes	Subphylum	980	0	0	154284
+84	Additional information	60	Audit notes	Class	975	0	0	155278
+84	Additional information	61	Audit notes	Subclass	242	0	0	50503
+84	Additional information	62	Audit notes	Order	971	0	0	155038
+84	Additional information	63	Audit notes	Suborder	32	0	0	11177
+84	Additional information	64	Audit notes	Superfamily	0	0	0	1066
+84	Additional information	65	Audit notes	Family	971	0	0	153938
+84	Additional information	66	Audit notes	Subfamily	1	0	0	1102
+84	Additional information	67	Audit notes	NCBI genus	971	0	0	155397
+84	Additional information	68	Audit notes	Subgenus	18	0	0	10934
+84	Additional information	69	Audit notes	Section	0	0	0	2663
+84	Additional information	70	Audit notes	Species group	348	0	0	12942
+84	Additional information	71	Audit notes	NCBI species	968	0	0	154226
+84	Additional information	72	Audit notes	Subspecies	0	0	0	1060
+84	Additional information	73	Audit notes	Variety	0	0	0	1136
+84	Additional information	74	Audit notes	Form	0	0	0	1083
+84	Additional information	75	Audit notes	Forma specialis	37	0	0	2926
+84	Additional information	76	Audit notes	NCBI strain	60	0	0	11476
+84	Additional information	77	Audit notes	Isolate	0	0	0	981
+84	Additional information	78	Audit notes	Named clades	980	0	0	156136
+84	Additional information	79	Audit notes	Duplicate run IDs	800	0	0	7055
+84	Additional information	80	Audit notes	Duplicate status	980	0	0	156136
+84	Additional information	81	Audit notes	Representative	800	0	0	7055
+84	Additional information	82	Audit notes	Group size	800	0	0	7055
+84	Additional information	83	Audit notes	Match evidence	980	0	0	156136
+85	SeqOut	1	Possible matches	Run accession	180	0	0	156936
+85	SeqOut	2	Possible matches	Scientific name	180	0	0	156936
+85	SeqOut	3	Possible matches	Layout	180	0	0	156936
+85	SeqOut	4	Possible matches	Library selection	180	0	0	156936
+85	SeqOut	5	Possible matches	Assay type	180	0	0	156936
+85	SeqOut	6	Possible matches	Library source	180	0	0	156936
+85	SeqOut	7	Possible matches	Platform	180	0	0	156936
+85	SeqOut	8	Possible matches	Instrument model	180	0	0	156936
+85	SeqOut	9	Possible matches	Read count	179	0	0	146044
+85	SeqOut	10	Possible matches	Base count	179	0	0	151844
+85	SeqOut	11	Possible matches	Study accession	180	0	0	156936
+85	SeqOut	12	Possible matches	Sample accession	180	0	0	156936
+85	SeqOut	13	Possible matches	Experiment accession	180	0	0	156936
+85	SeqOut	14	Possible matches	Library name	146	0	0	114808
+85	SeqOut	15	Possible matches	Experiment title	180	0	0	156936
+85	SeqOut	16	Possible matches	Sample title	180	0	0	152783
+85	SeqOut	17	Possible matches	Sample alias	180	0	0	156871
+85	SeqOut	18	Possible matches	TaxID	180	0	0	156924
+85	SeqOut	19	Possible matches	First public	180	0	0	156936
+85	SeqOut	20	Possible matches	Last updated	179	0	0	140380
+85	SeqOut	21	Possible matches	Center name	144	0	0	103379
+85	SeqOut	22	Possible matches	Country	53	0	0	72213
+85	SeqOut	23	Possible matches	Host	29	0	0	20909
+85	SeqOut	24	Possible matches	Tissue type	4	0	0	10525
+85	SeqOut	25	Possible matches	Cell type	0	0	0	10713
+85	SeqOut	26	Possible matches	Disease	0	0	0	180
+85	SeqOut	27	Possible matches	Developmental stage	0	0	0	2228
+85	SeqOut	28	Possible matches	Run alias	76	0	0	105705
+85	SeqOut	29	Possible matches	Sample description	180	0	0	143221
+85	SeqOut	30	Possible matches	Canonical accession	180	0	0	153805
+85	SeqOut	31	Possible matches	Study source	180	0	0	153805
+85	SeqOut	32	Possible matches	Study title	180	0	0	156610
+85	SeqOut	33	Possible matches	PMID	41	0	0	90677
+85	SeqOut	34	Possible matches	DOI	41	0	0	90549
+85	SeqOut	35	Possible matches	Journal	41	0	0	88203
+85	SeqOut	36	Possible matches	Citation count	41	0	0	88139
+85	SeqOut	37	Possible matches	First published	86	0	0	146404
+85	SeqOut	38	Possible matches	Study includes single cells	0	0	0	9466
+85	SeqOut	39	Possible matches	Study single-cell modality	0	0	0	4406
+85	SeqOut	40	Possible matches	Study aliases	180	0	0	153805
+85	SeqOut	41	Possible matches	Organism counts	180	0	0	153805
+85	SeqOut	42	Possible matches	Strategy counts	180	0	0	153805
+85	SeqOut	43	Possible matches	Study description	180	0	0	150040
+85	SeqOut	44	Possible matches	Country code	112	0	0	144138
+85	SeqOut	45	Possible matches	SRA runs	179	0	0	151304
+85	SeqOut	46	Possible matches	SRA experiments	179	0	0	151304
+85	SeqOut	47	Possible matches	SRA samples	179	0	0	151304
+85	SeqOut	48	Possible matches	DRA runs	0	0	0	3530
+85	SeqOut	49	Possible matches	DRA experiments	0	0	0	3530
+85	SeqOut	50	Possible matches	DRA samples	0	0	0	3530
+85	SeqOut	51	Possible matches	GSA samples	1	0	0	5240
+85	SeqOut	52	Possible matches	GSA studies	1	0	0	5240
+85	SeqOut	53	Possible matches	GSA study neighbors	1	0	0	3193
+85	SeqOut	54	Possible matches	SeqOut linked studies	33	0	0	61430
+85	Additional information	1	Possible matches	Sample composition	180	0	0	156936
+85	Additional information	2	Possible matches	Species counted	173	0	0	151470
+85	Additional information	3	Possible matches	Fungal sample source	180	0	0	156936
+85	Additional information	4	Possible matches	Sample source evidence	180	0	0	156936
+85	Additional information	5	Possible matches	Composition evidence	180	0	0	156936
+85	Additional information	6	Possible matches	Species evidence	4	0	0	22770
+85	Additional information	7	Possible matches	Run cellular resolution	180	0	0	156936
+85	Additional information	8	Possible matches	Strandedness	180	0	0	156936
+85	Additional information	9	Possible matches	Library selection explained	180	0	0	156936
+85	Additional information	10	Possible matches	RNA enrichment	180	0	0	156936
+85	Additional information	11	Possible matches	Enrichment source	180	0	0	156936
+85	Additional information	12	Possible matches	cDNA priming	180	0	0	156936
+85	Additional information	13	Possible matches	Amplification	180	0	0	156936
+85	Additional information	14	Possible matches	Run assay evidence	180	0	0	156936
+85	Additional information	15	Possible matches	Strandedness evidence	180	0	0	156936
+85	Additional information	16	Possible matches	Enrichment evidence	180	0	0	156936
+85	Additional information	17	Possible matches	Selection evidence	0	0	0	1944
+85	Additional information	18	Possible matches	Prep clues in archive	180	0	0	156936
+85	Additional information	19	Possible matches	Archive evidence	99	0	0	63326
+85	Additional information	20	Possible matches	Library protocol	162	0	0	77837
+85	Additional information	21	Possible matches	Authors	135	0	0	109007
+85	Additional information	22	Possible matches	Composition publication	135	0	0	109007
+85	Additional information	23	Possible matches	Composition article accession	120	0	0	98054
+85	Additional information	24	Possible matches	Article assessment	180	0	0	156936
+85	Additional information	25	Possible matches	Methods check	180	0	0	156936
+85	Additional information	26	Possible matches	Methods comparison	111	0	0	83607
+85	Additional information	27	Possible matches	Prior library review	180	0	0	156936
+85	Additional information	28	Possible matches	Reviewed library prep	0	0	0	10605
+85	Additional information	29	Possible matches	Library paper notes	21	0	0	36587
+85	Additional information	30	Possible matches	Library paper section	17	0	0	33915
+85	Additional information	31	Possible matches	Library article	37	0	0	96139
+85	Additional information	32	Possible matches	Library article accession	22	0	0	81894
+85	Additional information	33	Possible matches	Library platform evidence	22	0	0	60211
+85	Additional information	34	Possible matches	Paper vs. archive	0	0	0	20126
+85	Additional information	35	Possible matches	Library study signal	17	0	0	23490
+85	Additional information	36	Possible matches	Linked BioProject	1	0	0	16083
+85	Additional information	37	Possible matches	Linked archive study	33	0	0	57468
+85	Additional information	38	Possible matches	Linked BioSample	0	0	0	11294
+85	Additional information	39	Possible matches	Linked archive sample	179	0	0	140795
+85	Additional information	40	Possible matches	Linked GEO series	0	0	0	1400
+85	Additional information	41	Possible matches	Sample strain	156	0	0	99901
+85	Additional information	42	Possible matches	Run archive	180	0	0	156936
+85	Additional information	43	Possible matches	Metadata sources	180	0	0	156936
+85	Additional information	44	Possible matches	Review notes	49	0	0	13693
+85	Additional information	45	Possible matches	Correction basis	48	0	0	17689
+85	Additional information	46	Possible matches	Instrument family	180	0	0	156936
+85	Additional information	47	Possible matches	Instrument note	0	0	0	1777
+85	Additional information	48	Possible matches	Read check	180	0	0	156936
+85	Additional information	49	Possible matches	Read evidence	180	0	0	156936
+85	Additional information	50	Possible matches	Depth source	179	0	0	151844
+85	Additional information	51	Possible matches	Depth unit	179	0	0	151844
+85	Additional information	52	Possible matches	SRA spots	179	0	0	151764
+85	Additional information	53	Possible matches	SRA spots with mates	179	0	0	151764
+85	Additional information	54	Possible matches	Depth comparison	180	0	0	156936
+85	Additional information	55	Possible matches	Date source	180	0	0	156936
+85	Additional information	56	Possible matches	Kingdom	180	0	0	156936
+85	Additional information	57	Possible matches	Subkingdom	180	0	0	152913
+85	Additional information	58	Possible matches	NCBI phylum	180	0	0	156623
+85	Additional information	59	Possible matches	Subphylum	180	0	0	155084
+85	Additional information	60	Possible matches	Class	180	0	0	156068
+85	Additional information	61	Possible matches	Subclass	44	0	0	50099
+85	Additional information	62	Possible matches	Order	180	0	0	155820
+85	Additional information	63	Possible matches	Suborder	2	0	0	10437
+85	Additional information	64	Possible matches	Superfamily	0	0	0	266
+85	Additional information	65	Possible matches	Family	180	0	0	154720
+85	Additional information	66	Possible matches	Subfamily	0	0	0	304
+85	Additional information	67	Possible matches	NCBI genus	180	0	0	156179
+85	Additional information	68	Possible matches	Subgenus	0	0	0	10170
+85	Additional information	69	Possible matches	Section	0	0	0	1863
+85	Additional information	70	Possible matches	Species group	34	0	0	12770
+85	Additional information	71	Possible matches	NCBI species	179	0	0	155004
+85	Additional information	72	Possible matches	Subspecies	0	0	0	260
+85	Additional information	73	Possible matches	Variety	0	0	0	336
+85	Additional information	74	Possible matches	Form	0	0	0	283
+85	Additional information	75	Possible matches	Forma specialis	0	0	0	2200
+85	Additional information	76	Possible matches	NCBI strain	15	0	0	10766
+85	Additional information	77	Possible matches	Isolate	0	0	0	181
+85	Additional information	78	Possible matches	Named clades	180	0	0	156936
+85	Additional information	79	Possible matches	Duplicate run IDs	0	0	0	7855
+85	Additional information	80	Possible matches	Duplicate status	180	0	0	156936
+85	Additional information	81	Possible matches	Representative	0	0	0	7855
+85	Additional information	82	Possible matches	Group size	0	0	0	7855
+85	Additional information	83	Possible matches	Match evidence	180	0	0	156936
+85	Additional information	84	Possible matches	Audit notes	180	0	0	800
 86	SeqOut	1	NCBI RunHash	Run accession	151584	0	0	5532
 86	SeqOut	2	NCBI RunHash	Scientific name	151584	0	0	5532
 86	SeqOut	3	NCBI RunHash	Layout	151584	0	0	5532
@@ -8291,13 +8291,13 @@
 86	Additional information	76	NCBI RunHash	NCBI strain	10454	0	0	141292
 86	Additional information	77	NCBI RunHash	Isolate	1	0	0	151583
 86	Additional information	78	NCBI RunHash	Named clades	151584	0	0	5532
-86	Additional information	79	NCBI RunHash	Duplicate run IDs	4973	0	0	148607
+86	Additional information	79	NCBI RunHash	Duplicate run IDs	5586	0	0	148087
 86	Additional information	80	NCBI RunHash	Duplicate status	151584	0	0	5532
-86	Additional information	81	NCBI RunHash	Representative	4973	0	0	148607
-86	Additional information	82	NCBI RunHash	Group size	4973	0	0	148607
+86	Additional information	81	NCBI RunHash	Representative	5586	0	0	148087
+86	Additional information	82	NCBI RunHash	Group size	5586	0	0	148087
 86	Additional information	83	NCBI RunHash	Match evidence	151584	0	0	5532
-86	Additional information	84	NCBI RunHash	Audit notes	2930	0	0	150656
-86	Additional information	85	NCBI RunHash	Review links	754	0	0	150884
+86	Additional information	84	NCBI RunHash	Audit notes	979	0	0	150606
+86	Additional information	85	NCBI RunHash	Possible matches	179	0	0	151406
 87	SeqOut	1	NCBI ReadHash	Run accession	151584	0	0	5532
 87	SeqOut	2	NCBI ReadHash	Scientific name	151584	0	0	5532
 87	SeqOut	3	NCBI ReadHash	Layout	151584	0	0	5532
@@ -8430,294 +8430,294 @@
 87	Additional information	76	NCBI ReadHash	NCBI strain	10454	0	0	141292
 87	Additional information	77	NCBI ReadHash	Isolate	1	0	0	151583
 87	Additional information	78	NCBI ReadHash	Named clades	151584	0	0	5532
-87	Additional information	79	NCBI ReadHash	Duplicate run IDs	4973	0	0	148607
+87	Additional information	79	NCBI ReadHash	Duplicate run IDs	5586	0	0	148087
 87	Additional information	80	NCBI ReadHash	Duplicate status	151584	0	0	5532
-87	Additional information	81	NCBI ReadHash	Representative	4973	0	0	148607
-87	Additional information	82	NCBI ReadHash	Group size	4973	0	0	148607
+87	Additional information	81	NCBI ReadHash	Representative	5586	0	0	148087
+87	Additional information	82	NCBI ReadHash	Group size	5586	0	0	148087
 87	Additional information	83	NCBI ReadHash	Match evidence	151584	0	0	5532
-87	Additional information	84	NCBI ReadHash	Audit notes	2930	0	0	150656
-87	Additional information	85	NCBI ReadHash	Review links	754	0	0	150884
+87	Additional information	84	NCBI ReadHash	Audit notes	979	0	0	150606
+87	Additional information	85	NCBI ReadHash	Possible matches	179	0	0	151406
 87	Additional information	86	NCBI ReadHash	NCBI RunHash	151584	0	0	0
-88	SeqOut	1	submitted MD5	Run accession	21166	0	0	135950
-88	SeqOut	2	submitted MD5	Scientific name	21166	0	0	135950
-88	SeqOut	3	submitted MD5	Layout	21166	0	0	135950
-88	SeqOut	4	submitted MD5	Library selection	21166	0	0	135950
-88	SeqOut	5	submitted MD5	Assay type	21166	0	0	135950
-88	SeqOut	6	submitted MD5	Library source	21166	0	0	135950
-88	SeqOut	7	submitted MD5	Platform	21166	0	0	135950
-88	SeqOut	8	submitted MD5	Instrument model	21166	0	0	135950
-88	SeqOut	9	submitted MD5	Read count	17390	0	0	132608
-88	SeqOut	10	submitted MD5	Base count	17399	0	0	138390
-88	SeqOut	11	submitted MD5	Study accession	21166	0	0	135950
-88	SeqOut	12	submitted MD5	Sample accession	21166	0	0	135950
-88	SeqOut	13	submitted MD5	Experiment accession	21166	0	0	135950
-88	SeqOut	14	submitted MD5	Library name	16220	0	0	103646
-88	SeqOut	15	submitted MD5	Experiment title	21166	0	0	135950
-88	SeqOut	16	submitted MD5	Sample title	21027	0	0	132075
-88	SeqOut	17	submitted MD5	Sample alias	21101	0	0	136015
-88	SeqOut	18	submitted MD5	TaxID	21166	0	0	135938
-88	SeqOut	19	submitted MD5	First public	21166	0	0	135950
-88	SeqOut	20	submitted MD5	Last updated	16623	0	0	128478
-88	SeqOut	21	submitted MD5	Center name	16615	0	0	91423
-88	SeqOut	22	submitted MD5	Country	6261	0	0	80783
-88	SeqOut	23	submitted MD5	Host	962	0	0	40029
-88	SeqOut	24	submitted MD5	Tissue type	436	0	0	30647
-88	SeqOut	25	submitted MD5	Cell type	73	0	0	31553
-88	SeqOut	26	submitted MD5	Disease	0	0	0	21166
-88	SeqOut	27	submitted MD5	Developmental stage	262	0	0	22690
-88	SeqOut	28	submitted MD5	Run alias	715	0	0	125413
-88	SeqOut	29	submitted MD5	Sample description	20887	0	0	122793
-88	SeqOut	30	submitted MD5	Canonical accession	19111	0	0	136929
-88	SeqOut	31	submitted MD5	Study source	19111	0	0	136929
-88	SeqOut	32	submitted MD5	Study title	21166	0	0	135624
-88	SeqOut	33	submitted MD5	PMID	9202	0	0	93341
-88	SeqOut	34	submitted MD5	DOI	9202	0	0	93213
-88	SeqOut	35	submitted MD5	Journal	8200	0	0	92871
-88	SeqOut	36	submitted MD5	Citation count	8200	0	0	92807
-88	SeqOut	37	submitted MD5	First published	11582	0	0	144398
-88	SeqOut	38	submitted MD5	Study includes single cells	3078	0	0	24296
-88	SeqOut	39	submitted MD5	Study single-cell modality	2882	0	0	19628
-88	SeqOut	40	submitted MD5	Study aliases	19111	0	0	136929
-88	SeqOut	41	submitted MD5	Organism counts	19111	0	0	136929
-88	SeqOut	42	submitted MD5	Strategy counts	19111	0	0	136929
-88	SeqOut	43	submitted MD5	Study description	18752	0	0	133882
-88	SeqOut	44	submitted MD5	Country code	17011	0	0	131326
-88	SeqOut	45	submitted MD5	SRA runs	17197	0	0	138254
-88	SeqOut	46	submitted MD5	SRA experiments	17197	0	0	138254
-88	SeqOut	47	submitted MD5	SRA samples	17197	0	0	138254
-88	SeqOut	48	submitted MD5	DRA runs	0	0	0	24516
-88	SeqOut	49	submitted MD5	DRA experiments	0	0	0	24516
-88	SeqOut	50	submitted MD5	DRA samples	0	0	0	24516
-88	SeqOut	51	submitted MD5	GSA samples	3764	0	0	18700
-88	SeqOut	52	submitted MD5	GSA studies	3764	0	0	18700
-88	SeqOut	53	submitted MD5	GSA study neighbors	2138	0	0	19905
-88	SeqOut	54	submitted MD5	SeqOut linked studies	333	0	0	81816
-88	Additional information	1	submitted MD5	Sample composition	21166	0	0	135950
-88	Additional information	2	submitted MD5	Species counted	20934	0	0	130934
-88	Additional information	3	submitted MD5	Fungal sample source	21166	0	0	135950
-88	Additional information	4	submitted MD5	Sample source evidence	21166	0	0	135950
-88	Additional information	5	submitted MD5	Composition evidence	21166	0	0	135950
-88	Additional information	6	submitted MD5	Species evidence	4742	0	0	34280
-88	Additional information	7	submitted MD5	Run cellular resolution	21166	0	0	135950
-88	Additional information	8	submitted MD5	Strandedness	21166	0	0	135950
-88	Additional information	9	submitted MD5	Library selection explained	21166	0	0	135950
-88	Additional information	10	submitted MD5	RNA enrichment	21166	0	0	135950
-88	Additional information	11	submitted MD5	Enrichment source	21166	0	0	135950
-88	Additional information	12	submitted MD5	cDNA priming	21166	0	0	135950
-88	Additional information	13	submitted MD5	Amplification	21166	0	0	135950
-88	Additional information	14	submitted MD5	Run assay evidence	21166	0	0	135950
-88	Additional information	15	submitted MD5	Strandedness evidence	21166	0	0	135950
-88	Additional information	16	submitted MD5	Enrichment evidence	21166	0	0	135950
-88	Additional information	17	submitted MD5	Selection evidence	927	0	0	21076
-88	Additional information	18	submitted MD5	Prep clues in archive	21166	0	0	135950
-88	Additional information	19	submitted MD5	Archive evidence	10022	0	0	64466
-88	Additional information	20	submitted MD5	Library protocol	9644	0	0	79859
-88	Additional information	21	submitted MD5	Authors	15944	0	0	98375
-88	Additional information	22	submitted MD5	Composition publication	15944	0	0	98375
-88	Additional information	23	submitted MD5	Composition article accession	15529	0	0	88222
-88	Additional information	24	submitted MD5	Article assessment	21166	0	0	135950
-88	Additional information	25	submitted MD5	Methods check	21166	0	0	135950
-88	Additional information	26	submitted MD5	Methods comparison	14420	0	0	75975
-88	Additional information	27	submitted MD5	Prior library review	21166	0	0	135950
-88	Additional information	28	submitted MD5	Reviewed library prep	1822	0	0	27947
-88	Additional information	29	submitted MD5	Library paper notes	3696	0	0	50223
-88	Additional information	30	submitted MD5	Library paper section	3470	0	0	47995
-88	Additional information	31	submitted MD5	Library article	10001	0	0	97197
-88	Additional information	32	submitted MD5	Library article accession	9628	0	0	83668
-88	Additional information	33	submitted MD5	Library platform evidence	6541	0	0	68159
-88	Additional information	34	submitted MD5	Paper vs. archive	1342	0	0	38428
-88	Additional information	35	submitted MD5	Library study signal	1648	0	0	41214
-88	Additional information	36	submitted MD5	Linked BioProject	4474	0	0	28123
-88	Additional information	37	submitted MD5	Linked archive study	537	0	0	77446
-88	Additional information	38	submitted MD5	Linked BioSample	710	0	0	30860
-88	Additional information	39	submitted MD5	Linked archive sample	16692	0	0	128755
-88	Additional information	40	submitted MD5	Linked GEO series	0	0	0	22386
-88	Additional information	41	submitted MD5	Sample strain	8259	0	0	104681
-88	Additional information	42	submitted MD5	Run archive	21166	0	0	135950
-88	Additional information	43	submitted MD5	Metadata sources	21166	0	0	135950
-88	Additional information	44	submitted MD5	Review notes	7436	0	0	19905
-88	Additional information	45	submitted MD5	Correction basis	8722	0	0	21327
-88	Additional information	46	submitted MD5	Instrument family	21166	0	0	135950
-88	Additional information	47	submitted MD5	Instrument note	297	0	0	22169
-88	Additional information	48	submitted MD5	Read check	21166	0	0	135950
-88	Additional information	49	submitted MD5	Read evidence	21166	0	0	135950
-88	Additional information	50	submitted MD5	Depth source	17399	0	0	138390
-88	Additional information	51	submitted MD5	Depth unit	17399	0	0	138390
-88	Additional information	52	submitted MD5	SRA spots	17317	0	0	138474
-88	Additional information	53	submitted MD5	SRA spots with mates	17317	0	0	138474
-88	Additional information	54	submitted MD5	Depth comparison	21166	0	0	135950
-88	Additional information	55	submitted MD5	Date source	21166	0	0	135950
-88	Additional information	56	submitted MD5	Kingdom	21166	0	0	135950
-88	Additional information	57	submitted MD5	Subkingdom	20800	0	0	132659
-88	Additional information	58	submitted MD5	NCBI phylum	21148	0	0	135673
-88	Additional information	59	submitted MD5	Subphylum	21148	0	0	134134
-88	Additional information	60	submitted MD5	Class	21148	0	0	135118
-88	Additional information	61	submitted MD5	Subclass	3960	0	0	63253
-88	Additional information	62	submitted MD5	Order	21148	0	0	134870
-88	Additional information	63	submitted MD5	Suborder	764	0	0	29899
-88	Additional information	64	submitted MD5	Superfamily	0	0	0	21252
-88	Additional information	65	submitted MD5	Family	20934	0	0	134198
-88	Additional information	66	submitted MD5	Subfamily	41	0	0	21208
-88	Additional information	67	submitted MD5	NCBI genus	21147	0	0	135231
-88	Additional information	68	submitted MD5	Subgenus	444	0	0	30268
-88	Additional information	69	submitted MD5	Section	80	0	0	22689
-88	Additional information	70	submitted MD5	Species group	920	0	0	31984
-88	Additional information	71	submitted MD5	NCBI species	21136	0	0	134076
-88	Additional information	72	submitted MD5	Subspecies	0	0	0	21246
-88	Additional information	73	submitted MD5	Variety	2	0	0	21318
-88	Additional information	74	submitted MD5	Form	59	0	0	21151
-88	Additional information	75	submitted MD5	Forma specialis	925	0	0	21336
-88	Additional information	76	submitted MD5	NCBI strain	1208	0	0	29366
-88	Additional information	77	submitted MD5	Isolate	0	0	0	21167
-88	Additional information	78	submitted MD5	Named clades	21166	0	0	135950
-88	Additional information	79	submitted MD5	Duplicate run IDs	1701	0	0	24733
-88	Additional information	80	submitted MD5	Duplicate status	21166	0	0	135950
-88	Additional information	81	submitted MD5	Representative	1701	0	0	24733
-88	Additional information	82	submitted MD5	Group size	1701	0	0	24733
-88	Additional information	83	submitted MD5	Match evidence	21166	0	0	135950
-88	Additional information	84	submitted MD5	Audit notes	1576	0	0	22946
-88	Additional information	85	submitted MD5	Review links	146	0	0	21682
-88	Additional information	86	submitted MD5	NCBI RunHash	17107	0	0	138536
-88	Additional information	87	submitted MD5	NCBI ReadHash	17107	0	0	138536
-89	SeqOut	1	submitted bytes	Run accession	22464	0	0	134652
-89	SeqOut	2	submitted bytes	Scientific name	22464	0	0	134652
-89	SeqOut	3	submitted bytes	Layout	22464	0	0	134652
-89	SeqOut	4	submitted bytes	Library selection	22464	0	0	134652
-89	SeqOut	5	submitted bytes	Assay type	22464	0	0	134652
-89	SeqOut	6	submitted bytes	Library source	22464	0	0	134652
-89	SeqOut	7	submitted bytes	Platform	22464	0	0	134652
-89	SeqOut	8	submitted bytes	Instrument model	22464	0	0	134652
-89	SeqOut	9	submitted bytes	Read count	17390	0	0	133906
-89	SeqOut	10	submitted bytes	Base count	17399	0	0	139688
-89	SeqOut	11	submitted bytes	Study accession	22464	0	0	134652
-89	SeqOut	12	submitted bytes	Sample accession	22464	0	0	134652
-89	SeqOut	13	submitted bytes	Experiment accession	22464	0	0	134652
-89	SeqOut	14	submitted bytes	Library name	16240	0	0	104904
-89	SeqOut	15	submitted bytes	Experiment title	22464	0	0	134652
-89	SeqOut	16	submitted bytes	Sample title	22325	0	0	130777
-89	SeqOut	17	submitted bytes	Sample alias	22399	0	0	134717
-89	SeqOut	18	submitted bytes	TaxID	22464	0	0	134640
-89	SeqOut	19	submitted bytes	First public	22464	0	0	134652
-89	SeqOut	20	submitted bytes	Last updated	16623	0	0	129776
-89	SeqOut	21	submitted bytes	Center name	16615	0	0	92721
-89	SeqOut	22	submitted bytes	Country	7559	0	0	79485
-89	SeqOut	23	submitted bytes	Host	962	0	0	41327
-89	SeqOut	24	submitted bytes	Tissue type	436	0	0	31945
-89	SeqOut	25	submitted bytes	Cell type	73	0	0	32851
-89	SeqOut	26	submitted bytes	Disease	0	0	0	22464
-89	SeqOut	27	submitted bytes	Developmental stage	262	0	0	23988
-89	SeqOut	28	submitted bytes	Run alias	715	0	0	126711
-89	SeqOut	29	submitted bytes	Sample description	22185	0	0	121495
-89	SeqOut	30	submitted bytes	Canonical accession	20347	0	0	135755
-89	SeqOut	31	submitted bytes	Study source	20347	0	0	135755
-89	SeqOut	32	submitted bytes	Study title	22464	0	0	134326
-89	SeqOut	33	submitted bytes	PMID	9427	0	0	94189
-89	SeqOut	34	submitted bytes	DOI	9427	0	0	94061
-89	SeqOut	35	submitted bytes	Journal	8425	0	0	93719
-89	SeqOut	36	submitted bytes	Citation count	8425	0	0	93655
-89	SeqOut	37	submitted bytes	First published	12818	0	0	143224
-89	SeqOut	38	submitted bytes	Study includes single cells	3273	0	0	25204
-89	SeqOut	39	submitted bytes	Study single-cell modality	2882	0	0	20926
-89	SeqOut	40	submitted bytes	Study aliases	20347	0	0	135755
-89	SeqOut	41	submitted bytes	Organism counts	20347	0	0	135755
-89	SeqOut	42	submitted bytes	Strategy counts	20347	0	0	135755
-89	SeqOut	43	submitted bytes	Study description	19988	0	0	132708
-89	SeqOut	44	submitted bytes	Country code	18036	0	0	130574
-89	SeqOut	45	submitted bytes	SRA runs	17197	0	0	139552
-89	SeqOut	46	submitted bytes	SRA experiments	17197	0	0	139552
-89	SeqOut	47	submitted bytes	SRA samples	17197	0	0	139552
-89	SeqOut	48	submitted bytes	DRA runs	0	0	0	25814
-89	SeqOut	49	submitted bytes	DRA experiments	0	0	0	25814
-89	SeqOut	50	submitted bytes	DRA samples	0	0	0	25814
-89	SeqOut	51	submitted bytes	GSA samples	5062	0	0	17402
-89	SeqOut	52	submitted bytes	GSA studies	5062	0	0	17402
-89	SeqOut	53	submitted bytes	GSA study neighbors	3015	0	0	19449
-89	SeqOut	54	submitted bytes	SeqOut linked studies	333	0	0	83114
-89	Additional information	1	submitted bytes	Sample composition	22464	0	0	134652
-89	Additional information	2	submitted bytes	Species counted	22218	0	0	129664
-89	Additional information	3	submitted bytes	Fungal sample source	22464	0	0	134652
-89	Additional information	4	submitted bytes	Sample source evidence	22464	0	0	134652
-89	Additional information	5	submitted bytes	Composition evidence	22464	0	0	134652
-89	Additional information	6	submitted bytes	Species evidence	4920	0	0	35222
-89	Additional information	7	submitted bytes	Run cellular resolution	22464	0	0	134652
-89	Additional information	8	submitted bytes	Strandedness	22464	0	0	134652
-89	Additional information	9	submitted bytes	Library selection explained	22464	0	0	134652
-89	Additional information	10	submitted bytes	RNA enrichment	22464	0	0	134652
-89	Additional information	11	submitted bytes	Enrichment source	22464	0	0	134652
-89	Additional information	12	submitted bytes	cDNA priming	22464	0	0	134652
-89	Additional information	13	submitted bytes	Amplification	22464	0	0	134652
-89	Additional information	14	submitted bytes	Run assay evidence	22464	0	0	134652
-89	Additional information	15	submitted bytes	Strandedness evidence	22464	0	0	134652
-89	Additional information	16	submitted bytes	Enrichment evidence	22464	0	0	134652
-89	Additional information	17	submitted bytes	Selection evidence	927	0	0	22374
-89	Additional information	18	submitted bytes	Prep clues in archive	22464	0	0	134652
-89	Additional information	19	submitted bytes	Archive evidence	10375	0	0	65058
-89	Additional information	20	submitted bytes	Library protocol	9644	0	0	81157
-89	Additional information	21	submitted bytes	Authors	16424	0	0	98713
-89	Additional information	22	submitted bytes	Composition publication	16424	0	0	98713
-89	Additional information	23	submitted bytes	Composition article accession	16009	0	0	88560
-89	Additional information	24	submitted bytes	Article assessment	22464	0	0	134652
-89	Additional information	25	submitted bytes	Methods check	22464	0	0	134652
-89	Additional information	26	submitted bytes	Methods comparison	14898	0	0	76317
-89	Additional information	27	submitted bytes	Prior library review	22464	0	0	134652
-89	Additional information	28	submitted bytes	Reviewed library prep	1822	0	0	29245
-89	Additional information	29	submitted bytes	Library paper notes	3865	0	0	51183
-89	Additional information	30	submitted bytes	Library paper section	3634	0	0	48965
-89	Additional information	31	submitted bytes	Library article	10476	0	0	97545
-89	Additional information	32	submitted bytes	Library article accession	10103	0	0	84016
-89	Additional information	33	submitted bytes	Library platform evidence	6903	0	0	68733
-89	Additional information	34	submitted bytes	Paper vs. archive	1367	0	0	39676
-89	Additional information	35	submitted bytes	Library study signal	1812	0	0	42184
-89	Additional information	36	submitted bytes	Linked BioProject	5772	0	0	26825
-89	Additional information	37	submitted bytes	Linked archive study	537	0	0	78744
-89	Additional information	38	submitted bytes	Linked BioSample	710	0	0	32158
-89	Additional information	39	submitted bytes	Linked archive sample	16692	0	0	130053
-89	Additional information	40	submitted bytes	Linked GEO series	0	0	0	23684
-89	Additional information	41	submitted bytes	Sample strain	8259	0	0	105979
-89	Additional information	42	submitted bytes	Run archive	22464	0	0	134652
-89	Additional information	43	submitted bytes	Metadata sources	22464	0	0	134652
-89	Additional information	44	submitted bytes	Review notes	7443	0	0	21189
-89	Additional information	45	submitted bytes	Correction basis	8820	0	0	22429
-89	Additional information	46	submitted bytes	Instrument family	22464	0	0	134652
-89	Additional information	47	submitted bytes	Instrument note	368	0	0	23325
-89	Additional information	48	submitted bytes	Read check	22464	0	0	134652
-89	Additional information	49	submitted bytes	Read evidence	22464	0	0	134652
-89	Additional information	50	submitted bytes	Depth source	17399	0	0	139688
-89	Additional information	51	submitted bytes	Depth unit	17399	0	0	139688
-89	Additional information	52	submitted bytes	SRA spots	17317	0	0	139772
-89	Additional information	53	submitted bytes	SRA spots with mates	17317	0	0	139772
-89	Additional information	54	submitted bytes	Depth comparison	22464	0	0	134652
-89	Additional information	55	submitted bytes	Date source	22464	0	0	134652
-89	Additional information	56	submitted bytes	Kingdom	22464	0	0	134652
-89	Additional information	57	submitted bytes	Subkingdom	22098	0	0	131361
-89	Additional information	58	submitted bytes	NCBI phylum	22446	0	0	134375
-89	Additional information	59	submitted bytes	Subphylum	22440	0	0	132848
-89	Additional information	60	submitted bytes	Class	22440	0	0	133832
-89	Additional information	61	submitted bytes	Subclass	4809	0	0	62853
-89	Additional information	62	submitted bytes	Order	22434	0	0	133596
-89	Additional information	63	submitted bytes	Suborder	1008	0	0	30709
-89	Additional information	64	submitted bytes	Superfamily	0	0	0	22550
-89	Additional information	65	submitted bytes	Family	22208	0	0	132948
-89	Additional information	66	submitted bytes	Subfamily	41	0	0	22506
-89	Additional information	67	submitted bytes	NCBI genus	22433	0	0	133957
-89	Additional information	68	submitted bytes	Subgenus	588	0	0	31278
-89	Additional information	69	submitted bytes	Section	100	0	0	23947
-89	Additional information	70	submitted bytes	Species group	1196	0	0	32730
-89	Additional information	71	submitted bytes	NCBI species	22428	0	0	132790
-89	Additional information	72	submitted bytes	Subspecies	0	0	0	22544
-89	Additional information	73	submitted bytes	Variety	2	0	0	22616
-89	Additional information	74	submitted bytes	Form	59	0	0	22449
-89	Additional information	75	submitted bytes	Forma specialis	933	0	0	22618
-89	Additional information	76	submitted bytes	NCBI strain	1261	0	0	30558
-89	Additional information	77	submitted bytes	Isolate	0	0	0	22465
-89	Additional information	78	submitted bytes	Named clades	22464	0	0	134652
-89	Additional information	79	submitted bytes	Duplicate run IDs	2227	0	0	24979
-89	Additional information	80	submitted bytes	Duplicate status	22464	0	0	134652
-89	Additional information	81	submitted bytes	Representative	2227	0	0	24979
-89	Additional information	82	submitted bytes	Group size	2227	0	0	24979
-89	Additional information	83	submitted bytes	Match evidence	22464	0	0	134652
-89	Additional information	84	submitted bytes	Audit notes	2120	0	0	23156
-89	Additional information	85	submitted bytes	Review links	176	0	0	22920
-89	Additional information	86	submitted bytes	NCBI RunHash	17107	0	0	139834
-89	Additional information	87	submitted bytes	NCBI ReadHash	17107	0	0	139834
-89	Additional information	88	submitted bytes	submitted MD5	21166	0	0	1298
+88	SeqOut	1	submitted MD5	Run accession	23006	0	0	134110
+88	SeqOut	2	submitted MD5	Scientific name	23006	0	0	134110
+88	SeqOut	3	submitted MD5	Layout	23006	0	0	134110
+88	SeqOut	4	submitted MD5	Library selection	23006	0	0	134110
+88	SeqOut	5	submitted MD5	Assay type	23006	0	0	134110
+88	SeqOut	6	submitted MD5	Library source	23006	0	0	134110
+88	SeqOut	7	submitted MD5	Platform	23006	0	0	134110
+88	SeqOut	8	submitted MD5	Instrument model	23006	0	0	134110
+88	SeqOut	9	submitted MD5	Read count	17931	0	0	133366
+88	SeqOut	10	submitted MD5	Base count	17940	0	0	139148
+88	SeqOut	11	submitted MD5	Study accession	23006	0	0	134110
+88	SeqOut	12	submitted MD5	Sample accession	23006	0	0	134110
+88	SeqOut	13	submitted MD5	Experiment accession	23006	0	0	134110
+88	SeqOut	14	submitted MD5	Library name	16489	0	0	104948
+88	SeqOut	15	submitted MD5	Experiment title	23006	0	0	134110
+88	SeqOut	16	submitted MD5	Sample title	22867	0	0	130235
+88	SeqOut	17	submitted MD5	Sample alias	22941	0	0	134175
+88	SeqOut	18	submitted MD5	TaxID	23006	0	0	134098
+88	SeqOut	19	submitted MD5	First public	23006	0	0	134110
+88	SeqOut	20	submitted MD5	Last updated	17163	0	0	129238
+88	SeqOut	21	submitted MD5	Center name	16929	0	0	92635
+88	SeqOut	22	submitted MD5	Country	7770	0	0	79605
+88	SeqOut	23	submitted MD5	Host	1075	0	0	41643
+88	SeqOut	24	submitted MD5	Tissue type	498	0	0	32363
+88	SeqOut	25	submitted MD5	Cell type	139	0	0	33261
+88	SeqOut	26	submitted MD5	Disease	0	0	0	23006
+88	SeqOut	27	submitted MD5	Developmental stage	263	0	0	24528
+88	SeqOut	28	submitted MD5	Run alias	1240	0	0	126203
+88	SeqOut	29	submitted MD5	Sample description	22727	0	0	120953
+88	SeqOut	30	submitted MD5	Canonical accession	20889	0	0	135213
+88	SeqOut	31	submitted MD5	Study source	20889	0	0	135213
+88	SeqOut	32	submitted MD5	Study title	23006	0	0	133784
+88	SeqOut	33	submitted MD5	PMID	9815	0	0	93955
+88	SeqOut	34	submitted MD5	DOI	9815	0	0	93827
+88	SeqOut	35	submitted MD5	Journal	8813	0	0	93485
+88	SeqOut	36	submitted MD5	Citation count	8813	0	0	93421
+88	SeqOut	37	submitted MD5	First published	13360	0	0	142682
+88	SeqOut	38	submitted MD5	Study includes single cells	3274	0	0	25744
+88	SeqOut	39	submitted MD5	Study single-cell modality	2883	0	0	21466
+88	SeqOut	40	submitted MD5	Study aliases	20889	0	0	135213
+88	SeqOut	41	submitted MD5	Organism counts	20889	0	0	135213
+88	SeqOut	42	submitted MD5	Strategy counts	20889	0	0	135213
+88	SeqOut	43	submitted MD5	Study description	20530	0	0	132166
+88	SeqOut	44	submitted MD5	Country code	18490	0	0	130208
+88	SeqOut	45	submitted MD5	SRA runs	17739	0	0	139010
+88	SeqOut	46	submitted MD5	SRA experiments	17739	0	0	139010
+88	SeqOut	47	submitted MD5	SRA samples	17739	0	0	139010
+88	SeqOut	48	submitted MD5	DRA runs	0	0	0	26356
+88	SeqOut	49	submitted MD5	DRA experiments	0	0	0	26356
+88	SeqOut	50	submitted MD5	DRA samples	0	0	0	26356
+88	SeqOut	51	submitted MD5	GSA samples	5062	0	0	17944
+88	SeqOut	52	submitted MD5	GSA studies	5062	0	0	17944
+88	SeqOut	53	submitted MD5	GSA study neighbors	3015	0	0	19991
+88	SeqOut	54	submitted MD5	SeqOut linked studies	706	0	0	82910
+88	Additional information	1	submitted MD5	Sample composition	23006	0	0	134110
+88	Additional information	2	submitted MD5	Species counted	22754	0	0	129134
+88	Additional information	3	submitted MD5	Fungal sample source	23006	0	0	134110
+88	Additional information	4	submitted MD5	Sample source evidence	23006	0	0	134110
+88	Additional information	5	submitted MD5	Composition evidence	23006	0	0	134110
+88	Additional information	6	submitted MD5	Species evidence	4962	0	0	35680
+88	Additional information	7	submitted MD5	Run cellular resolution	23006	0	0	134110
+88	Additional information	8	submitted MD5	Strandedness	23006	0	0	134110
+88	Additional information	9	submitted MD5	Library selection explained	23006	0	0	134110
+88	Additional information	10	submitted MD5	RNA enrichment	23006	0	0	134110
+88	Additional information	11	submitted MD5	Enrichment source	23006	0	0	134110
+88	Additional information	12	submitted MD5	cDNA priming	23006	0	0	134110
+88	Additional information	13	submitted MD5	Amplification	23006	0	0	134110
+88	Additional information	14	submitted MD5	Run assay evidence	23006	0	0	134110
+88	Additional information	15	submitted MD5	Strandedness evidence	23006	0	0	134110
+88	Additional information	16	submitted MD5	Enrichment evidence	23006	0	0	134110
+88	Additional information	17	submitted MD5	Selection evidence	927	0	0	22916
+88	Additional information	18	submitted MD5	Prep clues in archive	23006	0	0	134110
+88	Additional information	19	submitted MD5	Archive evidence	10588	0	0	65174
+88	Additional information	20	submitted MD5	Library protocol	10114	0	0	80759
+88	Additional information	21	submitted MD5	Authors	16832	0	0	98439
+88	Additional information	22	submitted MD5	Composition publication	16832	0	0	98439
+88	Additional information	23	submitted MD5	Composition article accession	16375	0	0	88370
+88	Additional information	24	submitted MD5	Article assessment	23006	0	0	134110
+88	Additional information	25	submitted MD5	Methods check	23006	0	0	134110
+88	Additional information	26	submitted MD5	Methods comparison	15235	0	0	76185
+88	Additional information	27	submitted MD5	Prior library review	23006	0	0	134110
+88	Additional information	28	submitted MD5	Reviewed library prep	1822	0	0	29787
+88	Additional information	29	submitted MD5	Library paper notes	4026	0	0	51403
+88	Additional information	30	submitted MD5	Library paper section	3787	0	0	49201
+88	Additional information	31	submitted MD5	Library article	10864	0	0	97311
+88	Additional information	32	submitted MD5	Library article accession	10448	0	0	83868
+88	Additional information	33	submitted MD5	Library platform evidence	7116	0	0	68849
+88	Additional information	34	submitted MD5	Paper vs. archive	1402	0	0	40148
+88	Additional information	35	submitted MD5	Library study signal	1965	0	0	42420
+88	Additional information	36	submitted MD5	Linked BioProject	5774	0	0	27363
+88	Additional information	37	submitted MD5	Linked archive study	910	0	0	78540
+88	Additional information	38	submitted MD5	Linked BioSample	712	0	0	32696
+88	Additional information	39	submitted MD5	Linked archive sample	17232	0	0	129515
+88	Additional information	40	submitted MD5	Linked GEO series	0	0	0	24226
+88	Additional information	41	submitted MD5	Sample strain	8682	0	0	105675
+88	Additional information	42	submitted MD5	Run archive	23006	0	0	134110
+88	Additional information	43	submitted MD5	Metadata sources	23006	0	0	134110
+88	Additional information	44	submitted MD5	Review notes	7444	0	0	21729
+88	Additional information	45	submitted MD5	Correction basis	8823	0	0	22965
+88	Additional information	46	submitted MD5	Instrument family	23006	0	0	134110
+88	Additional information	47	submitted MD5	Instrument note	368	0	0	23867
+88	Additional information	48	submitted MD5	Read check	23006	0	0	134110
+88	Additional information	49	submitted MD5	Read evidence	23006	0	0	134110
+88	Additional information	50	submitted MD5	Depth source	17940	0	0	139148
+88	Additional information	51	submitted MD5	Depth unit	17940	0	0	139148
+88	Additional information	52	submitted MD5	SRA spots	17859	0	0	139230
+88	Additional information	53	submitted MD5	SRA spots with mates	17859	0	0	139230
+88	Additional information	54	submitted MD5	Depth comparison	23006	0	0	134110
+88	Additional information	55	submitted MD5	Date source	23006	0	0	134110
+88	Additional information	56	submitted MD5	Kingdom	23006	0	0	134110
+88	Additional information	57	submitted MD5	Subkingdom	22640	0	0	130819
+88	Additional information	58	submitted MD5	NCBI phylum	22988	0	0	133833
+88	Additional information	59	submitted MD5	Subphylum	22982	0	0	132306
+88	Additional information	60	submitted MD5	Class	22982	0	0	133290
+88	Additional information	61	submitted MD5	Subclass	4955	0	0	63103
+88	Additional information	62	submitted MD5	Order	22976	0	0	133054
+88	Additional information	63	submitted MD5	Suborder	1014	0	0	31239
+88	Additional information	64	submitted MD5	Superfamily	0	0	0	23092
+88	Additional information	65	submitted MD5	Family	22749	0	0	132408
+88	Additional information	66	submitted MD5	Subfamily	41	0	0	23048
+88	Additional information	67	submitted MD5	NCBI genus	22975	0	0	133415
+88	Additional information	68	submitted MD5	Subgenus	598	0	0	31800
+88	Additional information	69	submitted MD5	Section	100	0	0	24489
+88	Additional information	70	submitted MD5	Species group	1517	0	0	32630
+88	Additional information	71	submitted MD5	NCBI species	22969	0	0	132250
+88	Additional information	72	submitted MD5	Subspecies	0	0	0	23086
+88	Additional information	73	submitted MD5	Variety	2	0	0	23158
+88	Additional information	74	submitted MD5	Form	59	0	0	22991
+88	Additional information	75	submitted MD5	Forma specialis	937	0	0	23152
+88	Additional information	76	submitted MD5	NCBI strain	1293	0	0	31036
+88	Additional information	77	submitted MD5	Isolate	0	0	0	23007
+88	Additional information	78	submitted MD5	Named clades	23006	0	0	134110
+88	Additional information	79	submitted MD5	Duplicate run IDs	2799	0	0	25083
+88	Additional information	80	submitted MD5	Duplicate status	23006	0	0	134110
+88	Additional information	81	submitted MD5	Representative	2799	0	0	25083
+88	Additional information	82	submitted MD5	Group size	2799	0	0	25083
+88	Additional information	83	submitted MD5	Match evidence	23006	0	0	134110
+88	Additional information	84	submitted MD5	Audit notes	674	0	0	22638
+88	Additional information	85	submitted MD5	Possible matches	174	0	0	22838
+88	Additional information	86	submitted MD5	NCBI RunHash	17647	0	0	139296
+88	Additional information	87	submitted MD5	NCBI ReadHash	17647	0	0	139296
+89	SeqOut	1	submitted bytes	Run accession	23006	0	0	134110
+89	SeqOut	2	submitted bytes	Scientific name	23006	0	0	134110
+89	SeqOut	3	submitted bytes	Layout	23006	0	0	134110
+89	SeqOut	4	submitted bytes	Library selection	23006	0	0	134110
+89	SeqOut	5	submitted bytes	Assay type	23006	0	0	134110
+89	SeqOut	6	submitted bytes	Library source	23006	0	0	134110
+89	SeqOut	7	submitted bytes	Platform	23006	0	0	134110
+89	SeqOut	8	submitted bytes	Instrument model	23006	0	0	134110
+89	SeqOut	9	submitted bytes	Read count	17931	0	0	133366
+89	SeqOut	10	submitted bytes	Base count	17940	0	0	139148
+89	SeqOut	11	submitted bytes	Study accession	23006	0	0	134110
+89	SeqOut	12	submitted bytes	Sample accession	23006	0	0	134110
+89	SeqOut	13	submitted bytes	Experiment accession	23006	0	0	134110
+89	SeqOut	14	submitted bytes	Library name	16489	0	0	104948
+89	SeqOut	15	submitted bytes	Experiment title	23006	0	0	134110
+89	SeqOut	16	submitted bytes	Sample title	22867	0	0	130235
+89	SeqOut	17	submitted bytes	Sample alias	22941	0	0	134175
+89	SeqOut	18	submitted bytes	TaxID	23006	0	0	134098
+89	SeqOut	19	submitted bytes	First public	23006	0	0	134110
+89	SeqOut	20	submitted bytes	Last updated	17163	0	0	129238
+89	SeqOut	21	submitted bytes	Center name	16929	0	0	92635
+89	SeqOut	22	submitted bytes	Country	7770	0	0	79605
+89	SeqOut	23	submitted bytes	Host	1075	0	0	41643
+89	SeqOut	24	submitted bytes	Tissue type	498	0	0	32363
+89	SeqOut	25	submitted bytes	Cell type	139	0	0	33261
+89	SeqOut	26	submitted bytes	Disease	0	0	0	23006
+89	SeqOut	27	submitted bytes	Developmental stage	263	0	0	24528
+89	SeqOut	28	submitted bytes	Run alias	1240	0	0	126203
+89	SeqOut	29	submitted bytes	Sample description	22727	0	0	120953
+89	SeqOut	30	submitted bytes	Canonical accession	20889	0	0	135213
+89	SeqOut	31	submitted bytes	Study source	20889	0	0	135213
+89	SeqOut	32	submitted bytes	Study title	23006	0	0	133784
+89	SeqOut	33	submitted bytes	PMID	9815	0	0	93955
+89	SeqOut	34	submitted bytes	DOI	9815	0	0	93827
+89	SeqOut	35	submitted bytes	Journal	8813	0	0	93485
+89	SeqOut	36	submitted bytes	Citation count	8813	0	0	93421
+89	SeqOut	37	submitted bytes	First published	13360	0	0	142682
+89	SeqOut	38	submitted bytes	Study includes single cells	3274	0	0	25744
+89	SeqOut	39	submitted bytes	Study single-cell modality	2883	0	0	21466
+89	SeqOut	40	submitted bytes	Study aliases	20889	0	0	135213
+89	SeqOut	41	submitted bytes	Organism counts	20889	0	0	135213
+89	SeqOut	42	submitted bytes	Strategy counts	20889	0	0	135213
+89	SeqOut	43	submitted bytes	Study description	20530	0	0	132166
+89	SeqOut	44	submitted bytes	Country code	18490	0	0	130208
+89	SeqOut	45	submitted bytes	SRA runs	17739	0	0	139010
+89	SeqOut	46	submitted bytes	SRA experiments	17739	0	0	139010
+89	SeqOut	47	submitted bytes	SRA samples	17739	0	0	139010
+89	SeqOut	48	submitted bytes	DRA runs	0	0	0	26356
+89	SeqOut	49	submitted bytes	DRA experiments	0	0	0	26356
+89	SeqOut	50	submitted bytes	DRA samples	0	0	0	26356
+89	SeqOut	51	submitted bytes	GSA samples	5062	0	0	17944
+89	SeqOut	52	submitted bytes	GSA studies	5062	0	0	17944
+89	SeqOut	53	submitted bytes	GSA study neighbors	3015	0	0	19991
+89	SeqOut	54	submitted bytes	SeqOut linked studies	706	0	0	82910
+89	Additional information	1	submitted bytes	Sample composition	23006	0	0	134110
+89	Additional information	2	submitted bytes	Species counted	22754	0	0	129134
+89	Additional information	3	submitted bytes	Fungal sample source	23006	0	0	134110
+89	Additional information	4	submitted bytes	Sample source evidence	23006	0	0	134110
+89	Additional information	5	submitted bytes	Composition evidence	23006	0	0	134110
+89	Additional information	6	submitted bytes	Species evidence	4962	0	0	35680
+89	Additional information	7	submitted bytes	Run cellular resolution	23006	0	0	134110
+89	Additional information	8	submitted bytes	Strandedness	23006	0	0	134110
+89	Additional information	9	submitted bytes	Library selection explained	23006	0	0	134110
+89	Additional information	10	submitted bytes	RNA enrichment	23006	0	0	134110
+89	Additional information	11	submitted bytes	Enrichment source	23006	0	0	134110
+89	Additional information	12	submitted bytes	cDNA priming	23006	0	0	134110
+89	Additional information	13	submitted bytes	Amplification	23006	0	0	134110
+89	Additional information	14	submitted bytes	Run assay evidence	23006	0	0	134110
+89	Additional information	15	submitted bytes	Strandedness evidence	23006	0	0	134110
+89	Additional information	16	submitted bytes	Enrichment evidence	23006	0	0	134110
+89	Additional information	17	submitted bytes	Selection evidence	927	0	0	22916
+89	Additional information	18	submitted bytes	Prep clues in archive	23006	0	0	134110
+89	Additional information	19	submitted bytes	Archive evidence	10588	0	0	65174
+89	Additional information	20	submitted bytes	Library protocol	10114	0	0	80759
+89	Additional information	21	submitted bytes	Authors	16832	0	0	98439
+89	Additional information	22	submitted bytes	Composition publication	16832	0	0	98439
+89	Additional information	23	submitted bytes	Composition article accession	16375	0	0	88370
+89	Additional information	24	submitted bytes	Article assessment	23006	0	0	134110
+89	Additional information	25	submitted bytes	Methods check	23006	0	0	134110
+89	Additional information	26	submitted bytes	Methods comparison	15235	0	0	76185
+89	Additional information	27	submitted bytes	Prior library review	23006	0	0	134110
+89	Additional information	28	submitted bytes	Reviewed library prep	1822	0	0	29787
+89	Additional information	29	submitted bytes	Library paper notes	4026	0	0	51403
+89	Additional information	30	submitted bytes	Library paper section	3787	0	0	49201
+89	Additional information	31	submitted bytes	Library article	10864	0	0	97311
+89	Additional information	32	submitted bytes	Library article accession	10448	0	0	83868
+89	Additional information	33	submitted bytes	Library platform evidence	7116	0	0	68849
+89	Additional information	34	submitted bytes	Paper vs. archive	1402	0	0	40148
+89	Additional information	35	submitted bytes	Library study signal	1965	0	0	42420
+89	Additional information	36	submitted bytes	Linked BioProject	5774	0	0	27363
+89	Additional information	37	submitted bytes	Linked archive study	910	0	0	78540
+89	Additional information	38	submitted bytes	Linked BioSample	712	0	0	32696
+89	Additional information	39	submitted bytes	Linked archive sample	17232	0	0	129515
+89	Additional information	40	submitted bytes	Linked GEO series	0	0	0	24226
+89	Additional information	41	submitted bytes	Sample strain	8682	0	0	105675
+89	Additional information	42	submitted bytes	Run archive	23006	0	0	134110
+89	Additional information	43	submitted bytes	Metadata sources	23006	0	0	134110
+89	Additional information	44	submitted bytes	Review notes	7444	0	0	21729
+89	Additional information	45	submitted bytes	Correction basis	8823	0	0	22965
+89	Additional information	46	submitted bytes	Instrument family	23006	0	0	134110
+89	Additional information	47	submitted bytes	Instrument note	368	0	0	23867
+89	Additional information	48	submitted bytes	Read check	23006	0	0	134110
+89	Additional information	49	submitted bytes	Read evidence	23006	0	0	134110
+89	Additional information	50	submitted bytes	Depth source	17940	0	0	139148
+89	Additional information	51	submitted bytes	Depth unit	17940	0	0	139148
+89	Additional information	52	submitted bytes	SRA spots	17859	0	0	139230
+89	Additional information	53	submitted bytes	SRA spots with mates	17859	0	0	139230
+89	Additional information	54	submitted bytes	Depth comparison	23006	0	0	134110
+89	Additional information	55	submitted bytes	Date source	23006	0	0	134110
+89	Additional information	56	submitted bytes	Kingdom	23006	0	0	134110
+89	Additional information	57	submitted bytes	Subkingdom	22640	0	0	130819
+89	Additional information	58	submitted bytes	NCBI phylum	22988	0	0	133833
+89	Additional information	59	submitted bytes	Subphylum	22982	0	0	132306
+89	Additional information	60	submitted bytes	Class	22982	0	0	133290
+89	Additional information	61	submitted bytes	Subclass	4955	0	0	63103
+89	Additional information	62	submitted bytes	Order	22976	0	0	133054
+89	Additional information	63	submitted bytes	Suborder	1014	0	0	31239
+89	Additional information	64	submitted bytes	Superfamily	0	0	0	23092
+89	Additional information	65	submitted bytes	Family	22749	0	0	132408
+89	Additional information	66	submitted bytes	Subfamily	41	0	0	23048
+89	Additional information	67	submitted bytes	NCBI genus	22975	0	0	133415
+89	Additional information	68	submitted bytes	Subgenus	598	0	0	31800
+89	Additional information	69	submitted bytes	Section	100	0	0	24489
+89	Additional information	70	submitted bytes	Species group	1517	0	0	32630
+89	Additional information	71	submitted bytes	NCBI species	22969	0	0	132250
+89	Additional information	72	submitted bytes	Subspecies	0	0	0	23086
+89	Additional information	73	submitted bytes	Variety	2	0	0	23158
+89	Additional information	74	submitted bytes	Form	59	0	0	22991
+89	Additional information	75	submitted bytes	Forma specialis	937	0	0	23152
+89	Additional information	76	submitted bytes	NCBI strain	1293	0	0	31036
+89	Additional information	77	submitted bytes	Isolate	0	0	0	23007
+89	Additional information	78	submitted bytes	Named clades	23006	0	0	134110
+89	Additional information	79	submitted bytes	Duplicate run IDs	2799	0	0	25083
+89	Additional information	80	submitted bytes	Duplicate status	23006	0	0	134110
+89	Additional information	81	submitted bytes	Representative	2799	0	0	25083
+89	Additional information	82	submitted bytes	Group size	2799	0	0	25083
+89	Additional information	83	submitted bytes	Match evidence	23006	0	0	134110
+89	Additional information	84	submitted bytes	Audit notes	674	0	0	22638
+89	Additional information	85	submitted bytes	Possible matches	174	0	0	22838
+89	Additional information	86	submitted bytes	NCBI RunHash	17647	0	0	139296
+89	Additional information	87	submitted bytes	NCBI ReadHash	17647	0	0	139296
+89	Additional information	88	submitted bytes	submitted MD5	23006	0	0	0

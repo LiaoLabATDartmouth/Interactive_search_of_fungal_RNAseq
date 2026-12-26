@@ -1,19 +1,19 @@
 # Platform and instrument reference
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-51) · December 25, 2026
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-52) · December 25, 2026
 
 Select **Platform** to narrow the instrument menu. Switch between **Families** and **Exact models** to choose a group or a specific model. The filters, table and CSV use standardized labels. Open a run to see the submitted labels when they differ.
 
-The default view shows 153,109 SeqOut runs. Including additional ENA and duplicate records gives 157,116 accessions. Each instrument belongs to one platform and family.
+The default view shows 152,740 SeqOut runs. Including additional ENA and duplicate records gives 157,116 accessions. Each instrument belongs to one platform and family.
 
 ## Platform totals
 
 | Platform | Default runs | All accessions |
 |---|---:|---:|
-| Illumina | 144,382 | 148,076 |
+| Illumina | 144,040 | 148,076 |
 | DNBSEQ | 3,058 | 3,222 |
-| BGISEQ | 2,721 | 2,819 |
-| ABI SOLiD | 1,211 | 1,220 |
+| BGISEQ | 2,703 | 2,819 |
+| ABI SOLiD | 1,202 | 1,220 |
 | Ion Torrent | 727 | 727 |
 | Element | 549 | 549 |
 | MGISEQ | 355 | 397 |
@@ -21,7 +21,7 @@ The default view shows 153,109 SeqOut runs. Including additional ENA and duplica
 | 454 | 36 | 36 |
 | Complete Genomics | 18 | 18 |
 | GenapSys | 14 | 14 |
-| **Total** | **153,109** | **157,116** |
+| **Total** | **152,740** | **157,116** |
 
 ## How to interpret the labels
 
@@ -49,13 +49,13 @@ The audit compared the archive labels with available ENA, SRA and GSA metadata, 
 | ABI SOLiD | 2 series | 2.0 | 18 | 18 |
 | ABI SOLiD | 3 series | 3 Plus | 28 | 33 |
 | ABI SOLiD | 3 series | 3.0 | 21 | 21 |
-| ABI SOLiD | 4 series | 4 | 556 | 556 |
+| ABI SOLiD | 4 series | 4 | 553 | 556 |
 | ABI SOLiD | 5500 series | 5500 | 155 | 159 |
-| ABI SOLiD | 5500 series | 5500xl | 349 | 349 |
+| ABI SOLiD | 5500 series | 5500xl | 343 | 349 |
 | ABI SOLiD | Unspecified | Unspecified | 84 | 84 |
 | BGISEQ | 2000 | 2000 | 11 | 11 |
 | BGISEQ | 50 | 50 | 15 | 15 |
-| BGISEQ | 500 | 500 | 2,695 | 2,793 |
+| BGISEQ | 500 | 500 | 2,677 | 2,793 |
 | Complete Genomics | Unspecified | Unspecified | 18 | 18 |
 | DNBSEQ | G400 series | G400 | 1,149 | 1,159 |
 | DNBSEQ | G400 series | G400 FAST | 6 | 6 |
@@ -66,29 +66,29 @@ The audit compared the archive labels with available ENA, SRA and GSA metadata, 
 | GenapSys | GS111 | GS111 | 14 | 14 |
 | Helicos | HeliScope | HeliScope | 38 | 38 |
 | Illumina | Genome Analyzer series | Genome Analyzer | 443 | 446 |
-| Illumina | Genome Analyzer series | Genome Analyzer II | 998 | 1,009 |
+| Illumina | Genome Analyzer series | Genome Analyzer II | 996 | 1,009 |
 | Illumina | Genome Analyzer series | Genome Analyzer IIx | 713 | 726 |
 | Illumina | HiScanSQ | HiScanSQ | 185 | 188 |
 | Illumina | HiSeq X series | HiSeq X | 532 | 535 |
 | Illumina | HiSeq X series | HiSeq X Five | 109 | 109 |
-| Illumina | HiSeq X series | HiSeq X Ten | 4,373 | 4,601 |
+| Illumina | HiSeq X series | HiSeq X Ten | 4,307 | 4,601 |
 | Illumina | HiSeq series | HiSeq (model unspecified) | 20 | 20 |
 | Illumina | HiSeq series | HiSeq 1000 | 455 | 468 |
 | Illumina | HiSeq series | HiSeq 1500 | 1,516 | 1,523 |
-| Illumina | HiSeq series | HiSeq 2000 | 19,570 | 19,865 |
-| Illumina | HiSeq series | HiSeq 2500 | 30,007 | 30,426 |
+| Illumina | HiSeq series | HiSeq 2000 | 19,492 | 19,865 |
+| Illumina | HiSeq series | HiSeq 2500 | 29,919 | 30,426 |
 | Illumina | HiSeq series | HiSeq 3000 | 1,261 | 1,270 |
-| Illumina | HiSeq series | HiSeq 4000 | 12,814 | 13,018 |
-| Illumina | MiSeq | MiSeq | 2,825 | 2,854 |
+| Illumina | HiSeq series | HiSeq 4000 | 12,807 | 13,018 |
+| Illumina | MiSeq | MiSeq | 2,824 | 2,854 |
 | Illumina | MiniSeq | MiniSeq | 60 | 60 |
 | Illumina | NextSeq 1000 / 2000 | NextSeq 1000 | 229 | 229 |
 | Illumina | NextSeq 1000 / 2000 | NextSeq 2000 | 1,980 | 1,994 |
-| Illumina | NextSeq 500 / 550 | NextSeq 500 | 19,249 | 19,480 |
+| Illumina | NextSeq 500 / 550 | NextSeq 500 | 19,182 | 19,480 |
 | Illumina | NextSeq 500 / 550 | NextSeq 550 | 4,012 | 4,026 |
 | Illumina | NovaSeq X series | NovaSeq X | 2,036 | 2,080 |
 | Illumina | NovaSeq X series | NovaSeq X Plus | 4,321 | 4,407 |
-| Illumina | NovaSeq series | NovaSeq (model unspecified) | 139 | 159 |
-| Illumina | NovaSeq series | NovaSeq 6000 | 36,503 | 38,551 |
+| Illumina | NovaSeq series | NovaSeq (model unspecified) | 130 | 159 |
+| Illumina | NovaSeq series | NovaSeq 6000 | 36,479 | 38,551 |
 | Illumina | Unspecified | Unspecified | 25 | 25 |
 | Illumina | iSeq 100 | iSeq 100 | 7 | 7 |
 | Ion Torrent | PGM | PGM | 94 | 94 |
@@ -98,4 +98,4 @@ The audit compared the archive labels with available ENA, SRA and GSA metadata, 
 | Ion Torrent | S5 series | S5 XL | 22 | 22 |
 | MGISEQ | 2000 series | 2000 | 15 | 48 |
 | MGISEQ | 2000 series | 2000RS | 340 | 349 |
-| **Total** | | | **153,109** | **157,116** |
+| **Total** | | | **152,740** | **157,116** |
