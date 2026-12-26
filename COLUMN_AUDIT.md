@@ -1,6 +1,8 @@
 # Fungal RNA-seq column audit
 
-25 December 2026 · [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-52) · [Additional column map](Additional_columns_audit.csv) · [54 source fields](SeqOut_fields.csv) · [All 8,722 field comparisons](Column_pairs.tsv)
+This historical review describes the December 25 column layout. The [current catalog](README.md) adds Composition evidence, bringing Additional information to 20 fields. See [all 54 SeqOut fields and their audit counts](SeqOut_fields.csv).
+
+25 December 2026 · [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261226-62) · [Additional column map](Additional_columns_audit.csv) · [54 source fields](SeqOut_fields.csv) · [All 8,722 field comparisons](Column_pairs.tsv)
 
 The browser opens with 14 columns and 152,740 runs. Choose from 54 SeqOut fields and 19 **Additional information** columns. This audit explains how the 89 original additional fields map to the current browser. It includes the latest duplicate decisions and preserves all original SeqOut values.
 

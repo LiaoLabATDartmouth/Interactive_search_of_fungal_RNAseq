@@ -1,55 +1,55 @@
-﻿Position,Menu group,CSV header,Browser label,Visible by default,Default runs filled,Default distinct values,All runs filled,All distinct values
-1,Run & sequencing,run_accession,Run accession,Yes,152740,152740,157116,157116
-2,Run & sequencing,scientific_name,Scientific name,Yes,152740,3175,157116,3201
-3,Run & sequencing,library_layout,Layout,Yes,152740,2,157116,2
-4,Run & sequencing,library_selection,Library selection,Yes,152740,34,157116,34
-5,Run & sequencing,library_strategy,Assay type,Yes,152740,5,157116,5
-6,Run & sequencing,library_source,Library source,Yes,152740,7,157116,7
-7,Run & sequencing,instrument_platform,Platform,Yes,152740,11,157116,11
-8,Run & sequencing,instrument_model,Instrument model,Yes,152740,58,157116,58
-9,Run & sequencing,read_count,Read count,Yes,144329,141944,146222,142070
-10,Run & sequencing,base_count,Base count,Yes,149713,148295,152022,148706
-11,Run & sequencing,study_accession,Study accession,No,152740,18334,157116,18581
-12,Run & sequencing,sample_accession,Sample accession,No,152740,128240,157116,132166
-13,Run & sequencing,experiment_accession,Experiment accession,No,152740,143957,157116,148186
-14,Sample & experiment,library_name,Library name,No,113120,92859,114920,94099
-15,Sample & experiment,experiment_title,Experiment title,No,152740,91365,157116,94869
-16,Sample & experiment,sample_title,Sample title,No,148647,91879,152963,94905
-17,Sample & experiment,sample_alias,Sample alias,No,152675,124152,157051,127682
-18,Sample & experiment,tax_id,TaxID,No,152728,3170,157104,3193
-19,Sample & experiment,first_public,First public,No,152740,2875,157116,2924
-20,Sample & experiment,last_updated,Last updated,No,138838,2187,140558,2193
-21,Sample & experiment,center_name,Center name,No,102160,4843,103487,4886
-22,Sample & experiment,country,Country,No,69271,1705,72139,1709
-23,Sample & experiment,host,Host,No,20474,836,20787,839
-24,Sample & experiment,tissue_type,Tissue type,No,10071,442,10353,444
-25,Sample & experiment,cell_type,Cell type,No,10320,281,10533,283
-26,Sample & experiment,disease,Disease,No,0,0,0,0
-27,Sample & experiment,dev_stage,Developmental stage,No,2018,320,2048,322
-28,Sample & experiment,run_alias,Run alias,No,104292,103154,105677,104316
-29,Sample & experiment,sample_description,Sample description,No,139613,69295,143401,70594
-30,Study & publication,canonical_accession,Canonical accession,No,151245,18211,153985,18374
-31,Study & publication,source,Study source,No,151245,5,153985,5
-32,Study & publication,title,Study title,No,152414,17839,156790,18067
-33,Study & publication,pmid,PMID,No,88789,4361,90579,4406
-34,Study & publication,doi,DOI,No,88661,4351,90451,4396
-35,Study & publication,journal,Journal,No,86856,354,88105,356
-36,Study & publication,citation_count,Citation count,No,86792,313,88041,314
-37,Study & publication,first_published,First published,No,143726,3493,146396,3507
-38,Study & publication,is_single_cell,Study includes single cells,No,9150,2,9286,2
-39,Study & publication,single_cell_modality,Study single-cell modality,No,4215,2,4226,2
-40,Study & publication,aliases,Study aliases,No,151245,17923,153985,18074
-41,Study & publication,organism_counts,Organism counts,No,151245,5259,153985,5282
-42,Study & publication,library_strategy_counts,Strategy counts,No,151245,809,153985,816
-43,Study & publication,description,Study description,No,147546,11169,150220,11316
-44,Study & publication,country_code,Country code,No,141688,78,144182,78
-45,Archive records,sra_runs,SRA runs,No,149590,149590,151482,151482
-46,Archive records,sra_experiments,SRA experiments,No,149590,140843,151482,142628
-47,Archive records,sra_samples,SRA samples,No,149590,125063,151482,126617
-48,Archive records,dra_runs,DRA runs,No,3254,3254,3350,3350
-49,Archive records,dra_experiments,DRA experiments,No,3254,3231,3350,3327
-50,Archive records,dra_samples,DRA samples,No,3254,3049,3350,3145
-51,Archive records,gsa_samples,GSA samples,No,3016,2888,5062,4869
-52,Archive records,gsa_studies,GSA studies,No,3016,255,5062,391
-53,Archive records,gsa_studies.neighbors,GSA study neighbors,No,2298,190,3015,265
-54,Archive records,SeqOut linked studies,SeqOut linked studies,No,60397,3779,61316,3814
+﻿Position,Menu group,CSV header,Browser label,Visible by default,Default runs filled,Default distinct values,All runs filled,All distinct values,All confirmed,All corrected,All unconfirmed with value,All unconfirmed blank,Display changes since v60
+1,Run & sequencing,run_accession,Run accession,Yes,152739,152739,157115,157115,157115,0,0,0,0
+2,Run & sequencing,scientific_name,Scientific name,Yes,152739,3175,157115,3201,151080,4723,1312,0,0
+3,Run & sequencing,library_layout,Layout,Yes,152739,2,157115,2,154139,60,2916,0,0
+4,Run & sequencing,library_selection,Library selection,Yes,152739,34,157115,34,149278,0,7837,0,0
+5,Run & sequencing,library_strategy,Assay type,Yes,152739,5,157115,5,153260,0,3855,0,0
+6,Run & sequencing,library_source,Library source,Yes,152739,7,157115,7,152848,0,4267,0,0
+7,Run & sequencing,instrument_platform,Platform,Yes,152739,11,157115,11,150820,5512,783,0,0
+8,Run & sequencing,instrument_model,Instrument model,Yes,152739,58,157115,58,149785,1163,6167,0,0
+9,Run & sequencing,read_count,Read count,Yes,148714,146303,150729,146478,133993,13771,2965,6386,4508
+10,Run & sequencing,base_count,Base count,Yes,149712,148294,152021,148705,136939,14705,377,5094,0
+11,Run & sequencing,study_accession,Study accession,No,152739,18333,157115,18580,157061,0,54,0,0
+12,Run & sequencing,sample_accession,Sample accession,No,152739,128279,157115,132205,156925,71,119,0,41
+13,Run & sequencing,experiment_accession,Experiment accession,No,152739,143956,157115,148185,157115,0,0,0,0
+14,Sample & experiment,library_name,Library name,No,113119,92858,114919,94098,109471,0,5448,42196,0
+15,Sample & experiment,experiment_title,Experiment title,No,152739,91365,157115,94869,146017,0,11098,0,0
+16,Sample & experiment,sample_title,Sample title,No,148647,91918,152963,94944,139945,2840,10178,4152,40
+17,Sample & experiment,sample_alias,Sample alias,No,152674,124190,157050,127720,141996,850,14204,65,39
+18,Sample & experiment,tax_id,TaxID,No,152727,3170,157103,3193,146814,9909,380,12,0
+19,Sample & experiment,first_public,First public,No,152739,2874,157115,2924,142955,4036,10124,0,0
+20,Sample & experiment,last_updated,Last updated,No,148824,2330,151117,2337,136715,10560,3842,5998,10560
+21,Sample & experiment,center_name,Center name,No,109981,5412,111681,5478,103194,8195,292,45434,8195
+22,Sample & experiment,country,Country,No,73317,1806,76382,1814,38649,4266,33467,80733,4266
+23,Sample & experiment,host,Host,No,21884,887,22226,892,16594,1439,4193,134889,1439
+24,Sample & experiment,tissue_type,Tissue type,No,10704,481,11177,486,10315,824,38,145938,824
+25,Sample & experiment,cell_type,Cell type,No,11709,324,12084,327,10524,1551,9,145031,1551
+26,Sample & experiment,disease,Disease,No,0,0,0,0,0,0,0,157115,0
+27,Sample & experiment,dev_stage,Developmental stage,No,2150,333,2246,341,1964,198,84,154869,198
+28,Sample & experiment,run_alias,Run alias,No,138894,136918,141143,138831,105286,35469,388,15972,35469
+29,Sample & experiment,sample_description,Sample description,No,143159,72138,147239,73675,136380,3847,7012,9876,3847
+30,Study & publication,canonical_accession,Canonical accession,No,151244,18210,153984,18373,153964,0,20,3131,0
+31,Study & publication,source,Study source,No,151244,5,153984,5,153914,0,70,3131,0
+32,Study & publication,title,Study title,No,152735,17870,157111,18098,148265,1247,7599,4,322
+33,Study & publication,pmid,PMID,No,90317,4396,92123,4442,82914,2697,6646,64858,2124
+34,Study & publication,doi,DOI,No,90289,4393,92095,4439,82592,3019,6618,64886,2224
+35,Study & publication,journal,Journal,No,90481,354,92292,356,80794,4817,6815,64689,4817
+36,Study & publication,citation_count,Citation count,No,86346,310,87595,311,8698,446,78897,69074,446
+37,Study & publication,first_published,First published,No,143725,3493,146395,3507,3177,0,143218,10720,0
+38,Study & publication,is_single_cell,Study includes single cells,No,9150,2,9286,2,760,0,8526,147829,0
+39,Study & publication,single_cell_modality,Study single-cell modality,No,4215,2,4226,2,760,0,3466,152889,0
+40,Study & publication,aliases,Study aliases,No,151244,17922,153984,18073,139785,0,14199,3131,0
+41,Study & publication,organism_counts,Organism counts,No,151244,5259,153984,5282,32696,0,121288,3131,0
+42,Study & publication,library_strategy_counts,Strategy counts,No,151244,809,153984,816,0,0,153984,3131,0
+43,Study & publication,description,Study description,No,147545,11168,150219,11315,132842,0,17377,6896,0
+44,Study & publication,country_code,Country code,No,141687,78,144181,78,0,0,144181,12934,0
+45,Archive records,sra_runs,SRA runs,No,149589,149589,151481,151481,0,0,151481,5634,0
+46,Archive records,sra_experiments,SRA experiments,No,149589,140842,151481,142627,0,0,151481,5634,0
+47,Archive records,sra_samples,SRA samples,No,149589,125062,151481,126616,0,0,151481,5634,0
+48,Archive records,dra_runs,DRA runs,No,3254,3254,3350,3350,0,0,3350,153765,0
+49,Archive records,dra_experiments,DRA experiments,No,3254,3231,3350,3327,0,0,3350,153765,0
+50,Archive records,dra_samples,DRA samples,No,3254,3049,3350,3145,0,0,3350,153765,0
+51,Archive records,gsa_samples,GSA samples,No,3016,2888,5062,4869,0,0,5062,152053,0
+52,Archive records,gsa_studies,GSA studies,No,3016,255,5062,391,0,0,5062,152053,0
+53,Archive records,gsa_studies.neighbors,GSA study neighbors,No,2298,190,3015,265,0,0,3015,154100,0
+54,Archive records,SeqOut linked studies,SeqOut linked studies,No,60396,3778,61315,3813,0,0,61315,95800,0
