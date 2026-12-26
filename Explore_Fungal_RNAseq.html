@@ -463,6 +463,55 @@ body{gap:11px}
  .search43 .find{grid-column:1/-1;grid-row:2}
  .search43 .find input{border-radius:8px}
 }
+/* The taxonomy and the data filters use independent rows. */
+section.filters,section.filters.flex46{display:flex;flex-direction:column;align-items:stretch;min-width:0;max-width:none}
+#filterStrip49{display:flex;min-width:0;align-items:end;gap:6px;margin:-4px}
+#filterRow49{display:flex;align-items:flex-end;gap:clamp(8px,.68vw,14px);flex:1;min-width:0;padding:4px;overflow-x:auto;overscroll-behavior-x:contain;scroll-padding-inline:4px;scrollbar-width:none}
+#filterRow49::-webkit-scrollbar{display:none}
+#filterRow49>label{flex:1 0 max-content;max-width:210px;grid-template-columns:auto;white-space:nowrap;scroll-margin:0}
+#filterRow49>label>span:first-child{grid-area:1/1;max-width:100%}
+#filterRow49>label.added46>span:first-child{max-width:100%;padding-right:21px}
+#filterRow49>label::before{content:attr(data-prompt);grid-area:2/1;visibility:hidden;pointer-events:none;font-size:var(--filter-control-size);font-weight:400;letter-spacing:-.01em;padding-right:38px}
+#filterRow49 .choice{grid-area:2/1;contain:inline-size}
+#filterRow49 .current{min-width:0}
+#filterRow49 .current>span:first-child{flex:1 1 auto}
+#filterStrip49 .pan49{flex:none;justify-content:center;align-items:center;height:35px;width:29px;padding:0;margin-block:4px;color:#11665e;background:#fff;border:1px solid #afcfc7;border-radius:8px}
+#filterStrip49 .pan49:not(:disabled):hover{background:#e0f2eb}
+#filterStrip49 .pan49:disabled{opacity:.45}
+#prevFilters49{margin-left:4px}
+#nextFilters49{margin-right:4px}
+#filterStrip49[hidden],#filterStrip49 .pan49[hidden],#filterRow49>label[hidden]{display:none}
+@media(max-width:1490px){
+ #filterRow49{gap:7px}
+ #filterRow49 .choice .current{padding:0 7px;gap:3px}
+ #filterRow49 .choice .current::after{margin-left:2px}
+ #filterRow49>label::before{padding-right:31px}
+}
+@media(max-width:1320px){
+ #filterRow49{gap:5px}
+ #filterRow49 .choice .current{padding:0 6px;gap:2px}
+ #filterRow49 .choice .current::after{margin-left:1px}
+ #filterRow49>label::before{padding-right:26px}
+}
+@media(max-width:970px){
+ #filterRow49{gap:9px}
+ #filterRow49>label{min-width:120px}
+ #filterRow49>label::before{padding-right:39px}
+ #filterRow49 .choice .current{padding:0 10px;gap:5px}
+ #filterStrip49 .pan49,#filterRow49 .choice{height:38px}
+ #filterStrip49 .pan49{width:31px}
+}
+
+#filterStrip49.paging49 #filterRow49{scroll-snap-type:x mandatory}
+#filterStrip49.paging49 #filterRow49>label{flex:0 0 var(--field-width);min-width:0;max-width:none;scroll-snap-align:start}
+#filterStrip49.paging49 .choice{width:100%}
+@media(max-width:575px){
+ #filterStrip49{gap:4px}
+ #filterRow49{gap:6px}
+ #filterRow49>label::before{padding-right:28px}
+ #filterRow49 .choice .current{padding-inline:6px;gap:2px}
+ #filterRow49 .choice .current::after{margin-left:1px}
+}
 </style>
 </head>
 <body>
@@ -535,6 +584,9 @@ body{gap:11px}
 </dialog>
 <section class="filters" aria-label="Filter runs">
 <div id="rankbar" role="group" aria-label="Filter by NCBI taxonomic rank"><strong>Taxonomy</strong></div>
+<div id="filterStrip49">
+<button type="button" class="pan49" hidden id="prevFilters49" aria-controls="filterRow49" aria-label="Show earlier filters" title="Show earlier filters"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3 5 8l5 5"/></svg></button>
+<div id="filterRow49" role="group" aria-label="Run filters">
 <label><span>Sample composition</span><select id="scope"><option value="">All compositions</option></select></label>
 <label><span>Composition evidence</span><select id="scopeBadge"><option value="">All evidence</option></select></label>
 <label><span>Fungal sample source</span><select id="sampleSource"><option value="">All sample sources</option></select></label>
@@ -550,6 +602,9 @@ body{gap:11px}
 
 <label><span>RNA enrichment</span><select id="enrichment"><option value="">All RNA fractions</option></select></label>
 
+</div>
+<button type="button" class="pan49" hidden id="nextFilters49" aria-controls="filterRow49" aria-label="Show more filters" title="Show more filters"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg></button>
+</div>
 </section>
 <section id="picker" role="dialog" aria-labelledby="pickTitle" aria-describedby="pickHint" hidden>
   <div class="picktop"><h2 id="pickTitle"></h2><button type="button" id="pickClear" class="plain">Clear</button></div>
@@ -2128,6 +2183,55 @@ const review30="0033000000000000000033333333000000000000000000110000000000000000
 const paperLabels30=["","No linked paper found","We found a paper but no RNA-seq methods for this sample","Methods checked, but the fungal species count is unclear"];
 // The column selector and the filter layout share the same audited headings.
 // Each optional field gets a control only after the user selects it.
+const filterStrip49=el('filterStrip49'),filterRow49=el('filterRow49');
+const prevFilters49=el('prevFilters49'),nextFilters49=el('nextFilters49');
+function updateStrip49(){
+ filterStrip49.hidden=!filterRow49.querySelector('label:not([hidden])');
+ if(filterStrip49.hidden)return;
+ // Find out whether the full set fits, without reserving space for the arrows.
+ filterStrip49.classList.remove('paging49');
+ prevFilters49.hidden=nextFilters49.hidden=true;
+ if(filterRow49.scrollWidth>filterRow49.clientWidth){
+  // Size a page to a whole number of fields. Swipes and arrow clicks stop at field boundaries.
+  const min=Math.ceil(Math.max(...Array.from(filterRow49.children,node=>node.getBoundingClientRect().width)));
+  prevFilters49.hidden=nextFilters49.hidden=false;
+  const style=getComputedStyle(filterRow49),gap=parseFloat(style.columnGap);
+  const space=filterRow49.getBoundingClientRect().width-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+  const count=Math.max(1,Math.floor((space+gap)/(min+gap)));
+  filterRow49.style.setProperty('--field-width',((space+gap)/count-gap)+'px');
+  filterStrip49.classList.add('paging49')
+ }
+ updateArrows49()
+}
+function updateArrows49(){
+ prevFilters49.disabled=filterRow49.scrollLeft<1;
+ nextFilters49.disabled=filterRow49.scrollLeft+filterRow49.clientWidth>=filterRow49.scrollWidth-1
+}
+function pan49(dir){
+ closePicker();
+ const rect=filterRow49.getBoundingClientRect();
+ const fields=Array.from(filterRow49.children).filter(x=>!x.hidden).map(x=>x.getBoundingClientRect());
+ const edge=dir>0?fields.find(r=>r.right>rect.right-3):fields.reverse().find(r=>r.left<rect.left+3);
+ if(!edge)return;
+ filterRow49.scrollBy({left:dir>0?edge.left-rect.left-4:edge.right-rect.right+4,
+  behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+}
+function prepareStrip49(){
+ prevFilters49.onclick=()=>pan49(-1);
+ nextFilters49.onclick=()=>pan49(1);
+ filterRow49.addEventListener('scroll',()=>{
+  updateArrows49();
+  if(opened&&filterRow49.contains(opened.button))positionPicker()
+ },{passive:true});
+ filterRow49.addEventListener('focusin',e=>{
+  if(!e.target.matches('button'))return;
+  const item=e.target.closest('label'),b=item.getBoundingClientRect(),r=filterRow49.getBoundingClientRect();
+  if(b.left<r.left||b.right>r.right)item.scrollIntoView({block:'nearest',inline:'nearest'})
+ });
+ const observer=new ResizeObserver(updateStrip49);
+ observer.observe(filterStrip49);
+ updateStrip49()
+}
 const fields46=new Map(),shortcuts46=[];
 const existing46=new Map([[38,'layout'],[40,'strategy'],[42,'platform'],[43,'instrument'],[61,'scope'],[130,'sampleSource'],[108,'assay'],[106,'strand'],[112,'enrichment']]);
 const choice46=new Set([39,41,148,151,152,114,54,55,178]);
@@ -2288,6 +2392,7 @@ function setShown46(e,show){
 function updateLayout46(){
  const customized=allFields46().some(e=>e.shown!==e.initial);
  filterGrid46.classList.toggle('flex46',customized);
+ updateStrip49();
  refresh()
 }
 async function applyChooser46(){
@@ -2313,7 +2418,7 @@ function mount46(e){
  const wrap=mk('label',null,'added46'),name=mk('span',e.name);
  wrap.dataset.source=e.source;
  wrap.append(name);helpFor(name,optionalHelp47[e.c]);wrap.hidden=true;
- filterGrid46.append(wrap);e.wrap=wrap;
+ filterRow49.append(wrap);e.wrap=wrap;
  if(e.kind==='choice'){
   const node=mk('select');node.id=e.id;
   node.append(new Option('All values',''));wrap.append(node);
@@ -2362,6 +2467,7 @@ function registerFacet46(node,readyCodes){
   const keys=col.d.map(x=>index.get(id==='year'?x?.slice(0,4):normalize(id,x))||0);
   codes=(opts.length>65535?Uint32Array:Uint16Array).from(all,r=>keys[col.i?col.i[r]:r]);
   }
+  if(node.parentElement.parentElement===filterRow49)node.parentElement.dataset.prompt=base[0];
   const label=node.parentElement.firstElementChild.textContent;
   node.setAttribute('aria-label',label);
   node.multiple=true;node.hidden=true;node.selectedIndex=-1;
@@ -3693,7 +3799,7 @@ async function start(){
  rawBacking=Object.fromEntries(Object.entries(rawRestore).map(([k,c])=>[k,cols[c]]));all=Array.from({length:data.count},(_,i)=>i);
  // Keep the raw backing intact for evidence and source export. Normalize only the derived assessment labels.
  for(const c of [69,73])cols[c]={...cols[c],d:cols[c].d.map(x=>['Unresolved','Unclear'].includes(x)?'Unknown':x)};
- await prepareCatalog();await initChecks();await sampleChecks();registerRawViews();await moreProof();await loadAuthors43();await loadArchives48();makeGroups();bindColumnControls();createFilters();setupTaxonomy();initHelp();await loadIndex46();installSearch43();configure46();
+ await prepareCatalog();await initChecks();await sampleChecks();registerRawViews();await moreProof();await loadAuthors43();await loadArchives48();makeGroups();bindColumnControls();createFilters();setupTaxonomy();initHelp();await loadIndex46();installSearch43();configure46();prepareStrip49();
  for(const f of facets)f.node.onchange=()=>{
   const {node}=f;
   groupFocus=null;el('groupbar').hidden=true;
@@ -3706,7 +3812,7 @@ async function start(){
   closePicker();groupFocus=null;el('groupbar').hidden=true;
   for(const f of facets){f.node.selectedIndex=-1;f.showModels=false}
   el('q').value=el('searchField').value='';syncSearch43();defaults();
-  order=7;dir=-1;el('scroll').scrollLeft=0;refresh()
+  order=7;dir=-1;el('scroll').scrollLeft=0;filterRow49.scrollLeft=0;refresh()
  };
 
  el('per').onchange=()=>{const n=Number(el('per').value);page=Math.floor(page*per/n);per=n;paint()};
