@@ -1,6 +1,6 @@
 # Platform and instrument reference
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-58) · December 25, 2026
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261226-59) · December 25, 2026
 
 Select **Platform** to narrow the instrument menu. Switch between **Families** and **Exact models** to choose a group or a specific model. The filters, table and CSV use standardized labels. Open a run to see the submitted labels when they differ.
 

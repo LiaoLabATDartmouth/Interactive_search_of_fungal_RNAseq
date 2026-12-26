@@ -551,7 +551,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <body>
 <header><div class="meta">
 <svg class="logo" viewBox="0 0 56 56" aria-hidden="true"><rect x="1" y="1" width="54" height="54" rx="14" fill="#dceee6"/><g stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round"><path d="M10 28Q11 11 28 11Q44 11 46 28Q28 35 10 28Z" fill="#fbfdfa"/><path d="M10 28Q26 21 46 28M20 26L26 30M15 27L23 30M28 26V31M35 26L30 30M40 27L33 30M25 32Q25 39 21 44Q28 46 35 44Q31 39 31 32M18 21Q20 16 26 16"/></g></svg>
-<div><h1>Fungal <span style="white-space:nowrap">RNA-seq</span></h1><p class="subtitle">Last updated 25 Dec 2026</p></div></div>
+<div><h1>Fungal <span style="white-space:nowrap">RNA-seq</span></h1><p class="subtitle">Last updated 26 Dec 2026</p></div></div>
 <div class="search43" role="search"><select id="searchField" aria-label="Search field" disabled></select><label class="find"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" placeholder="Search all fields, including hidden columns" aria-label="Search all run metadata" autocomplete="off"></label><button id="advancedButton47" type="button" aria-haspopup="dialog" aria-controls="advanced47" disabled>Advanced</button></div>
 <div class="action"><button id="about"><span>Explanations</span></button><button id="download" class="main" disabled><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10 2v11M5 8l5 5 5-5M3 13v4h14v-4"/></svg><span id="exportText">Export CSV</span></button></div>
 </header>
@@ -602,7 +602,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <dialog id="filterMenu46" aria-labelledby="filterHeading46" aria-describedby="filterHelp46">
  <div class="dhead"><h2 id="filterHeading46">Add filters</h2><button class="close" aria-label="Close">×</button></div>
  <div class="filterSearch46">
-  <p id="filterHelp46">Choose categories to filter your runs. Use <b>Taxonomy</b> for species and <button type="button" id="searchInstead47">Advanced search</button> for strain labels, authors, papers, protocols and numeric ranges.</p>
+  <p id="filterHelp46">Choose categories to filter your runs. Use <b>Taxonomy</b> for species and <b>Sample strain</b> for submitted strain labels. Use <button type="button" id="searchInstead47">Advanced search</button> for authors, papers, protocols and numeric ranges.</p>
   <input id="findFilters46" type="search" placeholder="Find a filter by column name or CSV header" aria-label="Find a filter" autocomplete="off" autofocus>
  </div>
  <div id="quick46"><button id="toSeq46" type="button">SeqOut</button><button id="toExtra46" type="button">Additional information</button></div>
@@ -679,9 +679,9 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <p>Each row is one sequencing run. Click a row for its full record, including hidden fields. Open any filter for its definition, or hover over a label or column heading. Within a filter, a run can match any selected value. Different filters apply together. Select a heading to sort. To find one run by its ID, choose <b>Run accession</b> or enter <code>run=SRR6503046</code>.</p>
 <h3>How do I combine searches?</h3>
 <p>Select <b>Advanced</b> to build a search, or type directly into the search bar. <b>AND</b> requires both conditions. <b>OR</b> accepts either. AND runs first unless you use parentheses. Put phrases and literal words such as “and” in double quotes. Search ignores capitalization. Use <b>:</b> to search within a field and <b>=</b> to match a whole value.</p>
-<p>Try <code>author:Cramer AND species:"Aspergillus fumigatus"</code> or <code>(protocol:"Ribo-Zero" OR protocol:"RiboMinus") AND gb&gt;=1</code>. A field chosen beside the search bar applies to terms without a field name. General search covers all 54 SeqOut columns, all 19 Additional information columns and the fields in the detailed CSV. It includes hidden columns. A run ID can also match a reference in another record, such as a duplicate link. Your browser scans the catalog locally and shows progress for new searches.</p>
+<p>Try <code>author:Cramer AND species:"Aspergillus fumigatus"</code> or <code>(protocol:"Ribo-Zero" OR protocol:"RiboMinus") AND gb&gt;=1</code>. A field chosen beside the search bar applies to terms without a field name. General search covers all 54 SeqOut columns, all 20 Additional information columns and the fields in the detailed CSV. It includes hidden columns. A run ID can also match a reference in another record, such as a duplicate link. Your browser scans the catalog locally and shows progress for new searches.</p>
 <h3>Where should I look for a strain?</h3>
-<p>Use <b>Taxonomy → Species</b> for named fungi, including members of a mixture. <b>NCBI strain</b> uses formal taxonomy entries. The submitted <b>Sample strain</b> can identify many more runs. Use <code>sample_strain=SC5314</code> for the exact label or <code>strain:SC5314</code> to include mentions in either strain field, including possible derivatives and mixtures.</p>
+<p>Use <b>Taxonomy → Species</b> for named fungi, including members of a mixture. <b>NCBI strain</b> uses formal taxonomy entries. To select several submitted labels, choose <b>Add filters → Sample strain → Apply filters</b>. Search for a label, check it and search again. Each run needs to match only one selected label. Capitalization and spaces at either end are ignored. Use <code>sample_strain=SC5314</code> for the exact label or <code>strain:SC5314</code> to include mentions in either strain field, including possible derivatives and mixtures.</p>
 <p>Keep <b>Reported fungal species</b> in the table to see which fungi were identified, and <b>NCBI lineage</b> to review the submitted taxon’s ranks. A single name cannot establish sample purity.</p>
 <h3>How do I add a filter?</h3>
 <p>Under <b>Columns to filter</b>, choose <b>Add filters</b>. Search both lists by column name or CSV header. Check the fields you want, choose <b>Apply filters</b>, then set the values above the table. A column can stay hidden while you filter on it. <b>Columns to display</b> controls the table and regular CSV.</p>
@@ -695,7 +695,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <p>Open a run and expand <b>Additional information · Publications</b> for the authors and a link to each paper. To include names in the table and CSV, choose <b>Additional information → Publications → Authors</b>. The search works even when the column is hidden.</p>
 <p>We found bylines for all 106,811 default runs with linked papers. The other 45,929 have no linked paper in this catalog. A paper can reuse published data, so the authors may differ from the people who submitted the run. Some publication records list only initials or omit contributors.</p>
 <h3>Display options and colors</h3>
-<p>Choose columns from <b>SeqOut</b> (54 fields) and <b>Additional information</b> (19 fields). Search by name and check any combination. <b>Select all</b> and <b>Select none</b> apply to the entire open menu, even during a search. The selected columns appear in the table and CSV. Click a row to see the full record.</p>
+<p>Choose columns from <b>SeqOut</b> (54 fields) and <b>Additional information</b> (20 fields). Search by name and check any combination. <b>Select all</b> and <b>Select none</b> apply to the entire open menu, even during a search. The selected columns appear in the table and CSV. Click a row to see the full record.</p>
 <p><b>Reset default views</b> restores the first 10 SeqOut columns, from Run accession through Base count, plus Sample composition, Run cellular resolution, Strandedness and RNA enrichment. It keeps your search and filters.</p>
 <p>The table and CSV use corrected SeqOut values, including supported fills and standardized labels. Open a run to see the original entries and reasons for changes. The three colors beside <b>SeqOut</b> show which values we could confirm, which remain unconfirmed and which we corrected.</p>
 <p>Duplicate copies and supplementary ENA records are hidden by default. Blue run IDs identify runs whose metadata came from the separate ENA download.</p>
@@ -715,7 +715,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <p>We count a single strain ID as evidence for one strain unless the records suggest a mixture or leave the source unclear. <b>Single species, strain count unknown</b> means we could identify one fungal species but couldn’t tell how many strains were present. <b>Unverified</b> means we couldn’t determine the number of fungal species.</p>
 <p>Under <b>Unverified</b>, we show why the fungal species count remains unclear. Sometimes we found only an abstract or couldn’t match the paper’s RNA-seq methods to the sample. In other cases, we checked the methods and still couldn’t tell which fungi contributed RNA.</p>
 <h3>Does a paper link count as evidence?</h3>
-<p><b>Composition evidence</b> shows which sources we used for that sample. Each run belongs to one group.</p>
+<p><b>Composition evidence</b> shows which sources we used for that sample. Each run belongs to one group. To display the same four categories in the table and CSV, select <b>Composition evidence</b> under <b>Additional information</b>. Open a run for the supporting notes.</p>
 <ul>
 <li><b>From archive only</b> — We used only the sample, experiment or library record in the sequencing archive.</li>
 <li><b>From paper only</b> — We used only the paper’s description of this sample or its experimental group.</li>
@@ -754,7 +754,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <p>Menus rank options by matching run count. Unknown marks an assessment with insufficient evidence. Unspecified is retained for missing archive labels and instrument models. Both sort last. Counts descend within each group, with alphabetical ties. Options return when you broaden your search or filters. To remove a previous choice that no longer matches, click the selected count and uncheck it. Each count in parentheses is for that option alone under your other filters. The total at the bottom of the menu combines your choices and counts each run once. Some records have missing values.</p>
 <h3>How do taxonomic ranks work?</h3>
 <p>The menus include only fungal lineages. Choose a rank in <b>Taxonomy</b> to see its names in descending order by run count. For instance, choose Ascomycota under Phylum, then open Genus. The catalog uses the 24 December 2026 <a href="https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/" target="_blank" rel="noopener">NCBI Taxonomy snapshot</a>. A run can lack a particular rank. These gaps stay blank in exports and appear as dashes in the Taxonomy section.</p>
-<p>Taxonomy covers 22 ranks starting at Kingdom. <b>NCBI strain</b> shows the strain in the recorded lineage. For the label entered by the researchers, select <b>Sample strain</b> in Advanced search. A lineage can include several named clades.</p>
+<p>Taxonomy covers 22 ranks starting at Kingdom. <b>NCBI strain</b> shows the strain in the recorded lineage. For the label entered by the researchers, add the <b>Sample strain</b> filter. A lineage can include several named clades.</p>
 <h3>What is strandedness?</h3>
 <p><b>Stranded</b> means the library preserves which DNA strand the RNA was transcribed from. <b>Unstranded</b> means that information was lost. The <a href="https://github.com/enasequence/webin-xml/blob/master/src/main/resources/uk/ac/ebi/ena/sra/schema/SRA.experiment.xsd#L37-L48" target="_blank" rel="noopener">archive strategy ssRNA-seq</a> indicates strand-specific sequencing. A generic RNA-seq label, read layout or poly(A) selection alone cannot tell you the strand status.</p>
 <p><b>Unknown</b> combines missing, ambiguous and conflicting evidence. Open a run to see which reason applies under <b>Strandedness evidence</b>. For example, 20 default runs report ssRNA-seq alongside a protocol indicating unstranded preparation. They remain unresolved. No raw reads were tested. The column does not establish whether read 1 follows the sense or antisense strand.</p>
@@ -1371,9 +1371,12 @@ function papersFor45(r){
   return [label||doi||pmc||url,url]
  })
 }
+let compositionEvidence59;
 function compact45(rankColumns){
  detailColumns45=detailGroups.flatMap(g=>g[1]);oldHeaders45=detailColumns45.map(heading);
  if(detailColumns45.length!==86||new Set(oldHeaders45).size!==86)throw Error('Detailed export changed');
+ fieldNames[62]='Composition notes';
+ compositionEvidence59=merged45('Composition evidence','Which sources helped identify the fungi in this sample? Open the run to read the notes and follow the source links.',r=>compositionSource(v(basis11,r)));
  fieldNames[member11]='Reported fungal species';
  explain[35]='The archive’s description of how the library was prepared. Search it for kits or methods. A mention alone may refer to another stage of preparation.';
  explain[member11]='Fungi named for this run, including individual species in a mixture when known. A single name alone cannot establish how many species the sample contained.';
@@ -1392,7 +1395,7 @@ function compact45(rankColumns){
  studyIDs45=merged45('Other study IDs','Additional BioProject, study and GEO series accessions. A vertical bar separates distinct IDs.',r=>[...otherLinks45(r,studyFields45).keys()].join(' | '));
  sampleIDs45=merged45('Other sample IDs','Additional BioSample and archive sample accessions. A vertical bar separates distinct IDs.',r=>[...otherLinks45(r,sampleFields45).keys()].join(' | '));
  groups=[
-  ['Composition',[61,sourceColumn22,member11,9,lineage45]],
+  ['Composition',[61,compositionEvidence59,sourceColumn22,member11,9,lineage45]],
   ['Library preparation',[assayColumn,strandColumn,enrichmentColumn,primerColumn,35]],
   ['Publications',[authorColumn,linkedPapers45]],
   ['Archive links',[54,studyIDs45,sampleIDs45]],
@@ -1880,6 +1883,7 @@ function buildLineageCaptions(){
 }
 // The menu uses the corrected display labels. Keep the original archive fields unchanged.
 const optionalHelp47={
+ 9:'Which strain or isolate did the researchers list? Search and check one or more labels. A run matches any selected label, regardless of capitalization.',
  39:'Which preparation step does the archive describe? This label may refer to RNA selection, copying RNA into DNA or making more copies of DNA.',
  41:'What starting material did the archive list? Some labels conflict with the RNA sequencing methods described for the sample.',
  148:'Which archive supplied the study record to SeqOut? A study and its runs can appear in different archives.',
@@ -1991,7 +1995,7 @@ function categoryExplanation(f,opt){
  return filterNotes[f.id]?.[f.base[opt.index]]
 }
 function descriptionFor(id,models=false){
- if(id==='rank-strain')return 'Which strain does NCBI name in its taxonomy? Use Sample strain in Advanced search for labels submitted by researchers, including SC5314.';
+ if(id==='rank-strain')return 'Which strain does NCBI name in its taxonomy? Use the Sample strain filter for labels submitted by researchers, including SC5314.';
  if(optionalHelp47[binds[id]])return optionalHelp47[binds[id]];
  const rank=rankFields.find(f=>f.id===id);
  return rank?rankHelp[rank.rank]||explain[rank.c]:tips[models&&id==='instrument'?'models':id]||explain[binds[id]];
@@ -2000,7 +2004,7 @@ const inputDescriptions=[
  ['Composition source','The badges show whether we used the archive, a paper or both to identify the fungi in this sample.'],
  ['Species counted','Every identified fungal species gets one count per run. Non-fungal partners remain in Species evidence.'],
  ['Species evidence','Evidence for fungal species and context about any identified non-fungal partners. Taxonomy filters use fungal species.'],
- ['Composition paper check','Does the paper describe this sample or its experimental group? Open Composition evidence to see what we found.'],
+ ['Composition paper check','Does the paper describe this sample or its experimental group? See Composition notes for the supporting records.'],
  ['Composition publication','A paper linked to the study. A Paper badge under Sample composition means we used the paper to classify this sample.'],
  ['Matched accession','The identifier that connects this run to a paper, such as a study, project or sample ID.'],
  ['Article assessment','What the paper tells us about this sample and what remains unclear.'],
@@ -2332,7 +2336,7 @@ function prepareStrip49(){
 }
 const fields46=new Map(),shortcuts46=[];
 const existing46=new Map([[38,'layout'],[40,'strategy'],[42,'platform'],[43,'instrument'],[61,'scope'],[130,'sampleSource'],[108,'assay'],[106,'strand'],[112,'enrichment']]);
-const choice46=new Set([39,41,148,151,152,114,54,55]);
+const choice46=new Set([9,39,41,148,151,152,114,54,55]);
 const number46=new Set([44,45,149,64,66]),date46=new Set([137,138,150]);
 const type46=c=>existing46.has(c)?'existing':'choice';
 const chooser46=el('filterMenu46'),filterGrid46=document.querySelector('section.filters');
@@ -2410,6 +2414,7 @@ function refreshControls46(){
  el('filterCount46').textContent=count?fmt(count)+' active':'';
 }
 function configure46(){
+ existing46.set(compositionEvidence59,'scopeBadge');
  for(const [title,columns] of [...rawGroups(),...groups]){
   for(const c of columns){
    if(!existing46.has(c)&&!choice46.has(c))continue;
@@ -2418,11 +2423,11 @@ function configure46(){
    if(e.kind==='existing')attached46(e)
   }
  }
- for(const id of ['scopeBadge','year']){
-  const e={id,kind:'existing',source:id==='scopeBadge'?'extra':'seq',title:'Quick filters'};
+ for(const id of ['year']){
+  const e={id,kind:'existing',source:'seq',title:'Quick filters'};
   attached46(e);e.name=label46(e);shortcuts46.push(e)
  }
- if(fields46.size!==17||[...fields46.keys()].some(c=>!joinedCols.includes(c)))throw Error('Filter inventory mismatch');
+ if(fields46.size!==19||[...fields46.keys()].some(c=>!joinedCols.includes(c)))throw Error('Filter inventory mismatch');
  el('addFilters').onclick=showChooser46;
  el('findFilters46').oninput=searchChooser46;
  el('filterSets46').onchange=counts46;
@@ -2526,6 +2531,59 @@ async function applyChooser46(){
   console.error(err);note.dataset.alert='yes';note.textContent='Could not load these filters. Reopen the catalog and try again.'
  }finally{button.disabled=false}
 }
+// Match the exact-label search, preserving the submitted text in the table and exports.
+function strainOptions59(labels,codes){
+ const groups=new Map(),missing=/^(?:(?:not provided|not applicable|missing|unknown|unspecified|not collected|not available)[ _-]*[0-9]*|not applicable - control empty sample)$/i;
+ for(const r of all){
+  const raw=String(v(9,r)??'').trim();
+  const text=(!raw||missing.test(raw))?'Unknown':raw;
+  const key=text.toLowerCase();
+  let group=groups.get(key);
+  if(!group){
+   group={id:labels.length,n:0,spellings:new Map()};groups.set(key,group);labels.push(text)
+  }
+  const count=(group.spellings.get(text)||0)+1;
+  group.spellings.set(text,count);
+  if(count>group.n){group.n=count;labels[group.id]=text}
+  codes[r]=group.id
+ }
+ const notes=new Map([['Unknown','The submitted record has no strain label or marks it as missing.']]);
+ for(const {id,spellings} of groups.values()){
+  const label=labels[id],others=[...spellings.keys()].filter(x=>x!==label);
+  if(others.length)notes.set(label,'Also recorded as '+others.join(', ')+'.')
+ }
+ return notes
+}
+// Render long menus in batches. The search and Check matches use every matching option.
+let strainList59=null,strainMatches59=[],more59=null;
+function appendStrains59(focus=false){
+ const start=rows.length,fragment=document.createDocumentFragment();
+ more59?.remove();more59=null;
+ for(const entry of strainMatches59.slice(start,start+100))rows.push(optionRow59(opened,entry.opt,fragment));
+ const left=strainMatches59.length-rows.length;
+ if(left){
+  more59=mk('button','Show more strains ('+fmt(left)+' remaining)','plain');
+  more59.type='button';more59.id='moreStrains59';
+  more59.onclick=()=>appendStrains59(true);
+  fragment.append(more59)
+ }
+ choices.append(fragment);
+ if(focus)rows[start]?.input.focus()
+}
+function narrowStrains59(terms,reset){
+ const query=terms.join(' ');
+ if(reset||onlyChecked){
+  strainMatches59=strainList59.filter(o=>(onlyChecked?o.opt.selected:o.available)&&terms.every(term=>o.key.includes(term)));
+  const i=query?strainMatches59.findIndex(o=>o.key===query):-1;
+  if(i>0)strainMatches59.unshift(...strainMatches59.splice(i,1));
+  rows=[];choices.replaceChildren();appendStrains59();
+  exact=i>=0?rows[0]:null
+ }else for(const row of rows)row.input.checked=row.opt.selected;
+ return [strainMatches59.length,Number(strainMatches59.some(o=>o.available&&!o.opt.selected))]
+}
+el('pickChoices').addEventListener('scroll',()=>{
+ if(strainList59&&more59&&choices.scrollTop>0&&choices.scrollHeight-choices.scrollTop-choices.clientHeight<120)appendStrains59()
+});
 function mount46(e){
  const wrap=mk('label',null,'added46'),name=mk('span',e.name);
  wrap.dataset.source=e.source;
@@ -2535,7 +2593,11 @@ function mount46(e){
   const node=mk('select');node.id=e.id;
   node.append(new Option('All values',''));wrap.append(node);
   const index=indexed46?.columns[e.c],values=new Map(),labels=['All values'],codes=new Uint16Array(data.count);
-  if(e.c===54){
+  let strainNotes;
+  if(e.c===9){
+   labels[0]='All strains';node.options[0].textContent=labels[0];
+   strainNotes=strainOptions59(labels,codes)
+  }else if(e.c===54){
    labels[0]='All archives';node.options[0].textContent=labels[0];
    labels.push(...archiveNames48);
    codes.set(archiveMask48)
@@ -2550,6 +2612,7 @@ function mount46(e){
   node.append(fragment);
   binds[node.id]=e.c;
   e.facet=registerFacet46(node,codes);
+  if(strainNotes)e.facet.strainNotes=strainNotes;
   e.facet.archiveMembership=e.c===54;
   e.facet.off46=true;
   e.facet.button.setAttribute('aria-description',optionalHelp47[e.c]);
@@ -2606,6 +2669,7 @@ function renderCounts(f){
  const {node,counts,base,opts,value,badge,button}=f;
  for(let k=0;k<opts.length;k++){
   const o=opts[k],n=counts[k];if(o._n===n)continue;
+  if(f.strainNotes)break;
   o._n=n;o.hidden=k>0&&!n&&+binds[f.id]!==55;o.textContent=base[k]+' ('+fmt(n)+')';
  }
  const chosen=f.chosen;
@@ -2708,7 +2772,7 @@ const picker=el('picker'),finder=el('pickSearch'),choices=el('pickChoices');
 function closePicker(returnFocus=false){
  if(!opened)return;
  const f=opened;opened=null;f.button.setAttribute('aria-expanded','false');
- picker.hidden=true;choices.replaceChildren();rows=[];exact=null;
+ picker.hidden=true;choices.replaceChildren();rows=[];exact=null;strainList59=null;strainMatches59=[];more59=null;
  if(returnFocus)f.button.focus({preventScroll:true})
 }
 function positionPicker(){
@@ -2750,11 +2814,13 @@ function narrow(reset=true){
  const text=terms.join(' ');
  // The normal list only offers positive counts. A previous selection
  // that no longer matches can still be removed from the selected view.
+ let n=0,unchecked=0;
+ if(strainList59)[n,unchecked]=narrowStrains59(terms,reset);
+ else{
  const offered=row=>onlyChecked?(row.input.checked||row.input.indeterminate):row.available||+binds[opened.id]===55;
  const directMatch=text&&rows.find(row=>offered(row)&&row.label===text);
  const matches=text&&!directMatch?rows.filter(row=>offered(row)&&row.aliases?.some(a=>a.key===text)):[];
  exact=directMatch||(matches.length===1?matches[0]:null);
- let n=0,unchecked=0;
  for(const row of rows){
   const direct=terms.every(t=>row.key.includes(t));
   const alias=!direct&&row.aliases?.find(a=>terms.every(t=>a.key.includes(t)));
@@ -2765,6 +2831,7 @@ function narrow(reset=true){
   }else if(row.info)row.info.hidden=true;
   if(match===row.line.hidden)row.line.hidden=!match;
   if(match){n++;if(row.available&&!row.input.checked)unchecked++}
+ }
  }
  el('pickTools').hidden=!terms.length||onlyChecked||!n;
  el('pickMatches').textContent=fmt(n)+(n===1?' match':' matches');
@@ -2779,8 +2846,9 @@ function narrow(reset=true){
 function commitChoices(){
  const f=opened;
  f.node.dispatchEvent(new Event('change',{bubbles:true}));
- if(onlyChecked&&!f.chosen.length){onlyChecked=false;finder.value=''}
- pickSummary();narrow(false);
+ const emptySelection=onlyChecked&&!f.chosen.length;
+ if(emptySelection){onlyChecked=false;finder.value=''}
+ pickSummary();narrow(emptySelection);
 }
 function paperBreakdown(counts){
  const box=mk('small',null,'paperBreakdown');
@@ -2791,6 +2859,28 @@ function paperBreakdown(counts){
   box.append(row)
  }
  return box
+}
+function optionRow59(f,opt,fragment){
+ const dupMenu=+binds[f.id]===55;
+ const searchNotes=f.id==='sampleSource'||f.id==='scope'||!!optionalHelp47[binds[f.id]];
+  const i=opt.index,line=mk('label',null,'pickitem'),input=mk('input'),label=mk('span',f.base[i]),available=f.counts[i]>0,
+   num=mk('span',available||dupMenu?'('+fmt(f.counts[i])+')':'No matches','optioncount');
+  if(dupMenu&&!available){
+   line.classList.add('noMatch56');input.disabled=!opt.selected;
+   line.title='No matching runs under your current search and filters.'
+  }
+  const meaning=f.strainNotes?.get(opt.value)||categoryExplanation(f,opt);
+  if(meaning)label.append(mk('small',meaning,'scopeText'));
+  if(f.id==='scope'&&opt.value==='Unverified'&&available)label.append(paperBreakdown(f.paperCounts));
+
+  input.type='checkbox';input.value=opt.value;input.checked=opt.selected;
+  input.onchange=()=>{
+   opt.selected=input.checked;commitChoices();
+   if(dupMenu&&!available)input.disabled=!opt.selected;
+   if(line.hidden||!line.isConnected)finder.focus({preventScroll:true});
+  };
+  line.append(input,label,num);fragment.append(line);
+  return {line,input,opt,available,caption:label,aliases:f.aliases?.[i],label:f.base[i].toLowerCase(),key:(f.base[i]+' '+opt.value+(searchNotes&&meaning?' '+meaning:'')).toLowerCase()}
 }
 function openPicker(f){
  if(f===opened){closePicker(true);return}
@@ -2806,31 +2896,24 @@ function openPicker(f){
  finder.setAttribute('aria-label','Search '+f.label.toLowerCase()+' options');
  const fragment=document.createDocumentFragment();
  const dupMenu=+binds[f.id]===55;
- const menu=f.opts.slice(1).filter(opt=>dupMenu||f.counts[opt.index]>0||opt.selected);
- menu.sort((a,b)=>optionOrder(f.id,f.base[a.index],f.counts[a.index],f.base[b.index],f.counts[b.index])||a.index-b.index);
- const searchNotes=f.id==='sampleSource'||f.id==='scope'||!!optionalHelp47[binds[f.id]];
+ let menu;
+ if(f.strainNotes){
+  menu=[];
+  for(let i=1;i<f.opts.length;i++){
+   const count=f.counts[i],opt=f.opts[i];
+   if(count||opt.selected)menu.push({opt,count,key:f.base[i].toLowerCase(),available:!!count})
+  }
+  menu.sort((a,b)=>optionOrder(f.id,a.key,a.count,b.key,b.count))
+ }else{
+  menu=f.opts.slice(1).filter(opt=>dupMenu||f.counts[opt.index]>0||opt.selected);
+  menu.sort((a,b)=>optionOrder(f.id,f.base[a.index],f.counts[a.index],f.base[b.index],f.counts[b.index])||a.index-b.index);
+ }
  el('pickHint').textContent=descriptionFor(f.id, f.showModels);
  if(dupMenu)el('pickHint').append(mk('span','Counts include hidden copies and extra ENA runs. Select a status to show all its matches.','dupCounts56'));
- rows=f.id==='instrument'?addModelChoices(f,menu,fragment):menu.map(opt=>{
-  const i=opt.index,line=mk('label',null,'pickitem'),input=mk('input'),label=mk('span',f.base[i]),available=f.counts[i]>0,
-   num=mk('span',available||dupMenu?'('+fmt(f.counts[i])+')':'No matches','optioncount');
-  if(dupMenu&&!available){
-   line.classList.add('noMatch56');input.disabled=!opt.selected;
-   line.title='No matching runs under your current search and filters.'
-  }
-  const meaning=categoryExplanation(f,opt);
-  if(meaning)label.append(mk('small',meaning,'scopeText'));
-  if(f.id==='scope'&&opt.value==='Unverified'&&available)label.append(paperBreakdown(f.paperCounts));
-
-  input.type='checkbox';input.value=opt.value;input.checked=opt.selected;
-  input.onchange=()=>{
-   opt.selected=input.checked;commitChoices();
-   if(dupMenu&&!available)input.disabled=!opt.selected;
-   if(line.hidden)finder.focus({preventScroll:true});
-  };
-  line.append(input,label,num);fragment.append(line);
-  return {line,input,opt,available,caption:label,aliases:f.aliases?.[i],label:f.base[i].toLowerCase(),key:(f.base[i]+' '+opt.value+(searchNotes&&meaning?' '+meaning:'')).toLowerCase()}
- });
+ if(f.strainNotes){
+  strainList59=menu;
+  finder.placeholder='Search strains, e.g. SC5314'
+ }else rows=f.id==='instrument'?addModelChoices(f,menu,fragment):menu.map(opt=>optionRow59(f,opt,fragment));
  choices.replaceChildren(fragment);pickSummary();narrow();
  if(matchMedia('(pointer:coarse)').matches)el('pickDone').focus({preventScroll:true});
  else finder.focus({preventScroll:true})
@@ -2842,11 +2925,13 @@ el('pickSelected').onclick=()=>{
 el('pickClear').onclick=()=>{
  for(const opt of opened.opts)opt.selected=false;
  for(const row of rows){row.input.checked=false;if(+binds[opened.id]===55&&!row.available)row.input.disabled=true}
- onlyChecked=false;finder.value='';choices.scrollTop=0;commitChoices();
+ onlyChecked=false;finder.value='';choices.scrollTop=0;commitChoices();if(strainList59)narrow();
  finder.focus({preventScroll:true})
 };
 el('pickAdd').onclick=()=>{
- for(const {opt,models,input,line,available} of rows)if(!line.hidden&&available){
+ if(strainList59){
+  for(const match of strainMatches59)if(match.available)match.opt.selected=true
+ }else for(const {opt,models,input,line,available} of rows)if(!line.hidden&&available){
   for(const item of models||[opt])item.selected=true;
   input.checked=true
  }
@@ -2867,9 +2952,9 @@ document.addEventListener('keydown',e=>{
  if(e.key==='Tab'){
   // Keep the long checklist to one tab stop. Arrow keys navigate its rows.
   const first=choices.querySelector('label:not([hidden]) input:not(:disabled)');
-  const sequence=[el('pickClear'),el('showFamilies'),el('showModels'),finder,el('pickAdd'),first,el('pickSelected'),el('pickDone')]
+  const sequence=[el('pickClear'),el('showFamilies'),el('showModels'),finder,el('pickAdd'),first,more59,el('pickSelected'),el('pickDone')]
    .filter(n=>n&&!n.disabled&&!n.closest('[hidden]'));
-  const pos=sequence.indexOf(choices.contains(e.target)?first:e.target);
+  const pos=sequence.indexOf(choices.contains(e.target)&&e.target!==more59?first:e.target);
   e.preventDefault();sequence[(pos+(e.shiftKey?-1:1)+sequence.length)%sequence.length]?.focus();return
  }
  if(e.target!==finder&&!choices.contains(e.target))return;
@@ -2882,6 +2967,7 @@ document.addEventListener('keydown',e=>{
   }else e.target.click();
  }else if(['ArrowUp','ArrowDown'].includes(e.key)){
   e.preventDefault();const options=visible(),i=options.indexOf(e.target);
+  if(i===options.length-1&&i>=0&&more59&&e.key==='ArrowDown'){appendStrains59(true);return}
   if(i<0)(e.key==='ArrowUp'?options.at(-1):options[0])?.focus();
   else (options[i+(e.key==='ArrowUp'?-1:1)]||finder).focus()
  }
@@ -2903,7 +2989,7 @@ const explain=[
  'The archive count in reads or sequencing spots. One paired-end spot can contain two reads. See Count unit before comparing depths.',
  'Total sequenced bases in billions. One Gb is one billion bases. The CSV contains the exact base count.',
  'The project ID grouping related sequencing experiments. A project may include several species, assays or studies.',
- 'The strain or isolate label from the submitted sample. Choose Sample strain in Advanced search for an exact label. The formal NCBI strain may differ.',
+ 'The strain or isolate label from the submitted sample. Add the Sample strain filter to select one or more exact labels. The formal NCBI strain may differ.',
  'Choose an instrument family or switch to exact models. Each model belongs to one platform. Unspecified means the model is missing or could not be verified. Hover over an ⓘ or open the run for details.',
  'The starting material used to construct a library. Unspecified includes unlisted or unknown sources recorded as OTHER.',
  'The accession for the biological sample. Several libraries or sequencing runs may share a sample.',
@@ -3172,7 +3258,7 @@ async function details(r,locate=null){
  }
  for(const [i,[title,arr]] of rawGroups().entries())group((supp?'ENA':'SeqOut')+' · '+title,arr,i===0);
  {
-  for(const [title,arr]of detailGroups)group('Additional information · '+title,arr,arr===detailGroups[0][1]||title==='Publications'&&!!el('q').value.trim()&&['author','paper',''].includes(el('searchField').value)||title==='Duplicates'&&(v(55,r)!=='Unique'||!!v(59,r)));
+  for(const [title,arr]of detailGroups)group('Additional information · '+title,title==='Composition'?[61,compositionEvidence59,...arr.slice(1)]:arr,arr===detailGroups[0][1]||title==='Publications'&&!!el('q').value.trim()&&['author','paper',''].includes(el('searchField').value)||title==='Duplicates'&&(v(55,r)!=='Unique'||!!v(59,r)));
   if(v(56,r)){
    const btn=mk('button','Compare matched runs');
    btn.onclick=()=>{el('details').close();focusGroup(v(56,r))};f.append(btn)
@@ -3391,9 +3477,10 @@ function paint(){
     else if(c===61){
      td.className='composition';td.append(mk('span',v(61,r)));
      const src=v(basis11,r);
-     if(src!=='Unknown'){
+     if(src!=='Unknown'&&(!selectedColumns.has(compositionEvidence59)||src.includes('Conflict'))){
       const badges=mk('span',null,'proofPair');
       for(const tag of src.split(' + ')){
+       if(selectedColumns.has(compositionEvidence59)&&tag!=='Conflict')continue;
        const b=mk('span',tag,'proof21'+(tag==='Archive'?' record':tag==='Conflict'?' conflict':''));
        b.title=tag==='Conflict'?'The paper and archive give conflicting information about this sample.':
         tag==='Paper'?'The paper describes this sample or the experimental group it came from.':
@@ -3417,6 +3504,7 @@ function paint(){
    }
    if(c===enrichmentColumn||c===sourceOfEnrichment)td.title=v(enrichmentColumn,r)+' · '+v(sourceOfEnrichment,r)+'. '+v(enrichmentWhy,r);
    if(c===4)td.title=catalogLabel(c,r)+'. '+v(methodMeaning,r);
+   if(c===compositionEvidence59)td.title=filterNotes.scopeBadge[x]||x;
    if(c===authorColumn&&x)td.title=x;
    if(c===primerColumn){
     td.title=x+' · '+primerNote50(r);
@@ -3991,6 +4079,7 @@ async function download(detailed=false){
  if(!list.length||(!detailed&&!views[mode].length))return;
  closeColumns();
  const take=list.slice().sort((a,b)=>a-b),visible=detailed?[0,...detailColumns45]:views[mode].slice();
+ const separateEvidence=!detailed&&visible.includes(compositionEvidence59);
  const titles=detailed?['run_accession',...oldHeaders45]:visible.map(c=>rawcol(c)?data.raw[data.idx[rawIndex(c)]]:heading(c));
  const pieces=['\ufeff',titles.map(csv).join(',')+'\r\n'];
  exporting=true;el('detailExport45').disabled=el('download').disabled=true;
@@ -4002,7 +4091,7 @@ async function download(detailed=false){
    const n=Math.floor(take[i]/data.step),batch=await block(n),lines=[];
    while(i<take.length&&Math.floor(take[i]/data.step)===n){
     const k=take[i++],row=batch[k%data.step];if(row[0]!==v(0,k))throw Error('Invalid row');
-    lines.push(visible.map(c=>csv(resolved(c,k,row))).join(','))
+    lines.push(visible.map(c=>csv(separateEvidence&&c===61&&!v(basis11,k).includes('Conflict')?v(61,k):resolved(c,k,row))).join(','))
    }
    pieces.push(new Blob([enc.encode(lines.join('\r\n')+'\r\n')]));
    el('exportText').textContent='Exporting '+Math.round(i*100/take.length)+'%';
