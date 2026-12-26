@@ -1,28 +1,30 @@
 # Fungal short-read RNA-seq
 
-**[Open the live browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53)** · [Download the duplicate audit](./Duplicate_audit.zip) · [Download the browser for offline use](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html) · Updated December 25, 2026
+**[Open the live browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56)** · [Download the duplicate audit](./Duplicate_audit.zip) · [Download the browser for offline use](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html) · Updated December 25, 2026
 
 The default view contains **152,740 SeqOut runs** across **18,310 studies**, including 102,659 paired-end and 50,081 single-end runs. This catalog covers fungal short-read RNA sequencing, including bulk, single-cell and mixed samples. All primary taxonomic IDs fall under Fungi. The evidence for a fungal contribution varies by sample. Open a run for the source links, archive fields and supporting evidence.
 
-The latest audit identified **369 more redundant runs**. All 157,116 accessions remain searchable. See [how duplicates were classified](#how-duplicates-were-classified) for the four status labels and the reasons 187 runs remain unverified.
+The **Duplicate status** filter shows all four categories as soon as you open it. The counts include hidden copies and supplementary ENA runs matching the other filters. Choosing a category reveals its matching runs. [See how the duplicate audit works](#how-duplicates-were-classified).
 
-**Unverified** has a separate meaning in each field. Under **Sample composition**, we couldn’t determine the number of fungal species. Under **Duplicate status**, we couldn’t tell whether the sequencing data also appear under another accession. Elsewhere, **Unknown** indicates insufficient evidence for an assessment. Missing archive labels and instrument models retain **Unspecified**.
+**Unverified** has a separate meaning in each field. Under **Sample composition**, we couldn’t determine the number of fungal species. Under **Duplicate status**, we found a possible match with another run, but the comparison was inconclusive. Elsewhere, **Unknown** indicates insufficient evidence for an assessment. Missing archive labels and instrument models retain **Unspecified**.
 
-Current counts below use the version 52 default view unless a section says otherwise. Earlier audits describe the runs in scope at the time of each review. Their downloads retain the original labels, evidence and inclusion flags. The duplicate audit gives the current default view for each accession. All original SeqOut values are preserved.
+Current counts below use the version 56 default view unless a section says otherwise. Earlier audits describe the runs in scope at the time of each review. Their downloads retain the original labels, evidence and inclusion flags. The duplicate audit gives the current default view for each accession. All original SeqOut values are preserved.
 
 ## How duplicates were classified
 
-A run accession identifies an archive record. Two accessions can contain the same sequencing reads, even if the submitters used different file formats. The audit compares archive links, file checksums and sizes, NCBI fingerprints and recorded read statistics. Sharing a sample, strain or experiment ID alone doesn’t establish duplication. Two distinct sequencing runs can still come from one biological sample.
+A run ID identifies a set of sequencing reads in an archive. For example, sequencing the same RNA sample twice can produce different reads. Both runs can be unique, even though they came from one sample. Uploading the same set of reads under two IDs creates a duplicate. Counts of unique runs do not establish the number of independent biological samples.
 
 | Duplicate status | Default view | All accessions | What it means |
 |---|---:|---:|---|
-| Unique | 148,844 | 149,254 | The available comparisons found no duplicate in this catalog. |
-| Duplicate - Representative | 3,709 | 3,710 | This accession represents the group. |
-| Duplicate - Redundant | 0 | 3,965 | This accession contains data already represented by another run in its group. |
-| Unverified | 187 | 187 | The available records don’t settle whether the data are duplicated. |
+| Unique | 148,851 | 149,261 | We found no evidence that another run in this catalog contains the same reads. |
+| Duplicate - Representative | 3,709 | 3,710 | This run represents a group of matching runs. It has at least one redundant copy. |
+| Duplicate - Redundant | 0 | 3,965 | This run repeats the representative’s reads. The default view hides this copy. |
+| Unverified | 180 | 180 | Another run may contain the same reads, but the records disagree or only some files match. |
 | **Total** | **152,740** | **157,116** | |
 
-The browser hides redundant copies and all 415 supplementary ENA runs by default. Four supplementary runs are also redundant. One group has only supplementary records, so its representative appears in the expanded view. **Unverified runs stay visible.**
+The browser hides redundant copies and all 415 supplementary ENA runs by default. Four supplementary runs are also redundant. One group contains only supplementary runs. The **Duplicate status** filter includes the representative and its copy. All 180 unverified runs stay visible in the default view.
+
+We verified the 3,710 groups and all 7,675 member lists. Each group contains exactly one representative, and every member links back to the others. There are 255 more redundant copies than representatives because some groups have three to five members. Some matches rely on inferred read reuse. Quality scores and file formats can differ.
 
 The audit preserved the previous representatives. For new groups, we preferred an accession in the SeqOut catalog, then one with a read count and base count, then the earliest release date. The accession breaks any remaining tie. This choice helps keep comparisons consistent across updates. It doesn’t establish which laboratory produced the original data.
 
@@ -41,21 +43,24 @@ We assigned 562 of the 740 runs to duplicate groups. Of those, 274 became repres
 
 For the first 470 runs, we inferred that the same reads were reused. File formats and quality scores may differ. We compared archive records without downloading the sequencing files. Check **Match evidence** and **Audit notes** in a run’s details before choosing a file for analysis.
 
-We also rechecked all 781 runs previously labeled Unverified. Of these, 756 now have no detected duplicate, 3 became representatives, 15 were redundant and 7 remain unverified. A wider comparison of runs previously labeled No duplicate found identified 60 representatives, 66 redundant copies and 2 unverified runs. Together, these checks identified 369 additional redundant copies and reduced the default view from 153,109 to 152,740 runs.
+The version 52 recheck of 781 previously unverified runs found no duplicate for 756, kept 3 as representatives, hid 15 as redundant copies and left 7 unverified. A wider comparison found 60 more representatives, 66 redundant copies and 2 possible matches. The default table dropped from 153,109 to 152,740 runs at that time.
 
-### Why 187 runs remain unverified
+### Why 180 runs remain unverified
 
-| Main reason | Runs |
-|---|---:|
-| One submission reports SOLiD instrument color codes and the other reports DNA bases. Their totals can’t be compared directly. | 94 |
-| The sample records disagree about the organism, isolate, material or treatment concentration. | 72 |
-| The sequencing layouts disagree. | 10 |
-| The archive marks the run unavailable and provides too few file checksums. | 7 |
-| Only part of the file set matches. | 2 |
-| The read length statistics disagree. | 2 |
-| **Total** | **187** |
+In version 56 we inspected all 187 previously unverified runs. Seven had no candidate duplicate. We moved them to **Unique** and preserved a warning in their details. Four lacked file checksums. Three had a checksum for only one file in a pair, and none of those checksums matched another run. The archive reported all seven as unavailable. This limits what we could verify. These seven were already visible, so the default total stays the same.
 
-[Download the duplicate audit](./Duplicate_audit.zip) and search **Duplicate_decisions.tsv** for an accession. The file records the old and new status, representative, group members, possible matches and the reason for the decision. Use the evidence IDs to find the supporting archive records in **Duplicate_evidence.tsv**. **Duplicate_links.tsv** lists the links used to connect group members. **Read_comparisons.tsv** documents the additional checks for possible matches that shared a read fingerprint.
+The remaining 180 runs form 90 possible pairs. In 89 pairs an NCBI read fingerprint matched, but another part of the comparison raised a question. In one pair only part of the file set matched. Each run links to its counterpart under **Possible matches**.
+
+| Reason for uncertainty | Pairs | Runs |
+|---|---:|---:|
+| One record stores SOLiD instrument color codes and the other stores DNA bases. We could not compare their totals directly. | 47 | 94 |
+| Sample descriptions disagree about the organism, isolate, material or treatment. | 36 | 72 |
+| The records disagree about single-end versus paired-end sequencing. | 5 | 10 |
+| One record has an extra file. | 1 | 2 |
+| Read length statistics disagree. | 1 | 2 |
+| **Total** | **90** | **180** |
+
+[Download the duplicate audit](./Duplicate_audit.zip) and search **Duplicate_decisions.tsv** for an accession. The file records the representative, group members, possible matches and reason for each decision. **Decision_changes.tsv** links the seven new decisions to their previous records. Use the evidence IDs to find the supporting archive records in **Duplicate_evidence.tsv**. **Duplicate_links.tsv** lists the links used to connect group members. **Read_comparisons.tsv** documents the additional checks for possible matches that shared a read fingerprint.
 
 To see both sides of a match, [compare duplicate runs](#compare-duplicate-runs).
 
@@ -74,7 +79,7 @@ Open **Columns to filter → Add filters → Run archive**, then choose **Apply 
 
 We matched exact accessions in the four saved archive tables before joining experiment metadata. This checks which archives indexed a run at the time of the snapshot. The original submission site and current file availability can differ. Open a run and expand **Additional information · Archive links** to see where the catalog obtained its metadata.
 
-[Open the example run DRR001783](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&run=DRR001783). The Run archive field lists **SRA, ENA, DRA**. ENA supplied the metadata displayed for this run.
+[Open the example run DRR001783](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&run=DRR001783). The Run archive field lists **SRA, ENA, DRA**. ENA supplied the metadata displayed for this run.
 
 The expanded view includes 415 runs with metadata supplied separately by ENA. Of those, 23 have a matching SRA run accession without a matching experiment in SeqOut. Their Run archive value is SRA. The remaining 392 have no match in the four tables and appear as **ENA supplement**.
 
@@ -142,7 +147,7 @@ The review also flagged possible DNA assays, long reads and RNA controls. Those 
 - Of the previously classified default runs, **138** returned to Unverified. These include 114 with a hybrid designation, 15 host controls with uncertain fungal input and 9 nutrient-bag metatranscriptomes where a collection code had been treated as a strain ID. Another **3** changed from one strain to multiple species.
 - **8,532** remained unverified under the five categories. Open a run for the reason and use the audit files for traceable source records.
 
-For example, the [dual RNA-seq study](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1473721) distinguishes pure cultures and their interaction zone. The [mixed mycelium record](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&run=SRR38967828) has a single strain field, but the library and harvest identify both fungi. The pure cultures keep their original labels. A [hybrid line](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&run=SRR948556) has a different issue. Its parental species describe ancestry. Counting it as a mixture of two organisms would require separate evidence.
+For example, the [dual RNA-seq study](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1473721) distinguishes pure cultures and their interaction zone. The [mixed mycelium record](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&run=SRR38967828) has a single strain field, but the library and harvest identify both fungi. The pure cultures keep their original labels. A [hybrid line](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&run=SRR948556) has a different issue. Its parental species describe ancestry. Counting it as a mixture of two organisms would require separate evidence.
 
 ### Reasons recorded in version 31
 
@@ -188,10 +193,10 @@ That earlier review supported a more specific classification for **13,726 runs**
 
 Archive checks included sample genotypes, growth and harvest descriptions, project designs and matched GEO records. Targeted paper checks for 8,030 default runs covered 256 publications, including inconclusive findings. These checks used matched passages from original methods, results or data availability statements. Broader automated text searches helped find possible mixtures. Screening alone cannot establish the biological inputs.
 
-- [SRR3721324](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&run=SRR3721324) is one of 16 libraries from a [Fusarium study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5082872/#sec003). Each population combined ten isolates. The wheat host adds no fungal species.
-- [SRR5295944](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&run=SRR5295944) belongs to a [two-species project](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE95479). The sample title identifies just the G1 line.
-- [SRR13554868](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&run=SRR13554868) represents a [hybrid yeast line](https://pmc.ncbi.nlm.nih.gov/articles/PMC8367379/). Its two parental species do not establish mixed RNA.
-- [ERR1530362](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&run=ERR1530362) belongs to a [barley study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8570322/) with both inoculated and control plants. All 324 accessions share one BioSample. The inspected records did not link individual libraries to those groups.
+- [SRR3721324](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&run=SRR3721324) is one of 16 libraries from a [Fusarium study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5082872/#sec003). Each population combined ten isolates. The wheat host adds no fungal species.
+- [SRR5295944](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&run=SRR5295944) belongs to a [two-species project](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE95479). The sample title identifies just the G1 line.
+- [SRR13554868](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&run=SRR13554868) represents a [hybrid yeast line](https://pmc.ncbi.nlm.nih.gov/articles/PMC8367379/). Its two parental species do not establish mixed RNA.
+- [ERR1530362](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&run=ERR1530362) belongs to a [barley study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8570322/) with both inoculated and control plants. All 324 accessions share one BioSample. The inspected records did not link individual libraries to those groups.
 
 **Assay review pending.** The methods linked to 193 default runs across four projects describe DNA marker sequencing. Some studies include multiple assays. The composition review retained these records as uncertain and marked their evidence for follow-up. See Assay_flags.tsv in the audit. No original SeqOut values or run eligibility were changed.
 
@@ -199,7 +204,7 @@ Archive checks included sample genotypes, growth and harvest descriptions, proje
 
 The preceding December 25 review covered both uncertainty categories. Of the 47,281 default runs checked, 14,615 moved to a more specific category. Each run counts once. Of 6,436 runs with one species already supported, 4,320 had evidence of one strain. Of 40,845 with the number of species unknown, 10,098 had evidence of one strain, 77 had evidence of one species with strain count still open and 120 had evidence of multiple fungal species.
 
-In the [yeast aging study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12993945/), the authors analyzed different yeast lines in separate samples. The archive used the **cell line** field. The [bulk series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318874) has 18 runs and the [single-cell series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318875) has 11. Together they represent 25 GEO samples and five yeast lines. The default view shows 23 of these runs. Check **Include duplicate copies and supplementary ENA runs** below the table to include the six bulk records that have matches in another series. All 29 runs are **Single species, single strain**. Each sample has one line identifier. The shared S288C background alone would be insufficient. [Inspect a single-cell run](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&run=SRR37174619).
+In the [yeast aging study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12993945/), the authors analyzed different yeast lines in separate samples. The archive used the **cell line** field. The [bulk series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318874) has 18 runs and the [single-cell series](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318875) has 11. Together they represent 25 GEO samples and five yeast lines. The default view shows 23 of these runs. Check **Include duplicate copies and supplementary ENA runs** below the table to include the six bulk records that have matches in another series. All 29 runs are **Single species, single strain**. Each sample has one line identifier. The shared S288C background alone would be insufficient. [Inspect a single-cell run](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&run=SRR37174619).
 
 The distinction matters for field specimens. A [wheat rust study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5730935/) describes a predominant genotype in its European 2014 analysis. Other strains can still contribute RNA. For these samples one species can be supported while strain count stays open.
 
@@ -240,7 +245,7 @@ Use **Sample composition** to find single or mixed samples. Use **Taxonomy → S
 
 ### Example of fungal RNA capture from mouse lung
 
-[Open SRR6503046 and its evidence](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&run=SRR6503046). Its filters are **Single species, single strain**, **1 species** and **Host material with fungi**. The [sample description](https://www.ncbi.nlm.nih.gov/biosample/SAMN08133245) and [published methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6127098/#Par10) identify infected mouse lung as the source of the RNA and *Aspergillus fumigatus* Af293 as the fungus studied. The submitted host field says Homo sapiens. The specimen description and methods identify the experimental host more precisely.
+[Open SRR6503046 and its evidence](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&run=SRR6503046). Its filters are **Single species, single strain**, **1 species** and **Host material with fungi**. The [sample description](https://www.ncbi.nlm.nih.gov/biosample/SAMN08133245) and [published methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6127098/#Par10) identify infected mouse lung as the source of the RNA and *Aspergillus fumigatus* Af293 as the fungus studied. The submitted host field says Homo sapiens. The specimen description and methods identify the experimental host more precisely.
 
 [SRR6503045](https://www.ncbi.nlm.nih.gov/sra/SRR6503045) and [SRR6503046](https://www.ncbi.nlm.nih.gov/sra/SRR6503046) share library IL100073468. Their combined 1,188,035,380 reads agree exactly with the sample group, replicate and total in [Supplementary Dataset 2, cells B1–B6](https://pmc-oa-opendata.s3.amazonaws.com/PMC6127098.1/41598_2018_31420_MOESM3_ESM.xlsx). This links the two runs to the fungal capture arm after poly(A) selection. The table reports 3,720,790 fungal alignments (0.31%) for the entire library. The run-specific percentage and the mouse fraction are unknown. The broad RNA enrichment filter retains the poly(A) step. Composition evidence records the additional capture.
 
@@ -269,7 +274,7 @@ The [archive strategy](https://www.ddbj.nig.ac.jp/dra/metadata-e.html) describes
 
 The earlier cellular resolution review integrated 10,200 prior run-level assessments. A further ten bulk runs were identified in the cDNA review. Another 28,529 runs had only indirect hints of bulk preparation and remain Unknown. Single-nucleus RNA-seq can be displayed when supported at run level. No such assignment was verified in this review. A study-wide label cannot establish which samples came from a particular arm.
 
-For example, [GSM3038582](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3038582) is from the [macrophage study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6453965/). Open [SRR6827228](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&run=SRR6827228) to see the host-cell assignment. The resolution audit identifies 42 cases where the submitted source label and the population-level methods disagree. The original values are preserved.
+For example, [GSM3038582](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM3038582) is from the [macrophage study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6453965/). Open [SRR6827228](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&run=SRR6827228) to see the host-cell assignment. The resolution audit identifies 42 cases where the submitted source label and the population-level methods disagree. The original values are preserved.
 
 ## Historical full-length cDNA review
 
@@ -394,7 +399,7 @@ The December 25 follow-up screened the **116,135** runs previously labeled Unkno
 
 ## Find runs by author
 
-Use **General search** or choose **Author** to search bylines alone. Try [Robert A. Cramer](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53&author=Robert%20A%20Cramer). Use a surname for broad coverage, especially when a source lists initials. The Author option matches all name parts to the same person. Select **Linked papers** to search paper titles, PMIDs, PMCIDs and DOIs.
+Use **General search** or choose **Author** to search bylines alone. Try [Robert A. Cramer](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56&author=Robert%20A%20Cramer). Use a surname for broad coverage, especially when a source lists initials. The Author option matches all name parts to the same person. Select **Linked papers** to search paper titles, PMIDs, PMCIDs and DOIs.
 
 Choose **Additional information → Publications → Authors** for the table and CSV. A vertical bar separates publications. Open a run for each title, paper link and byline. A dash means the catalog has no linked publication for the run.
 
@@ -404,7 +409,7 @@ We matched author lists for **106,811 of 152,740 default runs**. The other **45,
 
 Each filter option has a short explanation below its name. Taxonomy choices show broader groups from the recorded fungal lineage. Hover over a filter name to see what that field measures. Within one field, runs can match any selected option. Different fields apply together.
 
-- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-53) in a recent desktop browser. The first load is about 81 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
+- [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-56) in a recent desktop browser. The first load is about 81 MiB. The downloaded HTML works offline for searches and exports. Article and archive links require internet access.
 - Search by author, paper, run, BioProject, species, strain or keyword. Multiple choices within one filter match any selected value. Different filters apply together. Taxonomic rank selections must match the same organism. See the [instrument reference](INSTRUMENTS.md) for standardized names.
 - **Cellular resolution** indicates whether RNA was measured for individual cells or groups of cells.
 - **Reset filters** clears your search and restores the default 152,740 SeqOut runs. Your column choices stay in place. Check **Include duplicate copies and supplementary ENA runs** below the table to include all 157,116 accessions. Enter an exact run accession in the search box to see it even if normally hidden. Other active filters still apply.
@@ -415,7 +420,7 @@ Choose **Additional information → Duplicates → Duplicate run IDs**. The tabl
 
 There are 3,710 duplicate groups. Of these, 3,497 contain two accessions, 178 contain three, 28 contain four and 7 contain five. Each member lists every other member once. A dash in the table or a blank in the CSV means no duplicate was assigned. Check **Duplicate status** to distinguish Unique from Unverified.
 
-Go to **Columns to filter → Add filters → Duplicate status**, then choose **Apply filters**. Open **Duplicate status** and click **Include hidden copies and ENA supplements** to see all four categories. Select **Duplicate - Redundant** to see the hidden copies. Open a run to find its **Representative**. Inconclusive matches appear under **Possible matches**.
+Go to **Columns to filter → Add filters → Duplicate status**, then choose **Apply filters**. All four categories appear together. Choose **Duplicate - Redundant** to show the matching copies, or select both duplicate categories to see all members. Other filters still apply. A category with zero matches stays visible. Clearing the status restores your previous setting for hidden copies and supplementary runs.
 
 ### Read and depth warnings
 
@@ -504,6 +509,6 @@ The review combined automated screening of 4,899 article texts and 8,351 supplem
 | Bulk retrieval window | December 24, 2026, 04:19–04:34 UTC |
 | Initial archive, taxonomy, duplicate and publication review | December 24, 2026 UTC |
 | Fungal membership, sample composition and RNA enrichment reviews | December 25, 2026 Eastern time |
-| Duplicate recheck and updated display counts, version 52 | December 25, 2026 Eastern time |
+| Duplicate status filter, group links and unmatched records, version 56 | December 25, 2026 Eastern time |
 
 The evidence audit covered all 160,226 candidate accessions, including the separate ENA supplement. The initial catalog screen omitted 2,947 records with unsupported assays, DNA experiments, synthetic inputs or insufficient fungal evidence. The two earlier December 25 reviews set aside 131 controls. The cDNA review removed a further 32 runs, leaving 157,116 accessions before display filters. Refreshes should repeat the source, composition, article, duplicate and species audits before updating the counts.
