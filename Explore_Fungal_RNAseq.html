@@ -1251,7 +1251,7 @@ function describeCell(i,r,original){
  const verified=certified.get(i)?.[r];
  const state=changed&&!standard?'corrected':verified&&!patches.get(r)?.[i]?'confirmed':'unconfirmed';
  const initial=origBlank?'Original SeqOut value was blank.':'Original SeqOut value “'+original+'”.';
- const reason=changed?initial+' '+(basis||'Standardized display label.'):
+ const reason=changed?initial+(basis?' '+basis:''):
   verified?'Confirmed against '+checks[verified]+'.':'No independent confirmation for this value.';
  return {state,reason,changed,standard}
 }
