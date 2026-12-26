@@ -704,14 +704,14 @@
 12	SeqOut	54	cDNA priming	SeqOut linked studies	61316	0	0	95800
 12	Additional information	1	cDNA priming	Sample composition	157116	0	0	0
 12	Additional information	2	cDNA priming	Species counted	151636	0	0	5480
-12	Additional information	3	cDNA priming	Fungal sample source	157116	52650	50502	0
+12	Additional information	3	cDNA priming	Fungal sample source	157116	50239	48117	0
 12	Additional information	4	cDNA priming	Sample source evidence	157116	0	0	0
 12	Additional information	5	cDNA priming	Composition evidence	157116	0	0	0
 12	Additional information	6	cDNA priming	Species evidence	22598	0	0	134518
-12	Additional information	7	cDNA priming	Run cellular resolution	157116	138607	135079	0
-12	Additional information	8	cDNA priming	Strandedness	157116	115941	112375	0
+12	Additional information	7	cDNA priming	Run cellular resolution	157116	127301	123909	0
+12	Additional information	8	cDNA priming	Strandedness	157116	104592	101126	0
 12	Additional information	9	cDNA priming	Library selection explained	157116	0	0	0
-12	Additional information	10	cDNA priming	RNA enrichment	157116	97987	95312	0
+12	Additional information	10	cDNA priming	RNA enrichment	157116	91345	88780	0
 12	Additional information	11	cDNA priming	Enrichment source	157116	0	0	0
 13	SeqOut	1	Amplification	Run accession	157116	0	0	0
 13	SeqOut	2	Amplification	Scientific name	157116	0	0	0
@@ -778,7 +778,7 @@
 13	Additional information	9	Amplification	Library selection explained	157116	0	0	0
 13	Additional information	10	Amplification	RNA enrichment	157116	77168	75262	0
 13	Additional information	11	Amplification	Enrichment source	157116	0	0	0
-13	Additional information	12	Amplification	cDNA priming	157116	121237	118066	0
+13	Additional information	12	Amplification	cDNA priming	157116	109752	106705	0
 14	SeqOut	1	Run assay evidence	Run accession	157116	0	0	0
 14	SeqOut	2	Run assay evidence	Scientific name	157116	0	0	0
 14	SeqOut	3	Run assay evidence	Layout	157116	0	0	0
@@ -1118,7 +1118,7 @@
 18	Additional information	9	Prep clues in archive	Library selection explained	157116	0	0	0
 18	Additional information	10	Prep clues in archive	RNA enrichment	157116	115041	111571	0
 18	Additional information	11	Prep clues in archive	Enrichment source	157116	0	0	0
-18	Additional information	12	Prep clues in archive	cDNA priming	157116	91726	89383	0
+18	Additional information	12	Prep clues in archive	cDNA priming	157116	85609	83363	0
 18	Additional information	13	Prep clues in archive	Amplification	157116	67269	65719	0
 18	Additional information	14	Prep clues in archive	Run assay evidence	157116	0	0	0
 18	Additional information	15	Prep clues in archive	Strandedness evidence	157116	0	0	0
@@ -1636,7 +1636,7 @@
 25	Additional information	9	Methods check	Library selection explained	157116	0	0	0
 25	Additional information	10	Methods check	RNA enrichment	157116	68589	66257	0
 25	Additional information	11	Methods check	Enrichment source	157116	0	0	0
-25	Additional information	12	Methods check	cDNA priming	157116	91535	88597	0
+25	Additional information	12	Methods check	cDNA priming	157116	85352	82539	0
 25	Additional information	13	Methods check	Amplification	157116	71837	69496	0
 25	Additional information	14	Methods check	Run assay evidence	157116	0	0	0
 25	Additional information	15	Methods check	Strandedness evidence	157116	0	0	0
@@ -1873,7 +1873,7 @@
 28	Additional information	9	Reviewed library prep	Library selection explained	10425	0	0	146691
 28	Additional information	10	Reviewed library prep	RNA enrichment	10425	704	704	146691
 28	Additional information	11	Reviewed library prep	Enrichment source	10425	0	0	146691
-28	Additional information	12	Reviewed library prep	cDNA priming	10425	704	704	146691
+28	Additional information	12	Reviewed library prep	cDNA priming	10425	695	695	146691
 28	Additional information	13	Reviewed library prep	Amplification	10425	695	695	146691
 28	Additional information	14	Reviewed library prep	Run assay evidence	10425	0	0	146691
 28	Additional information	15	Reviewed library prep	Strandedness evidence	10425	0	0	146691

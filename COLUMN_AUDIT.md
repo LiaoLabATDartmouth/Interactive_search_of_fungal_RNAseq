@@ -1,6 +1,6 @@
 # Fungal RNA-seq column audit
 
-25 December 2026 · [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-49) · [Additional column map](Additional_columns_audit.csv) · [54 source fields](SeqOut_fields.csv) · [All 8,722 field comparisons](Column_pairs.tsv)
+25 December 2026 · [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-50) · [Additional column map](Additional_columns_audit.csv) · [54 source fields](SeqOut_fields.csv) · [All 8,722 field comparisons](Column_pairs.tsv)
 
 The **Additional information** menu went from **89 fields to 20**. The browser still opens with the same 14 columns. The change affects how you view and export existing information. Sample assessments and original SeqOut values are preserved. The Run archive field now lists every matching archive.
 
@@ -79,7 +79,7 @@ Each heading below also names the section to expand in a run. **Filled** counts 
 | 9 | Library selection explained | 153,109 | Details | All 34 selection labels have one explanation apiece. Hover over Library selection or open the run. |
 | 10 | RNA enrichment | 153,109 | Keep | Describes the RNA fraction selected. Library selection can instead describe copying RNA or amplifying DNA. |
 | 11 | Enrichment source | 153,109 | Details | Identifies the evidence for the enrichment decision and belongs beside the explanation. |
-| 12 | cDNA priming | 153,109 | Keep | The primer is known in 8,283 runs. This includes 1,709 labeled simply cDNA, so the label alone cannot recover it. |
+| 12 | cDNA priming | 153,109 | Keep | The first-strand primer is documented for 21,295 runs, including 9,208 labeled simply cDNA. [Review the evidence](./cDNA_priming_audit.zip). |
 | 13 | Amplification | 153,109 | Details | Each of the 34 selection labels maps to one amplification description. Hover over Library selection for that description. |
 | 14 | Run assay evidence | 153,109 | Details | Provides the basis for the cellular resolution call. Keep the underlying wording with the run. |
 | 15 | Strandedness evidence | 153,109 | Details | Explains the strand assignment, including uncertainty, alongside the result. |

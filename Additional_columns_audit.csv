@@ -10,7 +10,7 @@
 9,Library preparation,Library selection explained,Details,,Library preparation,153109,34,157116,34,All 34 selection labels have one explanation apiece. Hover over Library selection or open the run.
 10,Library preparation,RNA enrichment,Keep,RNA enrichment,Library preparation,153109,7,157116,7,Describes the RNA fraction selected. Library selection can instead describe copying RNA or amplifying DNA.
 11,Library preparation,Enrichment source,Details,,Library preparation,153109,15,157116,15,Identifies the evidence for the enrichment decision and belongs beside the explanation.
-12,Library preparation,cDNA priming,Keep,cDNA priming,Library preparation,153109,3,157116,3,"The primer is known in 8,283 runs. This includes 1,709 labeled simply cDNA, so the label alone cannot recover it."
+12,Library preparation,cDNA priming,Keep,cDNA priming,Library preparation,153109,6,157116,6,"The primer is known in 21,295 runs. This includes 9,208 labeled simply cDNA, so the label alone cannot recover it."
 13,Library preparation,Amplification,Details,,Library preparation,153109,6,157116,6,Each of the 34 selection labels maps to one amplification description. Hover over Library selection for that description.
 14,Library preparation,Run assay evidence,Details,,Library preparation,153109,10321,157116,10766,Provides the basis for the cellular resolution call. Keep the underlying wording with the run.
 15,Library preparation,Strandedness evidence,Details,,Library preparation,153109,103,157116,103,"Explains the strand assignment, including uncertainty, alongside the result."
