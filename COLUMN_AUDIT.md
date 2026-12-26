@@ -1,8 +1,8 @@
 # Fungal RNA-seq column audit
 
-25 December 2026 · [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-47) · [Additional column map](Additional_columns_audit.csv) · [54 source fields](SeqOut_fields.csv) · [All 8,722 field comparisons](Column_pairs.tsv)
+25 December 2026 · [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261225-48) · [Additional column map](Additional_columns_audit.csv) · [54 source fields](SeqOut_fields.csv) · [All 8,722 field comparisons](Column_pairs.tsv)
 
-The **Additional information** menu went from **89 fields to 20**. The browser still opens with the same 14 columns. The change affects how you view and export existing information. All sample assessments, filters and source values are preserved.
+The **Additional information** menu went from **89 fields to 20**. The browser still opens with the same 14 columns. The change affects how you view and export existing information. Sample assessments and original SeqOut values are preserved. The Run archive field now lists every matching archive.
 
 | Decision | Original fields | Menu options now |
 |---|---:|---:|
@@ -43,7 +43,13 @@ This catalog’s original export joins 29 run, sample and experiment fields, 15 
 
 The full audit covers 157,116 distinct run accessions. Of these, 156,701 are from SeqOut and 415 are supplementary ENA records. The latter use the same storage layout and remain labeled separately. The default view contains 153,109 SeqOut runs after hiding duplicate copies and the ENA supplement. Distinct accession numbers can still represent copies of the same sequencing data.
 
-## How we checked
+## Run archive update
+
+The table and both exports now report all matching archives for an accession. We matched `sra_runs.accession`, `ena_experiments.run_accession`, `dra_runs.accession` and `gsa_experiments.run_accession` in the saved SeqOut tables. This includes 134 default runs with an SRA accession but no matching SRA experiment. The single metadata source previously shown as Run archive can still be found in the run details.
+
+There are five distinct combinations in the default view and eight in the expanded view. The archive menu counts each accession once per archive. In the expanded view, 23 of the 415 supplementary records have an SRA accession. The other 392 carry the separate ENA supplement label. We checked all 157,116 assignments against the evidence register and recalculated the 142 pairwise comparisons that involve this field.
+
+## How we checked the original menu change
 
 We compared the saved raw export with the browser’s underlying data, including empty cells. All 8,484,264 values matched. We also compared all 22,467,588 displayed or exportable values for the 54 source fields and 89 original additional fields before and after the menu change, including the existing supported corrections. They matched across all 157,116 accessions. This checks data preservation. It does not establish that every original archive submission is accurate.
 
@@ -113,7 +119,7 @@ Each heading below also names the section to expand in a run. **Filled** counts 
 | 39 | Linked archive sample | 139,115 | Merge into Other sample IDs | Retain archive sample accessions even when the run already has a different BioSample ID. |
 | 40 | Linked GEO series | 1,201 | Merge into Other study IDs | Include distinct GEO series IDs with project and study IDs. Only 1,201 default runs use this field. |
 | 41 | Sample strain | 98,764 | Keep | The submitter’s strain designation may be absent from the formal taxonomy. Both sources remain available. |
-| 42 | Run archive | 153,109 | Keep | Identifies the source of the run record. The SeqOut study source may differ. |
+| 42 | Run archive | 153,109 | Keep | Lists every SeqOut archive that indexes the accession. The primary metadata source remains in the run details. |
 | 43 | Metadata sources | 153,109 | Details | Lists other databases consulted for verification. They need not be the primary run archive. |
 | 44 | Review notes | 13,403 | Details | Keeps exceptions and review comments with the record. |
 | 45 | Correction basis | 16,048 | Details | Explains supported corrections. Original values and reasons also remain available in the run view. |

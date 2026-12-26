@@ -3223,7 +3223,7 @@
 43	Additional information	39	Metadata sources	Linked archive sample	140973	0	0	16143
 43	Additional information	40	Metadata sources	Linked GEO series	1220	0	0	155896
 43	Additional information	41	Metadata sources	Sample strain	100033	0	0	57083
-43	Additional information	42	Metadata sources	Run archive	157116	3362	2734	0
+43	Additional information	42	Metadata sources	Run archive	157116	0	0	0
 44	SeqOut	1	Review notes	Run accession	13611	0	0	143505
 44	SeqOut	2	Review notes	Scientific name	13611	0	0	143505
 44	SeqOut	3	Review notes	Layout	13611	0	0	143505
@@ -3916,7 +3916,7 @@
 50	Additional information	39	Depth source	Linked archive sample	140969	0	0	11057
 50	Additional information	40	Depth source	Linked GEO series	1220	0	0	150802
 50	Additional information	41	Depth source	Sample strain	100014	0	0	52027
-50	Additional information	42	Depth source	Run archive	152022	0	0	5094
+50	Additional information	42	Depth source	Run archive	152022	2	0	5094
 50	Additional information	43	Depth source	Metadata sources	152022	0	0	5094
 50	Additional information	44	Depth source	Review notes	13541	0	0	138551
 50	Additional information	45	Depth source	Correction basis	15884	0	0	137859

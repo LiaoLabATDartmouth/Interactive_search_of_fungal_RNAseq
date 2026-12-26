@@ -40,7 +40,7 @@
 39,Archive links,Linked archive sample,Merge,Other sample IDs,Archive links,139115,115916,140973,117447,Retain archive sample accessions even when the run already has a different BioSample ID.
 40,Archive links,Linked GEO series,Merge,Other study IDs,Archive links,1201,56,1220,56,"Include distinct GEO series IDs with project and study IDs. Only 1,201 default runs use this field."
 41,Archive links,Sample strain,Keep,Sample strain,Archive links,98764,15293,100033,15468,The submitter’s strain designation may be absent from the formal taxonomy. Both sources remain available.
-42,Archive links,Run archive,Keep,Run archive,Archive links,153109,3,157116,5,Identifies the source of the run record. The SeqOut study source may differ.
+42,Archive links,Run archive,Keep,Run archive,Archive links,153109,5,157116,8,Lists every SeqOut archive that indexes the accession. The primary metadata source remains in the run details.
 43,Archive links,Metadata sources,Details,,Archive links,153109,19,157116,21,Lists other databases consulted for verification. They need not be the primary run archive.
 44,Archive links,Review notes,Details,,Archive links,13403,117,13611,118,Keeps exceptions and review comments with the record.
 45,Archive links,Correction basis,Details,,Archive links,16048,14,17605,16,Explains supported corrections. Original values and reasons also remain available in the run view.
