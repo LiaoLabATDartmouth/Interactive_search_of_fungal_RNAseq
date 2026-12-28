@@ -1,18 +1,18 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-76) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-77) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
-Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 47 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
+Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 46 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
 ## Evidence and scope
 
 The browser selects the most specific evidence that can be tied to the run and its experiment. A study label alone cannot resolve conflicting sample information. The card shows the original value when a display value differs. Missing values use a dash. A method or other assessment that cannot be determined is shown as unknown or unverified.
 
-Across 156,912 runs the species column has a value for 154,282 and the strain column has a value for 102,895. A strain may include the depositor’s isolate or genotype designation. We keep capitalization as reported and match names without regard to case. A missing strain does not establish the number of strains present.
+Across 156,912 runs the species column has a value for 154,282 and the strain column has a value for 103,941. A strain may include the depositor’s isolate or genotype designation. We keep capitalization as reported and match names without regard to case. A missing strain does not establish the number of strains present.
 
 The Species filter and Scientific name – Species agree across all 156,912 runs. This includes 2,630 runs with no species assignment. The archived lineage stays visible even when the submitted taxon covers only part of a mixture or uses a different name.
 
-NCBI provides a strain rank for 10,615 runs. In 8,959 runs the identifiers match, allowing for capitalization, spacing, taxonomic qualifiers or a synonym on the same NCBI node. Another 1,479 runs use different or more specific labels. We show both names and leave equivalence open. For 177 runs the sample has no usable strain label despite a strain rank in the submitted lineage. Another 92,457 runs have a sample ID without a formal strain rank. These counts describe runs, and more than one run can use the same strain.
+NCBI provides a strain rank for 10,615 runs. In 8,959 runs the identifiers match, allowing for capitalization, spacing, taxonomic qualifiers or a synonym on the same NCBI node. Another 1,479 runs use different or more specific labels. We show both names and leave equivalence open. For 177 runs the sample has no usable strain label despite a strain rank in the submitted lineage. Another 93,503 runs have a sample ID without a formal strain rank. These counts describe runs, and more than one run can use the same strain.
 
 The run cards preserve source excerpts for 8,120 earlier disagreements, including differences between linked runs. Eight additional runs show conflicting statements about the sequencing provider. In 332 of the earlier cards, some other references lack recoverable original wording. Those links are listed separately. The presence of a quotation does not settle the conflict.
 
@@ -22,11 +22,10 @@ Counts include all 156,912 runs, including duplicate copies and supplementary EN
 
 | Field | Reported without inference | Inferred | Unknown |
 |---|---:|---:|---:|
-| Isolate origin | 33 | 597 | 156,282 |
-| Experiment location | 559 | 75,461 | 80,892 |
-| Sequencing facility | 5,646 | 13,931 | 137,335 |
+| Experiment location | 559 | 81,525 | 74,828 |
+| Sequencing facility | 5,646 | 19,124 | 132,142 |
 
-Of the inferred experiment locations, 75,170 are country estimates based on author affiliations. They carry **P + I**. The paper credited experimental contributors in 14,360 cases. The remaining 60,810 estimates use correspondence information. For 7,900 runs, equally relevant affiliations spanned several countries and the location remains unknown. A facility assigned from the methods for a group of samples also carries **I**.
+We estimated the experiment country from author affiliations for 81,234 runs. We used the affiliations of researchers credited with experimental work for 14,360 runs, correspondence information for 61,764 runs and a country shared by all listed authors for 5,110 runs. These estimates carry **P + I**. In 6,946 runs, the relevant affiliations still pointed to multiple countries. A sequencing facility attributed to a run through a group of matching libraries also carries **I**.
 
 ## Sample
 
@@ -40,11 +39,7 @@ The Species filter uses exactly the names in this column. We use NCBI names wher
 
 **Scientific name – Strain**
 
-We keep strain and isolate IDs reported for this sample, including clinical isolates and IDs assigned by researchers. Each name is checked against the NCBI strain rank when available. We preserve different names and explain them in the card. I marks an interpretation, such as identifying a strain from a sample title. A missing rank does not disqualify an ID.
-
-**Isolate origin**
-
-Where the fungus was first isolated or collected. We look for a matching strain or sample in the archive, paper or supplement. A sample address alone is insufficient. We use I if the link to the isolate is inferred.
+We keep strain and isolate IDs reported for this sample, including clinical isolates and IDs assigned by researchers. Each name is checked against the NCBI strain rank when available. We preserve different names and explain them in the card. A strain explicitly named in a sample title carries A. I marks an interpretation, such as extracting an ID from an ambiguous label. A missing rank does not disqualify an ID.
 
 **Sample composition · Composition evidence**
 
@@ -56,7 +51,7 @@ We use the material at RNA extraction. Growth in the laboratory counts as cultur
 
 **Experiment location**
 
-Where researchers grew, treated or harvested the material for RNA. We prefer a specific site in the archive, then a site in the paper. If neither gives one, we can estimate the country from the affiliations of authors credited with the experiment, then from a corresponding author. Estimates carry P and I. Multiple plausible countries leave the site unknown.
+Where researchers grew, treated or harvested the material for RNA. We prefer an explicit site in the archive, then the paper. If the site is missing, we may estimate the country from the authors who did the work, a corresponding author, or a country shared by all listed authors. P and I flag these estimates. A submitter’s address alone cannot establish the site.
 
 ## RNA & library
 
@@ -96,7 +91,7 @@ We match the instrument to its platform and standardize spelling and model famil
 
 **Sequencing facility**
 
-The facility or provider that sequenced the library. We use the experiment design, library protocol or matching RNA sequencing methods. A group assignment carries I. Multiple providers without a run match leave the facility unknown. A submitter or instrument name alone is insufficient.
+The facility that sequenced the RNA library. We check the experiment record, methods, supplements and acknowledgments. I marks a facility assigned through a matching group of libraries. We leave it unknown if the evidence cannot distinguish between providers or applies only to genome sequencing.
 
 **Read count · Base count**
 
@@ -158,4 +153,4 @@ A direct match is sufficient for Yes with A. Ten runs have both a direct and an 
 
 ## Records and downloads
 
-The table CSV contains 47 fields. Duplicate detected is always Yes or No. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for all three locations. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
+The table CSV contains 46 fields. Duplicate detected is always Yes or No. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
