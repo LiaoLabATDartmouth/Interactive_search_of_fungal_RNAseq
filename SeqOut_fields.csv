@@ -22,7 +22,7 @@
 21,Sample & experiment,center_name,Center name,No,109809,5407,111509,5473,103025,8192,292,45403,0
 22,Sample & experiment,country,Country,No,49124,1890,51937,1896,38540,8275,5122,104975,32241
 23,Sample & experiment,country_code,Study country code,No,141742,78,144236,78,56694,370,87172,12676,391
-24,Sample & experiment,host,Host,No,21723,880,22065,885,16433,1439,4193,134847,0
+24,Sample & experiment,host,Host,No,18255,820,18545,823,15246,3055,244,138367,6925
 25,Sample & experiment,tissue_type,Tissue type,No,10703,481,11176,486,10314,824,38,145736,0
 26,Sample & experiment,cell_type,Cell type,No,11709,324,12084,327,10524,1551,9,144828,0
 27,Sample & experiment,disease,Disease,No,0,0,0,0,0,0,0,156912,0
