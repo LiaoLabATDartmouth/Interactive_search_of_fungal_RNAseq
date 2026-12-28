@@ -1,8 +1,8 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-83) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-84) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
-Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 39 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
+Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 38 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
 ## Evidence and scope
 
@@ -14,35 +14,34 @@ Updated December 28, 2026. The same rules are searchable in **Explanations**. Th
 
 The browser selects the most specific evidence that can be tied to the run and its experiment. A study label alone cannot resolve conflicting sample information. The card shows the original value when a display value differs. Missing values use a dash. A method or other assessment that cannot be determined is shown as unknown or unverified.
 
-Across 156,912 runs the species column has a value for 154,282 and the strain column has a value for 106,567. A strain may include the depositor’s isolate or genotype designation. We keep capitalization as reported and match names without regard to case. A missing strain does not establish the number of strains present.
+## RNA-seq review
 
-The Species filter and Scientific name – Species agree across all 156,912 runs. This includes 2,630 runs with no species assignment. The archived lineage stays visible even when the submitted taxon covers only part of a mixture or uses a different name.
+We checked **156,912 runs** against their experiment records, including runs from studies that combined DNA and RNA assays. We compared the archived assay and starting material with the sample and library descriptions, protocols, and available paper and supplement evidence. A study title alone cannot establish what a particular run measured.
 
-NCBI provides a strain rank for 10,615 runs. In 8,959 runs the identifiers match, allowing for capitalization, spacing, taxonomic qualifiers or a synonym on the same NCBI node. Another 1,479 runs use different or more specific labels. We show both names and leave equivalence open. For 177 runs the sample has no usable strain label despite a strain rank in the submitted lineage. Another 96,129 runs have a sample ID without a formal strain rank. These counts describe runs, and more than one run can use the same strain.
+| Decision | Runs | Evidence |
+|---|---:|---|
+| Included | 154,606 | The records support fungal RNA sequencing. |
+| Included by inference | 1,515 | The evidence supports RNA profiling despite an incomplete or conflicting label. Open **Assay type** in the run card for the reason and source. |
+| Excluded as likely outside scope | 192 | 93 likely DNA assays, 41 virus-focused libraries without a supported fungal transcript profile, 33 targeted assays or standards, 24 host-only controls and one nonfungal record. |
+| Withheld pending evidence | 599 | The records could not establish the assay, fungal contribution or short-read format with enough confidence. |
 
-The run cards preserve source excerpts for 8,120 earlier disagreements, including differences between linked runs. Eight additional runs show conflicting statements about the sequencing provider. In 332 of the earlier cards, some other references lack recoverable original wording. Those links are listed separately. The presence of a quotation does not settle the conflict.
+The catalog includes bulk and single-cell experiments, mixed samples with fungal RNA evidence, and profiles of defined RNA fractions such as small RNA. An RNA-seq label does not guarantee whole-transcriptome coverage. We assessed metadata and existing evidence. We did not reanalyze the sequencing reads.
 
-The paper and supplement search added 2,626 strain values. For 991 runs, a sample identifier or strain label matched a published record directly. For another 1,635 runs, we inferred the ID from the experimental group, a matched code or a reference added to that sample. These assignments carry **I**. The remaining 50,345 runs have no strain assignment.
+The retained runs include 153,241 annotated as RNA-seq, 1,548 as miRNA-seq, 1,288 as ncRNA-seq, 36 as small RNA-seq and 8 as tRNA-seq. The detailed CSV includes the reason for inferred inclusion under **RNA-seq inclusion evidence**.
 
-## Location coverage
+## Coverage
 
-Counts include all 156,912 runs, including duplicate copies and supplementary ENA records. Use the badges to separate an inferred site from a reported one.
+The browser lists a species for 153,833 runs and a strain for 106,221. The Species filter uses the same names as the species column. A missing strain label does not establish the number of strains in the sample.
 
 | Field | Reported without inference | Inferred | Unknown |
 |---|---:|---:|---:|
-| Experiment location | 559 | 81,525 | 74,828 |
-| Sequencing facility | 5,646 | 21,674 | 129,592 |
+| Experiment location | 559 | 81,201 | 74,361 |
+| Sequencing facility | 5,646 | 21,642 | 128,833 |
 
-We estimated the experiment country from author affiliations for 81,234 runs. We used the affiliations of researchers credited with experimental work for 14,360 runs, correspondence information for 61,764 runs and a country shared by all listed authors for 5,110 runs. These estimates carry **P + I**. In 6,946 runs, the relevant affiliations still pointed to multiple countries. A sequencing facility attributed to a run through a group of matching libraries also carries **I**.
+We label a location estimated from author affiliations **P + I**. An archive submitter or author affiliation alone cannot establish the sequencing facility. All counts include additional ENA records and duplicate copies.
 
-## Reading related fields
+The study accession links to a BioProject for 156,029 runs. The remaining 92 use a sequencing study ID. The run card preserves alternate identifiers.
 
-All counts below include the 156,912 runs in this snapshot, including hidden copies. The P and A badges on Sample composition reproduce the source categories for every run. Open a run to read the notes.
-
-- For 434 runs, Library source says Transcriptome and Cellular resolution identifies single-cell RNA sequencing. Another 251 runs measured individual host cells.
-- Among 76,384 runs labeled cDNA in Library selection, 4,961 used random primers and 4,238 used oligo(dT). The primer remains unknown for 66,551.
-- The run card links to the repositories listing that individual accession. A submission ID can identify a transaction, and GEO or EBI can identify a repository. We do not use these values to assign the sequencing provider.
-- Of 156,912 runs, 156,820 have a linked BioProject. We retained the SRA study accession for the other 92. The display changed for 16,048 runs. We verified 687 links using the DDBJ experiment and study records and 13 using the [GEO series that links both IDs](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE38984).
 - Six runs from experiment SRX2134159 have conflicting project assignments. We retained the existing [ENA project](https://www.ebi.ac.uk/ena/browser/view/PRJNA341812) and flagged the [different SRA assignment](https://www.ncbi.nlm.nih.gov/sra/SRR4158212) in each card. The correct assignment remains uncertain.
 
 ## Taxonomy
@@ -81,15 +80,11 @@ Where researchers grew, treated or harvested the material for RNA. We prefer an 
 
 **Assay type**
 
-We use the experiment strategy and a more specific assay when supported by the protocol. Strand-specific RNA-seq belongs to RNA-seq here. The general label does not imply that every RNA was captured.
+We use the experiment strategy and a more specific assay when supported by the protocol. Strand-specific RNA-seq belongs to RNA-seq here. We compare each run with its experiment, library and sample records. We leave out runs with evidence against fungal RNA profiling or too little evidence to resolve a conflict. This check uses metadata. It cannot establish which transcripts are present in the reads. The general label does not imply that every RNA was captured.
 
 **Cellular resolution**
 
 We use descriptions of cells, nuclei and libraries to distinguish individual fungal cells, individual host cells and bulk material. Ordinary RNA extraction from pooled material supports bulk. Conventional RNA-seq with no indication of individual cell measurements can support inferred bulk. Sparse or contradictory descriptions remain unknown.
-
-**Library source**
-
-What material did the archive list for this library? Transcriptome is a broad source label. It can describe bulk or single-cell RNA. Check Cellular resolution to see whether the researchers measured cells together or individually.
 
 **Strandedness**
 
@@ -171,8 +166,8 @@ The filter counts every matching accession, including hidden copies. Both the re
 | Only the read fingerprint, layout, read lengths and detailed sequence counts support reuse | Yes | A + I |
 | None of those criteria is met | No | A |
 
-A direct match is sufficient for Yes with A. Ten runs have both a direct and an inferred match. The Duplicate run IDs badge applies to the full list, so it can carry I when Duplicate detected carries only A. Open the card to identify which links rely on inference.
+A direct match is sufficient for Yes with A. Some groups have both direct and inferred matches. The Duplicate run IDs badge applies to the full list, so it can carry I when Duplicate detected carries only A. Open the card to identify which links rely on inference.
 
 ## Records and downloads
 
-The table CSV contains 39 fields. Duplicate detected is always Yes or No. The detailed CSV keeps the archived Sample strain separately from Scientific name – Strain. It includes strain badges and additional notes and links for the new paper matches. The detailed CSV preserves the original study grouping, record source and aliases. See the [NCBI definitions of BioProject and SRA study accessions](https://www.ncbi.nlm.nih.gov/sra/docs/sra-cloud-based-metadata-table/). Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
+The table CSV contains 38 fields. Duplicate detected is always Yes or No. The detailed CSV keeps the archived Sample strain separately from Scientific name – Strain. It includes strain badges and additional notes and links for the new paper matches. The detailed CSV preserves the original study grouping, record source and aliases. See the [NCBI definitions of BioProject and SRA study accessions](https://www.ncbi.nlm.nih.gov/sra/docs/sra-cloud-based-metadata-table/). Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
