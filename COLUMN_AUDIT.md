@@ -1,8 +1,8 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
-Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 40 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
+Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 39 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
 ## Evidence and scope
 
@@ -42,7 +42,8 @@ All counts below include the 156,912 runs in this snapshot, including hidden cop
 - For 434 runs, Library source says Transcriptome and Cellular resolution identifies single-cell RNA sequencing. Another 251 runs measured individual host cells.
 - Among 76,384 runs labeled cDNA in Library selection, 4,961 used random primers and 4,238 used oligo(dT). The primer remains unknown for 66,551.
 - The run card links to the repositories listing that individual accession. A submission ID can identify a transaction, and GEO or EBI can identify a repository. We do not use these values to assign the sequencing provider.
-- The 153,781 runs with a main study ID also have a study record source and an alias field. For 66,696 runs, two or more names in the alias field refer to the same ID. We display each identifier once, retaining its archive names. The remaining 3,131 runs have no linked main study record in these fields.
+- Of 156,912 runs, 156,820 have a linked BioProject. We retained the SRA study accession for the other 92. The display changed for 16,048 runs. We verified 687 links using the DDBJ experiment and study records and 13 using the [GEO series that links both IDs](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE38984).
+- Six runs from experiment SRX2134159 have conflicting project assignments. We retained the existing [ENA project](https://www.ebi.ac.uk/ena/browser/view/PRJNA341812) and flagged the [different SRA assignment](https://www.ncbi.nlm.nih.gov/sra/SRR4158212) in each card. The correct assignment remains uncertain.
 
 ## Taxonomy
 
@@ -136,13 +137,13 @@ We match each title and description to the corresponding study, sample or experi
 
 ## Accessions & study
 
-**Study accession · Sample accession · Experiment accession**
+**Study accession**
 
-These IDs link the run to its study, sample and sequencing experiment. We use the records for that run and keep alternative IDs in the card. If a supplementary table disagrees with the archive, we retain the archive link and show the competing evidence.
+We show the BioProject ID (PRJ…) linked to this run. If we cannot verify a BioProject, we show the archive study ID. Open the run card for the other identifiers and their sources. Search by either ID. The study count uses the distinct accessions shown in this column.
 
-**Study IDs by archive**
+**Sample accession · Experiment accession**
 
-Which identifiers refer to this study? The first ID is the main study record. Its first archive supplied the study metadata. Other IDs are aliases for the same study. We group archive names when they share an ID. Open the run for the original fields. The run accession card links to the archives that list the individual run.
+The sample accession identifies the material submitted to the archive. The experiment accession identifies the sequencing experiment. If a supplementary table disagrees with the archive, we keep the archive link and show both sources.
 
 **First public · Last updated**
 
@@ -174,4 +175,4 @@ A direct match is sufficient for Yes with A. Ten runs have both a direct and an 
 
 ## Records and downloads
 
-The table CSV contains 40 fields. Duplicate detected is always Yes or No. The detailed CSV keeps the archived Sample strain separately from Scientific name – Strain. It includes strain badges and additional notes and links for the new paper matches. The detailed CSV lists the main study ID, study record source and study aliases separately. Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
+The table CSV contains 39 fields. Duplicate detected is always Yes or No. The detailed CSV keeps the archived Sample strain separately from Scientific name – Strain. It includes strain badges and additional notes and links for the new paper matches. The detailed CSV preserves the original study grouping, record source and aliases. See the [NCBI definitions of BioProject and SRA study accessions](https://www.ncbi.nlm.nih.gov/sra/docs/sra-cloud-based-metadata-table/). Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).

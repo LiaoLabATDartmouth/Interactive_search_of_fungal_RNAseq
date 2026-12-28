@@ -1,6 +1,6 @@
 # Fungal short-read RNA-seq
 
-**[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81)** · [Field guide](COLUMN_AUDIT.md) · [Download for offline use](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html)
+**[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82)** · [Field guide](COLUMN_AUDIT.md) · [Download for offline use](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html)
 
 Updated December 28, 2026. The browser covers fungal **short-read RNA sequencing**, including single-end and paired-end runs, bulk and single-cell libraries, and mixed samples. Fungal taxonomy does not establish sample purity.
 
@@ -11,17 +11,17 @@ There are **156,912 runs**. The default view shows **152,536**. Use the checkbox
 - Choose one of eight sections to move across the table. The run accession stays visible. Click a value for its details or a header to sort.
 - Search across the catalog, or pick a field. For example, try `sample_strain=SC5314 AND species:"Candida albicans"` or `author:Cramer AND species:"Aspergillus fumigatus"`. Search also accepts OR, parenthesized groups and quoted phrases.
 - Choose **Add filters** to select more categories, including **Scientific name – Strain**. Choices in one filter are alternatives. A run must match each filter you use.
-- Open **Explanations** to search the rules for all 40 fields. Select **Export CSV** for the filtered table or open **Explanations** for the detailed evidence CSV.
+- Open **Explanations** to search the rules for all 39 fields. Select **Export CSV** for the filtered table or open **Explanations** for the detailed evidence CSV.
 
 ## Find a species or strain
 
 **Taxonomy → Species** uses the same names as **Scientific name – Species**. A mixed sample can appear under each of its listed fungi. The total counts each run once.
 
-**Scientific name – Strain** includes clinical isolate IDs and names assigned by researchers. Try \`sample_strain=YOH001\` to find six runs, including [SRR20666405](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81&run=SRR20666405). Its [GEO sample](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6402545) lists YOH001. The [NCBI taxon](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4932) identifies the species.
+**Scientific name – Strain** includes clinical isolate IDs and names assigned by researchers. Try \`sample_strain=YOH001\` to find six runs, including [SRR20666405](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82&run=SRR20666405). Its [GEO sample](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6402545) lists YOH001. The [NCBI taxon](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=4932) identifies the species.
 
 **NCBI strain** lists only names at that rank in the submitted lineage. Use **Search Scientific name – Strain** inside that menu to carry your search over to the sample labels. Open a run to see how the two names compare.
 
-For missing strain IDs, we check the paper and supplements against the sample name, genotype, experiment or project. For [ERR11819510](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81&run=ERR11819510), the sample ID and both parents match the authors’ hybrid cross **AA25** in [Supplementary Table S2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10401925/). For [SRR23634246](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81&run=SRR23634246), the card explains how we inferred **KN99α** using the wild-type sample record and the study methods. We leave the field blank when only a parent or reference strain is known.
+For missing strain IDs, we check the paper and supplements against the sample name, genotype, experiment or project. For [ERR11819510](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82&run=ERR11819510), the sample ID and both parents match the authors’ hybrid cross **AA25** in [Supplementary Table S2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10401925/). For [SRR23634246](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82&run=SRR23634246), the card explains how we inferred **KN99α** using the wild-type sample record and the study methods. We leave the field blank when only a parent or reference strain is known.
 
 ## Read the badges
 
@@ -35,7 +35,7 @@ P includes supplements and citation records. A includes submitted metadata and N
 
 Badges apply to individual values and can appear together. They describe provenance. They do not grade confidence. Missing and undetermined values have no badge. A paper linked to a study can inform one field without supporting the others.
 
-Run cards retain differing original values, source links, direct excerpts for conflicts and the reason a value was used. See [an instrument discrepancy](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81&run=SRR5533656) or [a split species and strain](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81&run=SRR21460048). When another reference lacks an exact excerpt, its link appears separately.
+Run cards retain differing original values, source links, direct excerpts for conflicts and the reason a value was used. See [an instrument discrepancy](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82&run=SRR5533656) or [a split species and strain](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82&run=SRR21460048). When another reference lacks an exact excerpt, its link appears separately.
 
 ## Reading the sample and library fields
 
@@ -49,7 +49,7 @@ Run cards retain differing original values, source links, direct excerpts for co
 
 ## Where did the work happen?
 
-[Open SRR1548331](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81&run=SRR1548331) to compare the experiment location estimate with the reported sequencing facility. Select a value to see the sources in its run card.
+[Open SRR1548331](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82&run=SRR1548331) to compare the experiment location estimate with the reported sequencing facility. Select a value to see the sources in its run card.
 
 | Field | What it tells you | Example |
 |---|---|---|
@@ -62,9 +62,11 @@ An **I** beside Experiment location can mean that we estimated the country from 
 
 ## Finding a study or a run
 
-**Study IDs by archive** puts the main study ID first. Its first archive supplied the study description. The other IDs are aliases for that same study. When archives share an ID, their names appear together. Click the cell to see the main ID, the source and the aliases separately. The detailed CSV preserves those three fields.
+**Study accession** shows one ID per run. We use the BioProject when the archives link it to the run. Otherwise, we keep the sequencing study ID. The study count above the table counts distinct values in this column.
 
-Open **Run accession** to see where the individual run is listed. For example, [SRR20666405](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81&run=SRR20666405) appears in SRA and ENA, while GEO supplied its study description. Try `study_source:geo AND study_aliases:SRP388373`. The run links stay available even when the study has no archive ID.
+For [SRR35284107](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82&run=SRR35284107), the table shows [PRJNA1303337](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1303337). The [archive record](https://www.ncbi.nlm.nih.gov/sra/SRR35284107) also gives the SRA study ID SRP609391. Search for either ID. To see the original identifier and links, open the run and expand **Accessions & study**.
+
+Open **Run accession** to see where the individual run is listed. For example, [SRR20666405](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82&run=SRR20666405) appears in SRA and ENA, while GEO supplied its study description. Try `study_source:geo AND study_aliases:SRP388373`. The run links stay available even when the study has no archive ID.
 
 ## Table sections
 
@@ -75,7 +77,7 @@ Open **Run accession** to see where the individual run is listed. For example, [
 | RNA & library | Assay type, Cellular resolution, Library source, Strandedness, RNA enrichment, Library selection, cDNA priming, Library protocol |
 | Sequencing | Read layout, Platform, Instrument model, Sequencing facility, Read count, Base count |
 | Titles & descriptions | Study title, Study description, Sample title, Sample description, Experiment title |
-| Accessions & study | Study accession, Sample accession, Experiment accession, Study IDs by archive, First public, Last updated |
+| Accessions & study | Study accession, Sample accession, Experiment accession, First public, Last updated |
 | Publications | Linked papers, Authors, Journal, PubMed ID, DOI |
 | Duplicates | Duplicate detected, Duplicate run IDs |
 
@@ -88,8 +90,8 @@ Choose **Add filters → Duplicate detected**. Select **Yes** to see every match
 | Result | Runs | Meaning |
 |---|---:|---|
 | Yes · A | 7,205 | An archive explicitly connects the IDs, the complete sequencing files match, or both NCBI fingerprints and counts match. |
-| Yes · A + I | 470 | The read fingerprint and detailed statistics support inferred reuse. [Example](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81&run=SRR1015595) |
-| No · A | 149,237 | No match met these criteria. This includes 180 runs with inconclusive comparisons. [Example](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-81&run=SRR1587697) |
+| Yes · A + I | 470 | The read fingerprint and detailed statistics support inferred reuse. [Example](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82&run=SRR1015595) |
+| No · A | 149,237 | No match met these criteria. This includes 180 runs with inconclusive comparisons. [Example](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82&run=SRR1587697) |
 
 The 7,675 Yes runs belong to 3,710 groups. Both the representative and its copies are Yes. To keep one run per group, use the default view. Filtering to No excludes representatives as well. A No means no qualifying match was detected in this snapshot. It cannot establish that the data are unique.
 
