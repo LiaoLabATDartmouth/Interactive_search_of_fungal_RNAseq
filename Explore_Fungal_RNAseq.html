@@ -1785,7 +1785,7 @@ function content74(dd,r,c){
  }
  line(why);
  for(const [label,url]of links)refs.append(anchor(label,url));
- if(c===140&&orig&&orig!==x)line('Original SeqOut country value “'+orig+'”. The sample record alone cannot tell us where the experiment took place.');
+ if(c===140&&orig&&orig!==x)line('Original SeqOut country value “'+orig+'”.');
  if(!mask&&c!==165){
   const sam=resolved(47,r);
   if(sam&&/^SAM[NED][A-Z]*\d+$/i.test(sam))refs.append(anchor('Sample record · '+sam,'https://www.ebi.ac.uk/ena/browser/api/xml/'+sam))
