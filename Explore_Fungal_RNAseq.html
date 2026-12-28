@@ -562,7 +562,19 @@ section.filters,section.filters.flex46{display:flex;flex-direction:column;align-
 td.status.Representative span{background:#daf0eb;color:#125948}
 td.status.Unverified span{color:#624619;background:#fff0d6}
 </style>
-<style>.flag64{font-size:.86em;font-weight:600;color:#394f6a}#fields small.reason{display:block;margin:.25em 0}
+<style>
+.proof21.inferred71{color:#572b87;background:#eee3fc;white-space:nowrap;font-style:normal;letter-spacing:normal;margin-left:4px}
+#fields .proofPair{display:inline-flex;gap:4px;align-items:center;margin-left:8px;vertical-align:middle;flex-wrap:wrap}
+#fields .proofPair .proof21{margin:0}
+#body td.add.hasInference71:not(.composition){max-width:465px}
+#body td.placeInference71{white-space:normal;overflow-wrap:anywhere;padding-block:5px}
+#body .placeInference71 .country69{white-space:nowrap}
+#body td.composition .proofPair{flex-wrap:wrap}
+.current>span:has(>.inferred71){display:flex;align-items:center;gap:4px}
+.current .value71{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.current .proof21.inferred71{margin:0;flex:none;padding:0 5px}
+@media(forced-colors:active){.proof21.inferred71{outline:1px solid currentColor}}
+#fields small.reason{display:block;margin:.25em 0}
 #fields .jump68{display:block;min-height:0;height:auto;width:fit-content;max-width:100%;margin:.32em 0 0;padding:0;color:#00655f;background:transparent;border:0;border-radius:2px;box-shadow:none;text-align:left;font:inherit;font-size:.9em;font-weight:600;line-height:1.45;white-space:normal;text-decoration:underline;text-underline-offset:.16em;cursor:pointer}
 #fields .jump68:focus-visible,#fields [data-extra68] dt:focus{outline:2px solid #007568;outline-offset:3px}
 #fields [data-extra68]{scroll-margin:5.1em 0 2em}
@@ -718,6 +730,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <p>Open a run and expand <b>Additional information · Publications</b> for the authors and a link to each paper. To include names in the table and CSV, choose <b>Additional information → Publications → Authors</b>. The search works even when the column is hidden.</p>
 <p>The author search uses the current links between runs and publications. A paper can reuse published data, so the authors may differ from the people who submitted the run. Some publication records list only initials or omit contributors.</p>
 <h3>Display options and colors</h3>
+<p>A purple <span class="proof21 inferred71">Inferred</span> badge means we interpreted the available evidence to assign a value. Open the run for the reasoning. Paper and Archive indicate where the evidence came from. CSV files keep the word “Inferred” in the applicable labels.</p>
 <p>Choose columns from <b>SeqOut</b> (30 fields) and <b>Additional information</b> (16 fields). Search by name and check any combination. <b>Select all</b> and <b>Select none</b> apply to the entire open menu, even during a search. The selected columns appear in the table and CSV. Click a row to see the full record.</p>
 <p>Open a run and expand <b>Run, library &amp; sample names</b> to find the <b>Run alias</b> (sometimes a file name), <b>Library name</b> (the label for the prepared library) and <b>Sample alias</b> (the label for the biological sample). You can search for all three. Use the accession numbers to look up records across studies.</p>
 <p>To find <b>Host</b>, <b>Tissue type</b>, <b>Cell type</b>, <b>Disease</b> or <b>Developmental stage</b>, open a run and expand <b>Sample &amp; experiment</b>. General search still finds these values. They are excluded from the table and its CSV export.</p>
@@ -767,7 +780,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <p><b>Cellular resolution</b> describes what each RNA profile represents. Select both bulk categories to see all likely bulk runs. Choose <b>Bulk RNA-seq - Confirmed</b> alone to require direct evidence.</p>
 <ul>
 <li><b>Bulk RNA-seq - Confirmed</b> — The sample record or paper identifies bulk RNA-seq or describes extracting RNA from a group of cells for one profile.</li>
-<li><b>Bulk RNA-seq - Inferred</b> — The methods or study design suggest that cells were measured together. We found no evidence of individual cell profiles for this run.</li>
+<li><b>Bulk RNA-seq</b> <span class="proof21 inferred71">Inferred</span> — The methods or study design suggest that cells were measured together. We found no evidence of individual cell profiles for this run.</li>
 <li><b>Single-cell RNA-seq</b> — Each RNA profile represents one cell, such as a yeast cell.</li>
 <li><b>Single host cell RNA-seq</b> — Each RNA profile represents one host cell. That cell can contain several fungal cells.</li>
 <li><b>Unknown</b> — We couldn’t determine whether the cells were measured individually or together. The records lack detail or disagree.</li>
@@ -1428,6 +1441,42 @@ async function load64(){
  await loadCounts68();
  for(const c of touched64)delete cols[c].keys64;
 }
+function compositionBadges71(node,r,separate){
+ node.append(mk('span',v(61,r)));
+ const src=v(basis11,r);
+ if(src!=='Unknown'&&(!separate||src.includes('Conflict'))){
+  const badges=mk('span',null,'proofPair');
+  for(const tag of src.split(' + ')){
+   if(separate&&tag!=='Conflict')continue;
+   const b=mk('span',tag,'proof21'+(tag==='Archive'?' record':tag==='Conflict'?' conflict':''));
+   b.title=tag==='Conflict'?'The paper and archive give conflicting information about this sample.':
+    tag==='Paper'?'The paper describes this sample or the experimental group it came from.':
+    'The sequencing archive describes the sample, experiment or library.';
+   badges.append(b)
+  }
+  node.append(badges)
+ }
+}
+function inferredBadge71(node,note){
+ const b=mk('span','Inferred','proof21 inferred71');
+ if(note)b.title=note;
+ const pair=node.querySelector('.proofPair');
+ if(pair)pair.append(b);else node.append(' ',b);
+ if(node.tagName==='TD')node.classList.add('hasInference71')
+}
+function displayInference71(node,c,x){
+ const bulk=c===assayColumn&&x==='Bulk RNA-seq - Inferred';
+ const site=c===locationEvidence69&&typeof x==='string'&&x.startsWith('Inferred · ');
+ if(!bulk&&!site)return false;
+ node.replaceChildren(mk('span',bulk?'Bulk RNA-seq':x.slice('Inferred · '.length),'value71'));
+ inferredBadge71(node,bulk?'The study design suggests the cells were measured together.':optionalLabels47[c][x]);
+ return true
+}
+function markReviewed71(node,r,c,x){
+ const proof=get64(r,c);
+ if(proof&&node.tagName==='TD')node.title=proof.basis;
+ if(proof?.inferred&&x&&!node.querySelector('.inferred71'))inferredBadge71(node,proof.basis)
+}
 function label64(r,c,x){
  const a=get64(r,c);
  return a?.inferred&&x?x+' · Inferred':x
@@ -1521,8 +1570,14 @@ function placeReason69(r,i,x){
 }
 function placeBadge69(node,r,i){
  const a=fieldAudit62,iso=a.countries69.slice(2*r,2*r+2).trim(),state=(i===21?a.sampleFlags69:a.studyFlags69)[r];
- if(i===21&&iso)node.append(mk('span',' · '+iso+(state==='K'?' (inferred)':''),'country69'));
- if(state==='I')node.append(mk('span',' · Inferred','country69'))
+ const card=node.tagName==='DD',codeOnly=i===21&&state==='K'&&iso;
+ if(i===21&&iso&&(!card||codeOnly)){
+  const code=mk('span',' · '+iso,'country69');
+  if(codeOnly)inferredBadge71(code,'Only the country code was inferred from the named location.');
+  node.append(code)
+ }
+ if(state==='I')inferredBadge71(node,i===21?'The experiment location was inferred. Open Location evidence for the source.':'The study country code is an estimate from SeqOut.');
+ if(!card&&(codeOnly||state==='I'))node.classList.add('placeInference71')
 }
 function paintSource(node,r,i,original,detail=false){
  const {state,reason,changed,standard}=describeCell(i,r,original);
@@ -3020,7 +3075,8 @@ function renderCounts(f){
   }
   n=familySummary.length;
  }
- value.textContent=button.closest('.rank')&&n?f.label+' · '+base[first]:familySummary?.[0]||base[first];
+ if(!displayInference71(value,+binds[f.id],base[first]))
+  value.textContent=button.closest('.rank')&&n?f.label+' · '+base[first]:familySummary?.[0]||base[first];
  badge.hidden=n<2;badge.textContent=n>1?'+'+fmt(n-1):'';
  const names=(familySummary||chosen.map(o=>base[o.index])).slice(0,12).join(', ')+(n>12?' …':'');
  button.title=names||base[0];button.classList.toggle('chosen',!!n);
@@ -3205,6 +3261,7 @@ function optionRow59(f,opt,fragment){
    line.classList.add('noMatch56');input.disabled=!opt.selected;
    line.title='No matching runs under your current search and filters.'
   }
+  displayInference71(label,+binds[f.id],f.base[i]);
   const meaning=f.strainNotes?.get(opt.value)||categoryExplanation(f,opt);
   if(meaning)label.append(mk('small',meaning,'scopeText'));
   if(f.id==='scope'&&opt.value==='Unverified'&&available)label.append(paperBreakdown(f.paperCounts));
@@ -3693,11 +3750,14 @@ async function details(r,locate=null){
     d.dataset.rawIndex='-114';showPrimer50(dd,r,x)
    }
    else if(c===locationEvidence69){
-    dd.textContent=x;dd.append(mk('small',optionalLabels47[c][x],'reason'));
+    if(!displayInference71(dd,c,x))dd.textContent=x;
+    dd.append(mk('small',optionalLabels47[c][x],'reason'));
     const jump=mk('button','See location and sources','detailJump68');jump.type='button';
     jump.onclick=()=>{const row=el('fields').querySelector('[data-raw-index="21"]');row.closest('details').open=true;row.scrollIntoView({block:'center'});row.tabIndex=-1;row.focus({preventScroll:true})};
     dd.append(jump)
    }
+   else if(c===61&&x)compositionBadges71(dd,r,false);
+   else if(c===assayColumn){if(!displayInference71(dd,c,x))dd.textContent=x??'—'}
    else if(c===authorColumn)showAuthors43(dd,r);
    else if(x==null)dd.textContent='—';
    else if(c===member11&&String(x).includes('|')&&v(61,r)!=='Multiple species'){
@@ -3745,6 +3805,8 @@ async function details(r,locate=null){
     const u=isSource?codeLink(i,x,r):c===76?codeLink(103,x,r):c===60?null:link(c,x,r);
     if(u)dd.append(anchor(String(x),u));else dd.textContent=typeof x==='number'?fmt(x):String(x)
    }
+   if(isSource&&(i===21||i===37)&&x)placeBadge69(dd,r,i);
+   if(!isSource)markReviewed71(dd,r,c,x);
    helpFor(dt,explain[c]);d.append(dt,dd);
    if(isSource){
     d.dataset.rawIndex=i;
@@ -3976,22 +4038,10 @@ function paint(){
     else if(c===studyIDs45||c===sampleIDs45)links45(td,otherLinks45(r,c===studyIDs45?studyFields45:sampleFields45));
     else if(c===pubUrl11){td.append(studyLink(x))}
     else if(c===61){
-     td.className='composition';td.append(mk('span',v(61,r)));
-     const src=v(basis11,r);
-     if(src!=='Unknown'&&(!selectedColumns.has(compositionEvidence59)||src.includes('Conflict'))){
-      const badges=mk('span',null,'proofPair');
-      for(const tag of src.split(' + ')){
-       if(selectedColumns.has(compositionEvidence59)&&tag!=='Conflict')continue;
-       const b=mk('span',tag,'proof21'+(tag==='Archive'?' record':tag==='Conflict'?' conflict':''));
-       b.title=tag==='Conflict'?'The paper and archive give conflicting information about this sample.':
-        tag==='Paper'?'The paper describes this sample or the experimental group it came from.':
-        'The sequencing archive describes the sample, experiment or library.';
-       badges.append(b)
-      }
-      td.append(badges)
-     }
+     td.className='composition';compositionBadges71(td,r,selectedColumns.has(compositionEvidence59));
      td.title=compositionHelp[v(61,r)]
     }
+    else if(c===assayColumn||c===locationEvidence69){if(!displayInference71(td,c,x))td.textContent=x}
     else if(c===sourceColumn22){td.textContent=x;td.title=v(sourceEvidence23,r).split(' · Source link ')[0]}
     else if([4,5,11,72,79].includes(c)){const key=({4:'selection',5:'strategy',11:'source',72:'evidence',79:'compare'})[c];td.textContent=pretty(key,normalize(key,x))}
     else if(c===76){td.append(anchor(x.match(/(?:PMC)?[0-9]+(?=\/?$)/)?.[0]||'Article',x))}
@@ -4018,8 +4068,7 @@ function paint(){
    if(c===37)td.classList.add('sci');
    if(c===0&&metadataSource48(r)==='ENA supplement'){td.classList.add('ena');td.firstChild.title='Supplementary record with metadata from ENA.'}
    if(c===member11)td.title=x+(v(memberNote11,r)?' · '+v(memberNote11,r):'');if(c===assayColumn||c===11)td.title=v(assayWhy,r);
-   const proof=get64(r,c);
-   if(proof){td.title=proof.basis;if(proof.inferred)td.append(mk('small',' · Inferred','flag64'))}
+   markReviewed71(td,r,c,x);
    tr.append(td)
   }
   frag.append(tr)

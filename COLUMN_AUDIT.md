@@ -2,7 +2,7 @@
 
 ## December 27, 2026 · Version 70
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-70) · [See all 38 SeqOut fields](./SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-71) · [See all 38 SeqOut fields](./SeqOut_fields.csv)
 
 The menu offers **30 SeqOut columns** and **16 Additional information columns**. The other eight SeqOut fields are searchable in run details. The 14 default columns are unchanged.
 
@@ -12,9 +12,9 @@ Open a run and expand **Run, library & sample names**. General search still find
 
 | Field | What the name refers to | Example |
 |---|---|---|
-| [Run alias](https://ena-docs.readthedocs.io/en/latest/submit/reads/programmatic.html) | A label for the sequencing run. It can be a file name. | [SRR10246852](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-70&run=SRR10246852) uses `S_uvarum_REP3_17086_CGTACG_read1.fastq.gz`. |
-| [Library name](https://www.ncbi.nlm.nih.gov/sra/docs/submitportal/) | The label for the material prepared for sequencing. It can include the treatment or replicate number. | [CRR013603](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-70&run=CRR013603) uses `cd56-0h-rep2`. |
-| [Sample alias](https://ena-docs.readthedocs.io/en/latest/submit/samples/programmatic.html) | The name used for the biological sample in this submission. It can help match the sample to a paper. | [ERR11275694](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-70&run=ERR11275694) uses `Alternaria burnsii NCIM 1409 Day 1 Rep 1`. |
+| [Run alias](https://ena-docs.readthedocs.io/en/latest/submit/reads/programmatic.html) | A label for the sequencing run. It can be a file name. | [SRR10246852](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-71&run=SRR10246852) uses `S_uvarum_REP3_17086_CGTACG_read1.fastq.gz`. |
+| [Library name](https://www.ncbi.nlm.nih.gov/sra/docs/submitportal/) | The label for the material prepared for sequencing. It can include the treatment or replicate number. | [CRR013603](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-71&run=CRR013603) uses `cd56-0h-rep2`. |
+| [Sample alias](https://ena-docs.readthedocs.io/en/latest/submit/samples/programmatic.html) | The name used for the biological sample in this submission. It can help match the sample to a paper. | [ERR11275694](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-71&run=ERR11275694) uses `Alternaria burnsii NCIM 1409 Day 1 Rep 1`. |
 
 Use **Run accession** to identify a sequencing run and **Sample accession** to find its biological sample. Names can repeat across studies. **Library selection** and **RNA enrichment** still describe how the library was prepared.
 
@@ -28,7 +28,7 @@ We compared the records before and after this change. All 38 SeqOut fields kept 
 
 ## December 27, 2026 · Version 69
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-70) · [Download the 38-field summary](./SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-71) · [Download the 38-field summary](./SeqOut_fields.csv)
 
 Version 69 offered 33 SeqOut and 16 Additional information columns. We removed Organism counts and compared displayed values with version 68.
 
@@ -40,7 +40,7 @@ We want to know where researchers grew, treated or harvested the material for RN
 
 If the site remains unclear, we use the country of the researchers credited with the experimental work, followed by the corresponding author’s affiliation. We label these estimates **Inferred**. When several countries remain plausible at the same level, the location stays blank. The location in the paper’s byline may differ from the lab or field site.
 
-**Study country code** refers to a study contact, organization or SeqOut estimate. For [ERR12950665](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-70&run=ERR12950665), [ENA](https://www.ebi.ac.uk/ena/browser/view/ERR12950665) records Czechia (CZ). SeqOut estimates the United Kingdom (GB) for the study. The [paper](https://pubmed.ncbi.nlm.nih.gov/39791427/) describes a later culture without naming the site. We preserved the archive entry and explain the uncertainty on the run card. See the [UN country code list](https://unstats.un.org/unsd/methodology/m49/overview/) for two-letter codes.
+**Study country code** refers to a study contact, organization or SeqOut estimate. For [ERR12950665](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-71&run=ERR12950665), [ENA](https://www.ebi.ac.uk/ena/browser/view/ERR12950665) records Czechia (CZ). SeqOut estimates the United Kingdom (GB) for the study. The [paper](https://pubmed.ncbi.nlm.nih.gov/39791427/) describes a later culture without naming the site. We preserved the archive entry and explain the uncertainty on the run card. See the [UN country code list](https://unstats.un.org/unsd/methodology/m49/overview/) for two-letter codes.
 
 | Location review | Default view · 152,536 | All runs · 156,912 |
 |---|---:|---:|
@@ -66,9 +66,9 @@ After filling blanks, 94,079 comparable pairs agree and 10,970 differ. Another 5
 
 ### How to inspect a decision
 
-- [ERR1607753](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-70&run=ERR1607753) has an exact sample ID in [Supplementary Table S1](https://pubmed.ncbi.nlm.nih.gov/33750297/). The row identifies the country and the field sample.
-- [SRR12342701](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-70&run=SRR12342701) belongs to a [fruiting trial](https://pubmed.ncbi.nlm.nih.gov/33868600/). The authors describe 110 samples selected for RNA analysis from that trial.
-- [SRR14095774](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-70&run=SRR14095774) belongs to the human sample group in a [study with several experimental settings](https://pubmed.ncbi.nlm.nih.gov/34724829/). The hospital assignment uses the initials in the sample name. We did not extend it to the other groups.
+- [ERR1607753](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-71&run=ERR1607753) has an exact sample ID in [Supplementary Table S1](https://pubmed.ncbi.nlm.nih.gov/33750297/). The row identifies the country and the field sample.
+- [SRR12342701](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-71&run=SRR12342701) belongs to a [fruiting trial](https://pubmed.ncbi.nlm.nih.gov/33868600/). The authors describe 110 samples selected for RNA analysis from that trial.
+- [SRR14095774](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-71&run=SRR14095774) belongs to the human sample group in a [study with several experimental settings](https://pubmed.ncbi.nlm.nih.gov/34724829/). The hospital assignment uses the initials in the sample name. We did not extend it to the other groups.
 
 We screened linked records by computer, including 4,649 article files and 19,583 supplementary files, then checked selected methods and ambiguous cases in context. We also checked available abstracts, contributor statements, corresponding author tags and affiliation records. Where an article identifies a correspondence contact but does not map the contact to a name, we use a shared country only if all mapped author affiliations support it. A publisher contact in PubMed can serve as a likely corresponding author. These are estimates. Automated matching may miss a location or associate a contributor with the wrong stage. The counts describe the reviewed snapshot.
 
