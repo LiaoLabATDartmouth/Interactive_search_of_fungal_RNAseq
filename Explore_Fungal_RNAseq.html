@@ -587,8 +587,8 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <style>
 /* One table. Color identifies evidence, never confidence. */
 .legend72,.legend72>span,.tags72,#jump72,.cell72{display:inline-flex;align-items:center}
-.legend72{gap:14px;font-size:13px;font-weight:550;color:#304948;white-space:nowrap}
-.legend72>span{gap:5px}.tags72{gap:3px;vertical-align:middle;margin-left:7px;font-style:normal;flex:none;line-height:1}
+.legend72{max-width:100%;flex-wrap:wrap;gap:6px 14px;font-size:13px;font-weight:550;color:#304948;white-space:nowrap}
+.legend72>span{gap:5px;white-space:nowrap}.tags72{gap:3px;vertical-align:middle;margin-left:7px;font-style:normal;flex:none;line-height:1}
 .tag72,.legend72 b.tag72,#fields .tag72{border-radius:5px;min-width:17px;height:18px;padding:0 3px;box-sizing:border-box;font:700 11.5px/18px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:center;display:inline-block;font-style:normal;letter-spacing:0}
 .tP,#fields .tP{color:#085744;background:#caeddf;box-shadow:inset 0 0 0 1px #adddcd}
 .tA,#fields .tA{color:#244e80;background:#dceafb;box-shadow:inset 0 0 0 1px #c3d8f1}
@@ -631,7 +631,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 #glossary>div{display:block;padding:12px 0;border-bottom:1px solid #e0e8e6}
 #glossary>div[hidden]{display:none}#glossary dt{margin-bottom:5px;font-weight:650;color:#0e6056}
 #glossary dd{margin:0;line-height:1.5}#sources #lookup{width:100%;margin-top:4px}
-@media(max-width:705px){.card>.row .legend72{gap:9px;font-size:12px;margin-left:0}.card>.row{gap:4px}#jump72{padding:5px 8px;gap:2px}#jump72 button{font-size:12px;padding:4px 7px}#body td.run{max-width:158px}#body td.run button{font-size:12px;padding-left:0}#catalogFilters46{display:block;columns:1}#head .bands th>span{left:0}#body td.run .tags72{margin-left:3px}#body td.run button:before{display:none}}
+@media(max-width:705px){.card>.row .legend72{gap:5px 9px;font-size:12px;margin-left:0}.card>.row{gap:4px}#jump72{padding:5px 8px;gap:2px}#jump72 button{font-size:12px;padding:4px 7px}#body td.run{max-width:158px}#body td.run button{font-size:12px;padding-left:0}#catalogFilters46{display:block;columns:1}#head .bands th>span{left:0}#body td.run .tags72{margin-left:3px}#body td.run button:before{display:none}}
 #fields details>div.focus72{box-shadow:inset 3px 0 0 #14836d;background:#eef9f6}
 .more72{margin:6px 0}.more72 summary{font-size:12px;color:#475963;cursor:pointer}.more72 a{display:block;margin:5px 0;font-size:13px}
 </style>
@@ -779,7 +779,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 </section>
 <div id="groupbar" hidden><span id="groupmsg"></span><button class="plain" id="closegroup">Back to results</button></div><main class="card">
 <div class="row"><div id="total" class="count" role="status" aria-live="polite">Opening the run table…</div>
-<div class="legend72" aria-label="Evidence labels"><span><b class="tag72 tP">P</b>Paper</span><span><b class="tag72 tA">A</b>Archive</span><span><b class="tag72 tI">I</b>Inferred</span></div></div><nav id="jump72" aria-label="Jump to table section"></nav>
+<div class="legend72" aria-label="Evidence labels"><span><b class="tag72 tP">P</b>Supported by paper</span><span><b class="tag72 tA">A</b>Supported by data archive</span><span><b class="tag72 tI">I</b>Inferred</span></div></div><nav id="jump72" aria-label="Jump to table section"></nav>
 <div class="view" id="scroll" tabindex="0"><table aria-label="Short-read fungal RNA sequencing runs"><thead id="head"></thead><tbody id="body"></tbody></table><div id="empty" class="none" hidden>No runs match these filters. Change a filter or reset the table.</div></div>
 <div class="foot"><div class="rangeBar"><span class="dim" id="range"></span>
 <label id="moreRecords"><input type="checkbox" id="allRecords">Include duplicate copies and supplementary ENA runs</label><span id="dupScope56" hidden>Duplicate detection includes matching hidden runs. <button type="button" class="plain" id="clearDup56">Clear filter</button></span></div>
@@ -791,8 +791,8 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <dialog id="details"><div class="dhead"><h2 id="runTitle"></h2><button class="close" aria-label="Close">×</button></div><aside id="runWarnings51" role="note" aria-label="Sequencing warnings" hidden></aside><dl class="fields" id="fields"></dl></dialog>
 <dialog id="sources"><div class="dhead"><h2>Explanations</h2><button class="close" aria-label="Close">×</button></div>
 <div class="prose">
-<h3>How to read the table</h3><div class="legend72" aria-label="Evidence labels"><span><b class="tag72 tP">P</b>Paper</span><span><b class="tag72 tA">A</b>Archive</span><span><b class="tag72 tI">I</b>Inferred</span></div>
-<p>Each badge applies to the value beside it. <b>P</b> means a publication, supplement or citation record. <b>A</b> means archive metadata, including taxonomy and fields carried through the catalog. <b>I</b> marks an interpretation or a calculation. Several badges can apply. A source badge tells you where a value came from. It does not guarantee independent verification.</p>
+<h3>How to read the table</h3><div class="legend72" aria-label="Evidence labels"><span><b class="tag72 tP">P</b>Supported by paper</span><span><b class="tag72 tA">A</b>Supported by data archive</span><span><b class="tag72 tI">I</b>Inferred</span></div>
+<p>Each badge applies to the value beside it. <b>P</b> includes a paper, its supplements or its citation record. <b>A</b> includes submitted records and NCBI taxonomy. <b>I</b> marks a value we inferred or calculated from the evidence. A value can have several badges. Open a run to see the sources behind each value.</p>
 <p>An em dash means a value is missing. Unknown means the available evidence did not settle the question. Open a run for its sources, original values that differ and any conflicts. Quotation marks identify source text. If the original wording is unavailable, the card says so.</p>
 <h3>How we choose each value</h3>
 <p>We match sources to the specific run and prefer the most complete record for that field. A method tied to this sample carries more weight than a study-wide label. We preserve both accounts when the evidence disagrees.</p>
@@ -2123,7 +2123,7 @@ function closeColumns(){}
 const secondary68=c=>[...studyParts78,member11,studyIDs45,sampleIDs45,64,66].includes(c);
 const sector72=c=>groups72.find(g=>g[1].includes(studyParts78.includes(c)?160:c))?.[0]||'Record details';
 const maskIndex72=new Map([37,9,61,130,108,106,112,114].map((c,i)=>[c,i*3]));
-const tagNames72={P:'Paper or citation record',A:'Archive record',I:'Inferred from evidence'};
+const tagNames72={P:'Supported by paper',A:'Supported by data archive',I:'Inferred'};
 let unified72,originalStrain72;
 function submitted72(r){const k=originalStrain72;return k.d[k.i?k.i[r]:r]}
 async function bindColumnControls(){

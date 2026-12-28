@@ -1,10 +1,16 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-78) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-79) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
 Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 43 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
 ## Evidence and scope
+
+| Badge | Meaning |
+|---|---|
+| **P** | Supported by paper |
+| **A** | Supported by data archive |
+| **I** | Inferred |
 
 The browser selects the most specific evidence that can be tied to the run and its experiment. A study label alone cannot resolve conflicting sample information. The card shows the original value when a display value differs. Missing values use a dash. A method or other assessment that cannot be determined is shown as unknown or unverified.
 
