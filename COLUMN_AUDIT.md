@@ -1,8 +1,64 @@
 # Fungal RNA-seq column audit
 
-This historical review describes the December 25 column layout. The [current catalog](README.md) adds Composition evidence, bringing Additional information to 20 fields. See [the 39 retained SeqOut fields and their current counts](SeqOut_fields.csv).
+## December 27, 2026 · Version 68
 
-25 December 2026 · [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261226-62) · [Additional column map](Additional_columns_audit.csv) · [54 source fields](SeqOut_fields.csv) · [All 8,722 field comparisons](Column_pairs.tsv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-68) · [Current SeqOut fields](SeqOut_fields.csv) · [Catalog guide](README.md)
+
+The table now offers **34 SeqOut columns and 15 Additional information columns**. All 14 default columns are unchanged. Open a run to see the identifiers, species and sequencing counts behind a table entry. General search still covers those values.
+
+### What changed
+
+The comparison covered all 156,912 published runs, including the 152,536 in the default view. We compared the 20 previous Additional information fields with all 39 retained SeqOut fields, including the five sample fields available only in run details. We also compared all 190 pairs within Additional information. These counts refer to the version 67 baseline, before filling 96 missing read counts.
+
+| Previous column | What the comparison found | Where to find the values |
+|---|---|---|
+| Other study IDs | Of 73,291 runs with linked study IDs, 68,242 repeated IDs already in the source fields, including Study aliases. The other 5,049 had at least one more ID. | Follow the link under Study accession in a run. Archive links separates the BioProject, archive study and GEO series. |
+| Other sample IDs | Of 151,850 runs with linked sample IDs, 1,634 only repeated an alias. The other 150,216 had at least one more ID. | Follow the link under Sample accession. Archive links keeps BioSample and archive sample IDs separate. |
+| SRA sequencing records | 150,435 runs had both a Read count and an SRA record count. They differed in 6,752 runs. One SRA record can contain both reads of a pair. | Follow the link under Read count to Instrument and counts. |
+| Complete read pairs in SRA | The SRA pair total differed from Read count in 60,319 of those 150,435 runs. In 793 runs SRA marked only some records as complete pairs. | Instrument and counts shows both SRA totals, including reported zeros. An empty field means the count was unavailable. |
+| Reported fungal species | The list was identical to Scientific name in 133,807 runs. It differed in 17,765 runs and was empty in 5,340. In 3,440 runs it listed more than one fungus. | Open Composition. A link under Scientific name takes you there when the list differs. In the detailed CSV the existing header is **Species counted**. |
+
+The table and regular CSV keep a single column for each main value. **Explanations → Export detailed CSV** still includes all 86 supporting fields plus the run accession. Use the run accession to join the files. The detailed CSV separates linked IDs by archive and carries both SRA counts.
+
+For example, [SRR24223557](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-68&run=SRR24223557) keeps the selected sample accession and the different identifier found in the source material. In [ERR329079](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-68&run=ERR329079), several linked sample IDs reflect a pool. Across the catalog, 72 runs had different sample identifiers with the same prefix and six had different study identifiers with the same prefix. All 78 have a warning in their run cards. Check the evidence before treating two IDs as interchangeable. [ENA’s guide to accessions](https://ena-docs.readthedocs.io/en/latest/submit/general-guide/accessions.html) describes the types of records these IDs identify.
+
+Where several fungi appear, read the species evidence before inferring which organisms contributed RNA. For example, the species list in 18 runs in [PRJNA810376](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA810376) names two fungi studied together. The specific collection stage matters for the sample composition.
+
+### Which fields stayed in the menu
+
+| Columns kept | What they add |
+|---|---|
+| Run archive | 141,358 runs appear in more than one archive. Study source identifies the source of the study record. An accession identifies a particular record. |
+| Sample strain | Of 100,010 populated strain labels, 94,692 were absent from the scientific name. The strain filter remains available. |
+| NCBI lineage | The submitted taxon’s ranks support comparisons across groups. A TaxID is a single identifier. |
+| Sample composition and Composition evidence | One describes the number of fungal species or strains. The other identifies which sources support that interpretation. Organism counts in SeqOut refer to a study. |
+| Fungal sample source | The material used for RNA extraction can differ from a recorded host or the original source of an isolate. |
+| Run cellular resolution and Strandedness | A broad library source can include several cellular resolutions. Strandedness provides a specific result for 40,907 runs with the general RNA-seq assay label. |
+| RNA enrichment, cDNA priming and Library protocol | Library selection can name a broad method such as cDNA. These fields separate the RNA fraction, the primers and the submitted protocol. |
+| Authors and Linked papers | Authors are searchable by name. There were 17,034 runs with a linked publication and neither a study PMID nor a DOI, and 8,177 with several linked publications. |
+| Duplicate status and Duplicate run IDs | These identify repeated sequencing data and the other runs in the group. Sharing a sample accession or alias is insufficient to establish a duplicate. |
+
+### How we handled missing counts
+
+**Read count** keeps the value reported by the selected source. **Base count** describes the combined sequence length in bases. An equal number in two fields does not establish that the fields use the same unit. We found 1,303 runs with SRA sequencing records and an empty Read count.
+
+- **96** had a directly reported ENA read count for the same run and experiment, with a matching base total. We filled Read count and aligned Depth source and Depth unit in the detailed export. [SRR34492698](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-68&run=SRR34492698) is one example.
+- **1,184** had a count for each read position in SRA. The card labels the sum **Inferred** and links to the source. The reported Read count stays empty. See [DRR023731](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-68&run=DRR023731).
+- **23** lacked sufficient information to establish a positive read total. We kept the source values and left Read count empty.
+
+After the update, **150,622** runs have a reported Read count. Of these, 148,551 appear in the default view. The 6,290 remaining blanks include the inferred totals and runs without usable archive counts. For [ERR12865542](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-68&run=ERR12865542), the card keeps ENA’s 696,128,302 reads, SRA’s 348,064,151 records and SRA’s pairing summary of zero. A zero in the summary alone cannot tell you whether the archive has both files.
+
+### Checks
+
+We compared exact values and values normalized for spacing and case, then examined identifier sets, count units, source roles and missing entries. For IDs we checked the primary accessions, canonical study accession, study aliases and sample alias. We compared the published fields before and after the change for all 156,912 accessions. No existing nonempty Read count or primary accession changed. All linked identifiers remained in the detailed export. The only changes to its 86 supporting fields were the source and unit for the 96 ENA fills. This was a metadata comparison using the saved source records. It did not recount reads in FASTQ files.
+
+---
+
+## Historical review · December 25, 2026
+
+The review below describes the December 25 layout. Its counts and column names apply to that release. The older comparison files remain available for reproducibility.
+
+25 December 2026 · [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261226-62) · [Additional column map](Additional_columns_audit.csv) · [Current source field summary](SeqOut_fields.csv) · [All 8,722 field comparisons](Column_pairs.tsv)
 
 The browser opens with 14 columns and 152,740 runs. Choose from 54 SeqOut fields and 19 **Additional information** columns. This audit explains how the 89 original additional fields map to the current browser. It includes the latest duplicate decisions and preserves all original SeqOut values.
 
