@@ -1,6 +1,6 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-82) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-83) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
 Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 39 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
