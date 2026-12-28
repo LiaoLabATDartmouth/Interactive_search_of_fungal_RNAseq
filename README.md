@@ -1,6 +1,6 @@
 # Fungal short-read RNA-seq
 
-**[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-74)** · [Field guide](COLUMN_AUDIT.md) · [Download for offline use](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html)
+**[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-75)** · [Field guide](COLUMN_AUDIT.md) · [Download for offline use](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/raw/refs/heads/main/Explore_Fungal_RNAseq.html)
 
 Updated December 28, 2026. The browser covers fungal **short-read RNA sequencing**, including single-end and paired-end runs, bulk and single-cell libraries, and mixed samples. Fungal taxonomy does not establish sample purity.
 
@@ -23,11 +23,11 @@ There are **156,912 runs**. The default view shows **152,536**. Use the checkbox
 
 Badges apply to individual values and can appear together. They describe provenance. They do not grade confidence. Missing and undetermined values have no badge. A paper linked to a study can inform one field without supporting the others.
 
-Run cards retain differing original values, source links, direct excerpts for conflicts and the reason a value was used. See [an instrument discrepancy](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-74&run=SRR5533656) or [a split species and strain](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-74&run=SRR21460048). When another reference lacks an exact excerpt, its link appears separately.
+Run cards retain differing original values, source links, direct excerpts for conflicts and the reason a value was used. See [an instrument discrepancy](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-75&run=SRR5533656) or [a split species and strain](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-75&run=SRR21460048). When another reference lacks an exact excerpt, its link appears separately.
 
 ## Where did the work happen?
 
-[Open SRR1548331](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-74&run=SRR1548331) to see how one run can have three places. Select a value to see the sources in its run card.
+[Open SRR1548331](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-75&run=SRR1548331) to see how one run can have three places. Select a value to see the sources in its run card.
 
 | Field | What it tells you | Example |
 |---|---|---|
@@ -48,13 +48,23 @@ Each field has a search option and a filter. Try `isolate_origin:"France: Paris"
 | Titles & descriptions | Study title, Study description, Sample title, Sample description, Experiment title |
 | Accessions & study | Study accession, Sample accession, Experiment accession, Main study ID, Study aliases, Study source, Run archive, Submitting center, Study country code, First public, Last updated |
 | Publications | Linked papers, Authors, Journal, PubMed ID, DOI |
-| Duplicates | Duplicate status, Duplicate run IDs |
+| Duplicates | Duplicate detected, Duplicate run IDs |
 
 The cards also retain names used by submitters, host details, other sample and study identifiers, distinct SRA counting units, additional evidence and duplicate checks. A field can be blank even when a paper is linked. A list of fungi in the study does not establish which ones were present in every library.
 
-## Compare duplicate runs
+## Duplicate detected
 
-A duplicate group has one representative and at least one redundant record. The other run IDs open a comparison. “No duplicate detected” means the available archive records did not identify matching sequencing data in this catalog. “Unverified” means a possible match remains uncertain. The duplicate filter includes hidden copies so either side of a match can be found. The [historical duplicate audit](Duplicate_audit.zip) uses the earlier label “Unique” and includes records screened out of this release.
+Choose **Add filters → Duplicate detected**. Select **Yes** to see every matching run, including the copies hidden in the default view. Click a run to see the evidence or select its duplicate IDs to compare the group. Clearing the filter restores the previous visibility setting.
+
+| Result | Runs | Meaning |
+|---|---:|---|
+| Yes · A | 7,205 | An archive explicitly connects the IDs, the complete sequencing files match, or both NCBI fingerprints and counts match. |
+| Yes · A + I | 470 | The read fingerprint and detailed statistics support inferred reuse. [Example](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-75&run=SRR1015595) |
+| No · A | 149,237 | No match met these criteria. This includes 180 runs with inconclusive comparisons. [Example](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-75&run=SRR1587697) |
+
+The 7,675 Yes runs belong to 3,710 groups. Both the representative and its copies are Yes. To keep one run per group, use the default view. Filtering to No excludes representatives as well. A No means no qualifying match was detected in this snapshot. It cannot establish that the data are unique.
+
+The [earlier duplicate audit](Duplicate_audit.zip) preserves the archive evidence, previous group roles and possible matches. Its historical snapshot includes some accessions excluded from this release.
 
 ## Snapshot and updates
 

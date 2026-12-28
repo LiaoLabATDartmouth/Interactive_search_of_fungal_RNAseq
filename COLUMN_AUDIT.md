@@ -1,6 +1,6 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-74) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-75) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
 Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 47 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
@@ -136,10 +136,22 @@ We match a study to publications by accession or explicit reference. Authors com
 
 ## Duplicates
 
-**Duplicate status · Duplicate run IDs**
+**Duplicate detected · Duplicate run IDs**
 
-We compare archive links, matching file checksums and sizes, and NCBI sequence fingerprints with counts. We mark inferred read matches with I. No duplicate detected means we found no match in the available data. An inconclusive candidate is Unverified. Each group has one representative and at least one redundant copy.
+Yes means at least one other run meets a duplicate criterion. An explicit archive cross-reference, identical complete sequencing files by checksum and size, or matching NCBI run and read fingerprints with matching counts earns A. We use A + I when only the read fingerprint and matching layout, read lengths and sequence counts support reuse. No carries A and means no match met these criteria. Possible matches remain in the run card. Duplicate run IDs lists the other group members. Its I badge flags inferred links.
+
+The filter counts every matching accession, including hidden copies. Both the representative and each copy count as Yes. The default view still keeps one representative per eligible group. We retain possible matches separately in the card.
+
+| Evidence for Duplicate detected | Result | Badge |
+|---|---|---|
+| An archive links two accessions to the same sequencing data | Yes | A |
+| The complete sequencing file sets have matching checksums and sizes | Yes | A |
+| NCBI run and read fingerprints match, along with sequencing counts | Yes | A |
+| Only the read fingerprint, layout, read lengths and detailed sequence counts support reuse | Yes | A + I |
+| None of those criteria is met | No | A |
+
+A direct match is sufficient for Yes with A. Ten runs have both a direct and an inferred match. The Duplicate run IDs badge applies to the full list, so it can carry I when Duplicate detected carries only A. Open the card to identify which links rely on inference.
 
 ## Records and downloads
 
-The table CSV follows the 47 fields in the browser and marks inferred locations in the values. The detailed CSV preserves the earlier 87 columns, including the run accession, and adds a value, badge list and source notes for each of the three location fields. Each badge list can contain P, A and I. Unknown values have an empty badge list. See the [previous field guide](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/blob/bebe657/COLUMN_AUDIT.md) for earlier exports.
+The table CSV contains 47 fields. Duplicate detected is always Yes or No. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for all three locations. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
