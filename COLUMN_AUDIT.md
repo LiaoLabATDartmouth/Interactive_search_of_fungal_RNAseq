@@ -1,6 +1,6 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-75) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-76) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
 Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 47 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
@@ -8,7 +8,11 @@ Updated December 28, 2026. The same rules are searchable in **Explanations**. Th
 
 The browser selects the most specific evidence that can be tied to the run and its experiment. A study label alone cannot resolve conflicting sample information. The card shows the original value when a display value differs. Missing values use a dash. A method or other assessment that cannot be determined is shown as unknown or unverified.
 
-Across 156,912 runs the species column has a value for 154,255 and the strain column has a value for 100,547. A strain may include the depositor’s isolate or genotype designation. We keep capitalization as reported and match names without regard to case. A missing strain does not establish the number of strains present.
+Across 156,912 runs the species column has a value for 154,282 and the strain column has a value for 102,895. A strain may include the depositor’s isolate or genotype designation. We keep capitalization as reported and match names without regard to case. A missing strain does not establish the number of strains present.
+
+The Species filter and Scientific name – Species agree across all 156,912 runs. This includes 2,630 runs with no species assignment. The archived lineage stays visible even when the submitted taxon covers only part of a mixture or uses a different name.
+
+NCBI provides a strain rank for 10,615 runs. In 8,959 runs the identifiers match, allowing for capitalization, spacing, taxonomic qualifiers or a synonym on the same NCBI node. Another 1,479 runs use different or more specific labels. We show both names and leave equivalence open. For 177 runs the sample has no usable strain label despite a strain rank in the submitted lineage. Another 92,457 runs have a sample ID without a formal strain rank. These counts describe runs, and more than one run can use the same strain.
 
 The run cards preserve source excerpts for 8,120 earlier disagreements, including differences between linked runs. Eight additional runs show conflicting statements about the sequencing provider. In 332 of the earlier cards, some other references lack recoverable original wording. Those links are listed separately. The presence of a quotation does not settle the conflict.
 
@@ -32,11 +36,11 @@ Each row represents a sequencing run. We use its public accession to match the s
 
 **Scientific name – Species**
 
-We use the species rank in the NCBI lineage. When several fungi are reported, we list the named species together. Where the rank is missing, we use the fungal sample evidence. If a submitted strain label supplies the species, we mark the assignment I. A genus alone cannot establish a species. The card preserves the submitted name.
+The Species filter uses exactly the names in this column. We use NCBI names where possible and keep earlier names in the run card. We check which fungi were sampled before including a second species. The name of a host or another organism in the study is insufficient. A dash means the species is uncertain.
 
 **Scientific name – Strain**
 
-We prefer the fungal strain or isolate label in the sample record. We can also use a strain explicitly named in the organism record. We mark I when extracting a strain from a title, description, genotype or combined label, or assigning a strain to a mixed record. We leave the field blank when a strain cannot be distinguished. A reference strain is not automatically the sample strain.
+We keep strain and isolate IDs reported for this sample, including clinical isolates and IDs assigned by researchers. Each name is checked against the NCBI strain rank when available. We preserve different names and explain them in the card. I marks an interpretation, such as identifying a strain from a sample title. A missing rank does not disqualify an ID.
 
 **Isolate origin**
 
@@ -102,7 +106,7 @@ We prefer a usable positive total from the matching run. Read counts may refer t
 
 **NCBI taxon ID · NCBI lineage**
 
-We use the NCBI taxon linked to the sample and its recorded lineage. When a taxon ID has been replaced, we use the supported current ID. The lineage describes the indexed taxon and can omit additional fungi.
+These fields preserve the taxon and lineage in the archive. A submitted taxon can be less specific than the sample record or describe only one fungus in a mixture. Use Species to filter by the reviewed sample names. NCBI strain searches the formal rank only.
 
 ## Titles & descriptions
 
