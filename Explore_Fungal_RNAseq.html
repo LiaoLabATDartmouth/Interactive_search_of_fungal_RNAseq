@@ -693,7 +693,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <p>Each row is one sequencing run. Click a row for its full record, including hidden fields. Open any filter for its definition, or hover over a label or column heading. Within a filter, a run can match any selected value. Different filters apply together. Select a heading to sort. To find one run by its ID, choose <b>Run accession</b> or enter <code>run=SRR6503046</code>.</p>
 <h3>How do I combine searches?</h3>
 <p>Select <b>Advanced</b> to build a search, or type directly into the search bar. <b>AND</b> requires both conditions. <b>OR</b> accepts either. AND runs first unless you use parentheses. Put phrases and literal words such as “and” in double quotes. Search ignores capitalization. Use <b>:</b> to search within a field and <b>=</b> to match a whole value.</p>
-<p>Try <code>author:Cramer AND species:"Aspergillus fumigatus"</code> or <code>(protocol:"Ribo-Zero" OR protocol:"RiboMinus") AND gb&gt;=1</code>. A field chosen beside the search bar applies to terms without a field name. General search covers all 39 SeqOut columns, all 20 Additional information columns and the fields in the detailed CSV. It includes hidden columns. A run ID can also match a reference in another record, such as a duplicate link. Your browser scans the catalog locally and shows progress for new searches.</p>
+<p>Try <code>author:Cramer AND species:"Aspergillus fumigatus"</code> or <code>(protocol:"Ribo-Zero" OR protocol:"RiboMinus") AND gb&gt;=1</code>. A field chosen beside the search bar applies to terms without a field name. General search covers all 39 SeqOut fields, including the five available only in run details. It also covers all 20 Additional information columns and the fields in the detailed CSV. A run ID can also match a reference in another record, such as a duplicate link. Your browser scans the catalog locally and shows progress for new searches.</p>
 <h3>Where should I look for a strain?</h3>
 <p>Use <b>Taxonomy → Species</b> for named fungi, including members of a mixture. <b>NCBI strain</b> uses formal taxonomy entries. To select several submitted labels, choose <b>Add filters → Sample strain → Apply filters</b>. Search for a label, check it and search again. Each run needs to match only one selected label. Capitalization and spaces at either end are ignored. Use <code>sample_strain=SC5314</code> for the exact label or <code>strain:SC5314</code> to include mentions in either strain field, including possible derivatives and mixtures.</p>
 <p>Keep <b>Reported fungal species</b> in the table to see which fungi were identified, and <b>NCBI lineage</b> to review the submitted taxon’s ranks. A single name cannot establish sample purity.</p>
@@ -709,7 +709,8 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <p>Open a run and expand <b>Additional information · Publications</b> for the authors and a link to each paper. To include names in the table and CSV, choose <b>Additional information → Publications → Authors</b>. The search works even when the column is hidden.</p>
 <p>The author search uses the current links between runs and publications. A paper can reuse published data, so the authors may differ from the people who submitted the run. Some publication records list only initials or omit contributors.</p>
 <h3>Display options and colors</h3>
-<p>Choose columns from <b>SeqOut</b> (39 fields) and <b>Additional information</b> (20 fields). Search by name and check any combination. <b>Select all</b> and <b>Select none</b> apply to the entire open menu, even during a search. The selected columns appear in the table and CSV. Click a row to see the full record.</p>
+<p>Choose columns from <b>SeqOut</b> (34 fields) and <b>Additional information</b> (20 fields). Search by name and check any combination. <b>Select all</b> and <b>Select none</b> apply to the entire open menu, even during a search. The selected columns appear in the table and CSV. Click a row to see the full record.</p>
+<p>To find <b>Host</b>, <b>Tissue type</b>, <b>Cell type</b>, <b>Disease</b> or <b>Developmental stage</b>, open a run and expand <b>Sample &amp; experiment</b>. General search still finds these values. They are excluded from the table and its CSV export.</p>
 <p><b>Reset default views</b> restores the first 10 SeqOut columns, from Run accession through Base count, plus Sample composition, Run cellular resolution, Strandedness and RNA enrichment. It keeps your search and filters.</p>
 <p>The table and CSV use corrected SeqOut values, including supported fills and standardized labels. Open a run to see the original entries and reasons for changes. The three colors beside <b>SeqOut</b> show which values we could confirm, which remain unconfirmed and which we corrected.</p>
 <p>Duplicate copies and supplementary ENA records are hidden by default. Blue run IDs identify runs whose metadata came from the separate ENA download.</p>
@@ -856,7 +857,7 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 <p><b>Libraries.</b> Full-length cDNA describes a preparation step. Of 54 libraries with that label, 22 had evidence of transcriptome RNA sequencing. These appear under RNA-seq. The review set aside 29 targeted URA3 libraries, two oligonucleotide pools and one direct RNA experiment focused on poly(A) sites. The original SeqOut strategy is preserved. Other specialized RNA assays remain searchable.</p>
 <p><b>Short reads.</b> Both single-end and paired-end runs were screened by platform, model and available depth. PacBio, Nanopore and capillary runs are excluded. The initial screen checked for unusually long reads by dividing bases by the archive count and expected ends, with a 500-base ceiling. The audit also checked NCBI spots where reported. The estimate depends on how many records contain both reads. Legacy 454 runs also require reported lengths. A platform alone cannot guarantee compatibility with a particular pipeline.</p>
 <p><b>Depth.</b> Counts are in individual bases and reported reads. SRA sequencing records have a separate column. Open a run to see any warnings about read length, read type or differences between the archives. One paired-end record in SRA can account for two ENA reads. Missing information alone does not trigger a warning. Empty cells indicate missing values. The table and CSV show a zero or negative placeholder as missing if the archive has no verified positive value.</p>
-<p><b>Search and export.</b> Use quotation marks for an exact phrase. Export CSV follows the active display and filters. Only selected columns are exported. To export only the 39 corrected SeqOut fields, choose Select all under SeqOut and Select none under Additional information. Text that could be interpreted as a spreadsheet formula is escaped.</p>
+<p><b>Search and export.</b> Use quotation marks for an exact phrase. Export CSV follows the active display and filters. Only selected columns are exported. To export the 34 selectable SeqOut columns, choose Select all under SeqOut and Select none under Additional information. Text that could be interpreted as a spreadsheet formula is escaped.</p>
 </details></div></dialog>
 <div id="tooltip" role="tooltip" hidden></div>
 <noscript>Enable JavaScript to view this offline table.</noscript>
@@ -1672,6 +1673,12 @@ async function moreProof(){
  }
 }
 const rawGroups=()=>[['Run & sequencing',baseColumns.slice(0,13)],['Sample & experiment',baseColumns.slice(13,30)],['Study & publication',baseColumns.slice(30)]];
+// The full source record is shared by the detail card, evidence and search.
+const cardKeys67=new Set(['host','tissue_type','cell_type','disease','dev_stage']);
+const cardOnly67=c=>rawcol(c)&&cardKeys67.has(data.raw[data.idx[rawIndex(c)]]);
+function displayGroups67(){
+ return rawGroups().map(([name,fields])=>[name,fields.filter(c=>!cardOnly67(c))])
+}
 function initColumnHelp(){
  for(const c of baseColumns){
   const i=rawIndex(c);
@@ -1691,15 +1698,17 @@ function initColumnHelp(){
   const hint=i in canonical?explain[canonical[i]]:changedHelp[i]||originalHelps.get(c);
   const csvName=data.raw[data.idx[i]];
   const meaning=i===4?'Which type of RNA sequencing was performed? Examples include RNA-seq and small RNA-seq.':hint;
-  explain[c]=meaning+' SeqOut and the exported CSV call this column “'+csvName+'”.';
+  explain[c]=cardOnly67(c)
+   ?meaning+' Open a run and expand Sample & experiment to see this field. You can also search for its value. SeqOut calls this field “'+csvName+'”.'
+   :meaning+' SeqOut and the exported CSV call this column “'+csvName+'”.';
  }
 }
 const selectedColumns=new Set();
 const menuColumns=el('columnMenu'),searchColumns=el('columnSearch'),checklist=el('columnList');
 let columnSource=null;
 const defaultColumns=()=>[...baseColumns.slice(0,10),61,assayColumn,strandColumn,enrichmentColumn];
-const columnGroups=source=>source==='seq'?rawGroups():groups;
-const columnFields=source=>source==='seq'?baseColumns:extras;
+const columnGroups=source=>source==='seq'?displayGroups67():groups;
+const columnFields=source=>source==='seq'?baseColumns.filter(c=>!cardOnly67(c)):extras;
 const menuButton=source=>el(source+'Columns');
 const columnName=source=>source==='seq'?'SeqOut':'Additional information';
 function resetColumns(initial=false){
@@ -1709,7 +1718,7 @@ function resetColumns(initial=false){
 }
 function updateColumns(initial=false,reset=false){
  const selected=c=>selectedColumns.has(c);
- views[mode]=joinedCols.filter(selected);
+ views[mode]=joinedCols.filter(c=>selected(c)&&!cardOnly67(c));
  for(const source of ['seq','extra']){
   const pool=columnFields(source),count=pool.filter(selected).length;
   el(source+'Count').textContent=count+' / '+pool.length;
@@ -1764,7 +1773,10 @@ function filterColumns(){
   }
   section.hidden=n===0;total+=n
  }
- el('columnEmpty').hidden=total>0;checklist.scrollTop=0;positionColumnMenu()
+ const empty=el('columnEmpty');
+ const card=columnSource==='seq'&&!total&&baseColumns.find(c=>cardOnly67(c)&&words.every(word=>fieldSearchText(heading(c)+' '+data.raw[data.idx[rawIndex(c)]]).includes(word)));
+ empty.textContent=card?heading(card)+' is available in run details. Open a run and expand Sample & experiment.':'No matching columns. Try another term.';
+ empty.hidden=total>0;checklist.scrollTop=0;positionColumnMenu()
 }
 function openColumns(source){
  if(exporting)return;
@@ -2649,7 +2661,7 @@ function refreshControls46(){
 }
 function configure46(){
  existing46.set(compositionEvidence59,'scopeBadge');
- for(const [title,columns] of [...rawGroups(),...groups]){
+ for(const [title,columns] of [...displayGroups67(),...groups]){
   for(const c of columns){
    if(!existing46.has(c)&&!choice46.has(c))continue;
    const e={c,name:heading(c),title,source:rawcol(c)?'seq':'extra',kind:type46(c),id:existing46.get(c)||'field46-'+c,shown:false,initial:false};
@@ -3977,7 +3989,7 @@ function initSpecs47(){
   const select=el(id);select.replaceChildren();
   for(const name of ['Common searches','SeqOut','Additional information']){
    const group=mk('optgroup');group.label=name;
-   for(const spec of searchSpecs47.values())if(spec.group===name){
+   for(const spec of searchSpecs47.values())if(spec.group===name&&!(name==='SeqOut'&&cardOnly67(spec.c))){
     const opt=new Option(spec.name,spec.key);opt.title=spec.hint;group.append(opt)
    }
    select.append(group)
