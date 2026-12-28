@@ -1,8 +1,8 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-77) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-78) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
-Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 46 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
+Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 43 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
 ## Evidence and scope
 
@@ -27,7 +27,16 @@ Counts include all 156,912 runs, including duplicate copies and supplementary EN
 
 We estimated the experiment country from author affiliations for 81,234 runs. We used the affiliations of researchers credited with experimental work for 14,360 runs, correspondence information for 61,764 runs and a country shared by all listed authors for 5,110 runs. These estimates carry **P + I**. In 6,946 runs, the relevant affiliations still pointed to multiple countries. A sequencing facility attributed to a run through a group of matching libraries also carries **I**.
 
-## Sample
+## Reading related fields
+
+All counts below include the 156,912 runs in this snapshot, including hidden copies. The P and A badges on Sample composition reproduce the source categories for every run. Open a run to read the notes.
+
+- For 434 runs, Library source says Transcriptome and Cellular resolution identifies single-cell RNA sequencing. Another 251 runs measured individual host cells.
+- Among 76,384 runs labeled cDNA in Library selection, 4,961 used random primers and 4,238 used oligo(dT). The primer remains unknown for 66,551.
+- Both experiment country and submission country were available for 77,408 runs. The codes differed for 4,241. Some of these locations are estimates. A difference alone does not establish a metadata error.
+- The 153,781 runs with a main study ID also have a study record source and an alias field. For 66,696 runs, two or more names in the alias field refer to the same ID. We display each identifier once, retaining its archive names. The remaining 3,131 runs have no linked main study record in these fields.
+
+## Taxonomy
 
 **Run accession**
 
@@ -41,13 +50,19 @@ The Species filter uses exactly the names in this column. We use NCBI names wher
 
 We keep strain and isolate IDs reported for this sample, including clinical isolates and IDs assigned by researchers. Each name is checked against the NCBI strain rank when available. We preserve different names and explain them in the card. A strain explicitly named in a sample title carries A. I marks an interpretation, such as extracting an ID from an ambiguous label. A missing rank does not disqualify an ID.
 
-**Sample composition · Composition evidence**
+**NCBI taxon ID · NCBI lineage**
 
-Composition counts fungal species and strains in the RNA sample. A named strain supports a single strain unless the evidence describes pooling. Several strains in a study alone do not establish a mixture. Composition evidence shows which sources contributed. We retain disagreements in the card.
+These fields preserve the taxon and lineage in the archive. A submitted taxon can be less specific than the sample record or describe only one fungus in a mixture. Use Species to filter by the reviewed sample names. NCBI strain searches the formal rank only.
+
+## Sample
+
+**Sample composition**
+
+How many fungal species and strains contributed RNA? A strain ID supports one strain unless there is evidence of pooling. P and A show whether a paper, an archive record or both support the assessment. Open the run for the evidence.
 
 **Fungal sample source**
 
-We use the material at RNA extraction. Growth in the laboratory counts as culture, even for an isolate that originally came from a host. We distinguish host tissue from fungal cells recovered directly from a host. Spores or tissue alone do not establish a culture step.
+What material was used for RNA extraction? Host sample containing fungi means the researchers extracted RNA from host material that included fungi. Fungi recovered from host material means they separated the fungi before extraction. We use Culture if the researchers grew them again before harvest.
 
 **Experiment location**
 
@@ -55,13 +70,17 @@ Where researchers grew, treated or harvested the material for RNA. We prefer an 
 
 ## RNA & library
 
+**Assay type**
+
+We use the experiment strategy and a more specific assay when supported by the protocol. Strand-specific RNA-seq belongs to RNA-seq here. The general label does not imply that every RNA was captured.
+
 **Cellular resolution**
 
 We use descriptions of cells, nuclei and libraries to distinguish individual fungal cells, individual host cells and bulk material. Ordinary RNA extraction from pooled material supports bulk. Conventional RNA-seq with no indication of individual cell measurements can support inferred bulk. Sparse or contradictory descriptions remain unknown.
 
-**Assay type**
+**Library source**
 
-We use the experiment strategy and a more specific assay when supported by the protocol. Strand-specific RNA-seq belongs to RNA-seq here. The general label does not imply that every RNA was captured.
+What material did the archive list for this library? Transcriptome is a broad source label. It can describe bulk or single-cell RNA. Check Cellular resolution to see whether the researchers measured cells together or individually.
 
 **Strandedness**
 
@@ -71,13 +90,17 @@ We use an explicit description of whether the library preserves strand direction
 
 We look for an explicit RNA selection or removal step. Starting from total RNA does not establish that it was sequenced without enrichment. If the method is ambiguous or incompatible across sources, we leave it unknown.
 
+**Library selection**
+
+Which preparation step did the archive report? Library selection may describe RNA capture, cDNA synthesis or amplification. The label cDNA alone gives no primer information. An oligo(dT) capture step can be followed by random priming.
+
 **cDNA priming**
 
-We identify the primer used to start cDNA synthesis. An RNA capture step or a generic cDNA label cannot establish which primer was used. Protocol-based interpretations carry I.
+Which primer started the conversion of RNA to cDNA? We use the documented primer or a supported protocol inference marked I. Selecting RNA with oligo(dT) alone does not establish which primer was used.
 
-**Library source · Library selection · Library protocol**
+**Library protocol**
 
-Library source describes the starting material. Library selection preserves the archive category for the preparation step, which can include amplification or priming. Library protocol gives the available preparation text for that experiment.
+The library protocol describes how researchers prepared this library. It can explain the RNA selection, primers and amplification behind the shorter labels.
 
 ## Sequencing
 
@@ -97,12 +120,6 @@ The facility that sequenced the RNA library. We check the experiment record, met
 
 We prefer a usable positive total from the matching run. Read counts may refer to individual reads or records containing a pair. We compare like units before reporting a conflict. Base count totals sequenced bases. The card retains separate SRA statistics.
 
-## Taxonomy
-
-**NCBI taxon ID · NCBI lineage**
-
-These fields preserve the taxon and lineage in the archive. A submitted taxon can be less specific than the sample record or describe only one fungus in a mixture. Use Species to filter by the reviewed sample names. NCBI strain searches the formal rank only.
-
 ## Titles & descriptions
 
 **Study title · Study description · Sample title · Sample description · Experiment title**
@@ -115,13 +132,21 @@ We match each title and description to the corresponding study, sample or experi
 
 These IDs link the run to its study, sample and sequencing experiment. We use the records for that run and keep alternative IDs in the card. If a supplementary table disagrees with the archive, we retain the archive link and show the competing evidence.
 
-**Main study ID · Study aliases · Study source · Run archive**
+**Study IDs by archive**
 
-Main study ID groups linked study records. Study aliases list other names for that study. Study source names the archive supplying the study record. Run archive lists repositories with a record for the run in this snapshot. A run can appear in several.
+Which identifiers refer to this study? The first ID is the main study record. Its first archive supplied the study metadata. Other IDs are aliases for the same study. We group archive names when they share an ID. Open the run for the original fields.
 
-**Submitting center · Study country code**
+**Run archive**
 
-The submitting center supplied the archive record. The study country code concerns the study contact or organization. Neither identifies where the biological work or sequencing took place. An estimated code carries I.
+Which repositories list this sequencing run in the catalog snapshot? A run can appear in several. The archive that supplied the study description can be different.
+
+**Submitting organization**
+
+Which organization submitted the sequencing record? A research group, repository or data center can submit it on behalf of the researchers. The sequencing facility may be elsewhere.
+
+**Study submission country code**
+
+Which country is associated with the study submission? The two-letter code can come from a study contact, a submitting organization or a SeqOut estimate marked I. Use Experiment location to find where the biological work took place.
 
 **First public · Last updated**
 
@@ -153,4 +178,4 @@ A direct match is sufficient for Yes with A. Ten runs have both a direct and an 
 
 ## Records and downloads
 
-The table CSV contains 46 fields. Duplicate detected is always Yes or No. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
+The table CSV contains 43 fields. Duplicate detected is always Yes or No. The detailed CSV lists the main study ID, study record source and study aliases separately. Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
