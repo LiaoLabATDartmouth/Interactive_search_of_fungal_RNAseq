@@ -1,4 +1,4 @@
-﻿Position,Menu group,CSV header,Browser label,Visible by default,Default runs filled,Default distinct values,All runs filled,All distinct values,All confirmed,All corrected,All unconfirmed with value,All unconfirmed blank,Displayed values changed since v64,Available in
+﻿Position,Menu group,CSV header,Browser label,Visible by default,Default runs filled,Default distinct values,All runs filled,All distinct values,All confirmed,All corrected,All unconfirmed with value,All unconfirmed blank,Displayed values changed since v68,Available in
 1,Run & sequencing,run_accession,Run accession,Yes,152536,152536,156912,156912,156912,0,0,0,0,Table and run card
 2,Run & sequencing,scientific_name,Scientific name,Yes,152536,3172,156912,3198,150883,4729,1300,0,0,Table and run card
 3,Run & sequencing,library_layout,Layout,Yes,152536,2,156912,2,154437,60,2415,0,0,Table and run card
@@ -7,34 +7,33 @@
 6,Run & sequencing,library_source,Library source,Yes,152536,7,156912,7,154480,792,1640,0,0,Table and run card
 7,Run & sequencing,instrument_platform,Platform,Yes,152536,11,156912,11,150617,5512,783,0,0,Table and run card
 8,Run & sequencing,instrument_model,Instrument model,Yes,152536,58,156912,58,149582,1163,6167,0,0,Table and run card
-9,Run & sequencing,read_count,Read count,Yes,148551,146141,150622,146367,133814,13864,2944,6290,96,Table and run card
+9,Run & sequencing,read_count,Read count,Yes,148551,146141,150622,146367,133814,13864,2944,6290,0,Table and run card
 10,Run & sequencing,base_count,Base count,Yes,149509,148091,151818,148502,136739,14702,377,5094,0,Table and run card
-11,Run & sequencing,study_accession,Study accession,No,152536,18327,156912,18574,156858,0,54,0,0,Table and run card
-12,Run & sequencing,sample_accession,Sample accession,No,152536,128094,156912,132020,156722,71,119,0,0,Table and run card
-13,Run & sequencing,experiment_accession,Experiment accession,No,152536,143753,156912,147982,156912,0,0,0,0,Table and run card
-14,Sample & experiment,library_name,Library name,No,112922,92661,114722,93901,109274,0,5448,42190,0,Table and run card
-15,Sample & experiment,experiment_title,Experiment title,No,152536,91318,156912,94822,145817,0,11095,0,0,Table and run card
-16,Sample & experiment,sample_title,Sample title,No,148483,91876,152799,94902,139781,2840,10178,4113,0,Table and run card
-17,Sample & experiment,sample_alias,Sample alias,No,152471,124005,156847,127535,141796,850,14201,65,0,Table and run card
-18,Sample & experiment,tax_id,TaxID,No,152536,3167,156912,3190,146617,9915,380,0,0,Table and run card
-19,Sample & experiment,first_public,First public,No,152536,2874,156912,2924,142755,11471,2686,0,0,Table and run card
-20,Sample & experiment,last_updated,Last updated,No,148640,2330,150933,2337,136515,10576,3842,5979,0,Table and run card
-21,Sample & experiment,center_name,Center name,No,109809,5407,111509,5473,103025,8192,292,45403,0,Table and run card
-22,Sample & experiment,country,Country,No,49124,1890,51937,1896,38540,8275,5122,104975,32241,Table and run card
-23,Sample & experiment,country_code,Study country code,No,141742,78,144236,78,56694,370,87172,12676,391,Table and run card
-24,Sample & experiment,host,Host,No,18255,820,18545,823,15246,3055,244,138367,6925,Run card only
-25,Sample & experiment,tissue_type,Tissue type,No,10703,481,11176,486,10314,824,38,145736,0,Run card only
-26,Sample & experiment,cell_type,Cell type,No,11709,324,12084,327,10524,1551,9,144828,0,Run card only
-27,Sample & experiment,disease,Disease,No,0,0,0,0,0,0,0,156912,0,Run card only
-28,Sample & experiment,dev_stage,Developmental stage,No,2150,333,2246,341,1964,198,84,154666,0,Run card only
-29,Sample & experiment,run_alias,Run alias,No,138691,136715,140940,138628,105174,35378,388,15972,0,Table and run card
-30,Sample & experiment,sample_description,Sample description,No,142995,72096,147075,73633,136216,3847,7012,9837,0,Table and run card
-31,Study & publication,canonical_accession,Canonical accession,No,151041,18204,153781,18367,153761,0,20,3131,0,Table and run card
-32,Study & publication,source,Study source,No,151041,5,153781,5,153711,0,70,3131,0,Table and run card
-33,Study & publication,title,Study title,No,152532,17864,156908,18092,148068,1247,7593,4,0,Table and run card
-34,Study & publication,pmid,PMID,No,89441,4330,91208,4376,82675,3463,5970,64804,0,Table and run card
-35,Study & publication,doi,DOI,No,89418,4329,91185,4375,82353,3780,5947,64832,0,Table and run card
-36,Study & publication,journal,Journal,No,89609,333,91381,335,80558,5576,6143,64635,0,Table and run card
-37,Study & publication,aliases,Study aliases,No,151041,17916,153781,18067,139584,0,14197,3131,0,Table and run card
-38,Study & publication,organism_counts,Organism counts,No,151041,5255,153781,5278,32671,0,121110,3131,0,Table and run card
-39,Study & publication,description,Study description,No,147449,11166,150123,11313,132761,0,17362,6789,0,Table and run card
+11,Run & sequencing,run_alias,Run alias,No,138691,136715,140940,138628,105174,35378,388,15972,0,Table and run card
+12,Run & sequencing,first_public,First public,No,152536,2874,156912,2924,142755,11471,2686,0,0,Table and run card
+13,Run & sequencing,last_updated,Last updated,No,148640,2330,150933,2337,136515,10576,3842,5979,0,Table and run card
+14,Accessions,study_accession,Study accession,No,152536,18327,156912,18574,156858,0,54,0,0,Table and run card
+15,Accessions,sample_accession,Sample accession,No,152536,128094,156912,132020,156722,71,119,0,0,Table and run card
+16,Accessions,experiment_accession,Experiment accession,No,152536,143753,156912,147982,156912,0,0,0,0,Table and run card
+17,Accessions,canonical_accession,Canonical accession,No,151041,18204,153781,18367,153761,0,20,3131,0,Table and run card
+18,Accessions,aliases,Study aliases,No,151041,17916,153781,18067,139584,0,14197,3131,0,Table and run card
+19,Titles & descriptions,title,Study title,No,152532,17864,156908,18092,148068,1247,7593,4,0,Table and run card
+20,Titles & descriptions,description,Study description,No,147449,11166,150123,11313,132761,0,17362,6789,0,Table and run card
+21,Titles & descriptions,sample_title,Sample title,No,148483,91876,152799,94902,139781,2840,10178,4113,0,Table and run card
+22,Titles & descriptions,sample_description,Sample description,No,142995,72096,147075,73633,136216,3847,7012,9837,0,Table and run card
+23,Titles & descriptions,experiment_title,Experiment title,No,152536,91318,156912,94822,145817,0,11095,0,0,Table and run card
+24,Sample & experiment,library_name,Library name,No,112922,92661,114722,93901,109274,0,5448,42190,0,Table and run card
+25,Sample & experiment,sample_alias,Sample alias,No,152471,124005,156847,127535,141796,850,14201,65,0,Table and run card
+26,Sample & experiment,tax_id,TaxID,No,152536,3167,156912,3190,146617,9915,380,0,0,Table and run card
+27,Sample & experiment,country,Location,No,115579,1906,119219,1912,38540,8596,72083,37693,67282,Table and run card
+28,Sample & experiment,host,Host,No,18255,820,18545,823,15246,3055,244,138367,0,Run card only
+29,Sample & experiment,tissue_type,Tissue type,No,10703,481,11176,486,10314,824,38,145736,0,Run card only
+30,Sample & experiment,cell_type,Cell type,No,11709,324,12084,327,10524,1551,9,144828,0,Run card only
+31,Sample & experiment,disease,Disease,No,0,0,0,0,0,0,0,156912,0,Run card only
+32,Sample & experiment,dev_stage,Developmental stage,No,2150,333,2246,341,1964,198,84,154666,0,Run card only
+33,Study & publication,source,Study source,No,151041,5,153781,5,153711,0,70,3131,0,Table and run card
+34,Study & publication,center_name,Center name,No,109809,5407,111509,5473,103025,8192,292,45403,0,Table and run card
+35,Study & publication,country_code,Study country code,No,141742,73,144236,73,56694,370,87172,12676,144236,Table and run card
+36,Study & publication,pmid,PMID,No,89441,4330,91208,4376,82675,3463,5970,64804,0,Table and run card
+37,Study & publication,doi,DOI,No,89418,4329,91185,4375,82353,3780,5947,64832,0,Table and run card
+38,Study & publication,journal,Journal,No,89609,333,91381,335,80558,5576,6143,64635,0,Table and run card

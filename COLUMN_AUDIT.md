@@ -1,10 +1,58 @@
 # Fungal RNA-seq column audit
 
-## December 27, 2026 · Version 68
+## December 27, 2026 · Version 69
+
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-69) · [Download the 38-field summary](./SeqOut_fields.csv)
+
+The menu offers 33 SeqOut and 16 Additional information columns. Five more SeqOut fields are in run cards. The 14 default columns are unchanged. Organism counts has been retired. The summary uses the browser’s new display order and compares displayed values to version 68.
+
+### Location review
+
+Choose **SeqOut → Location** and **Additional information → Location evidence**. Select **Add filters → Additional information → Location evidence** to choose which sources to include. Select both columns for CSV export if you need to separate reported countries from estimates.
+
+We want to know where researchers grew, treated or harvested the material for RNA. We keep a location already recorded for the sample. An archive entry can refer to the original collection, so it may not establish the later experiment site. For a blank entry we check the sample description, protocol, paper and supplementary files. In studies with several sites we look for the sample ID or experimental group.
+
+If the site remains unclear, we use the country of the researchers credited with the experimental work, followed by the corresponding author’s affiliation. We label these estimates **Inferred**. When several countries remain plausible at the same level, the location stays blank. The location in the paper’s byline may differ from the lab or field site.
+
+**Study country code** refers to a study contact, organization or SeqOut estimate. For [ERR12950665](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-69&run=ERR12950665), [ENA](https://www.ebi.ac.uk/ena/browser/view/ERR12950665) records Czechia (CZ). SeqOut estimates the United Kingdom (GB) for the study. The [paper](https://pubmed.ncbi.nlm.nih.gov/39791427/) describes a later culture without naming the site. We preserved the archive entry and explain the uncertainty on the run card. See the [UN country code list](https://unstats.un.org/unsd/methodology/m49/overview/) for two-letter codes.
+
+| Location review | Default view · 152,536 | All runs · 156,912 |
+|---|---:|---:|
+| Previously blank | 103,412 | 104,975 |
+| Estimated from an archive description or protocol | 112 | 112 |
+| Reported in a publication table | 12 | 12 |
+| Inferred from the paper’s experimental group | 181 | 197 |
+| Inferred from experimental contributors | 12,254 | 12,424 |
+| Inferred from the corresponding author or publication contact | 53,896 | 54,537 |
+| Total newly filled | 66,455 | 67,282 |
+| Still blank | 36,957 | 37,693 |
+| Locations shown | 115,579 | 119,219 |
+
+We retained 51,937 previously recorded locations, including 5,083 marked unverified. A location already supported by an earlier paper review remains available. We filled only blank or placeholder entries. We did not use a study code, a sequencing center or a strain’s original home to fill a missing experiment location.
+
+Of 104,975 previous blanks, 55,304 had no archive location and 49,630 had an unspecified location. The other 41 involved conflicting sample identifiers, pooled samples or a website in the location field. Of the 37,693 remaining blanks, 23,976 have no eligible publication for this review, 7,481 suggest multiple countries at the same evidence level, 6,195 lack a usable site or affiliation and 41 remain on hold for record issues. Retracted publications were excluded as evidence.
+
+### What the comparison means
+
+Before filling gaps, 44,654 runs had both fields populated. Where both allowed a comparison, 34,272 matched and 6,295 differed. Another 4,087 pairs lacked enough support for comparison. The comparison includes 133 location codes inferred from named Korean cities or regions. We left ambiguous locations without a code.
+
+After filling blanks, 94,079 comparable pairs agree and 10,970 differ. Another 51,863 rows have a blank, an uncertain entry or a location without a comparable country code. Agreement alone cannot verify where a sample was grown. Differences between a study contact and a sample are not automatically errors. The study field uses uppercase two-letter codes, including 65 conversions from three-letter codes. Original values remain in run details.
+
+### How to inspect a decision
+
+- [ERR1607753](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-69&run=ERR1607753) has an exact sample ID in [Supplementary Table S1](https://pubmed.ncbi.nlm.nih.gov/33750297/). The row identifies the country and the field sample.
+- [SRR12342701](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-69&run=SRR12342701) belongs to a [fruiting trial](https://pubmed.ncbi.nlm.nih.gov/33868600/). The authors describe 110 samples selected for RNA analysis from that trial.
+- [SRR14095774](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-69&run=SRR14095774) belongs to the human sample group in a [study with several experimental settings](https://pubmed.ncbi.nlm.nih.gov/34724829/). The hospital assignment uses the initials in the sample name. We did not extend it to the other groups.
+
+We screened linked records by computer, including 4,649 article files and 19,583 supplementary files, then checked selected methods and ambiguous cases in context. We also checked available abstracts, contributor statements, corresponding author tags and affiliation records. Where an article identifies a correspondence contact but does not map the contact to a name, we use a shared country only if all mapped author affiliations support it. A publisher contact in PubMed can serve as a likely corresponding author. These are estimates. Automated matching may miss a location or associate a contributor with the wrong stage. The counts describe the reviewed snapshot.
+
+We checked all 5,962,656 retained SeqOut cells against version 68. The 36 fields outside Location and Study country code had identical values and review statuses. All 86 fields in the detailed export retained the same values. The public browser includes source links and short reasons. The papers, supplementary files and full evidence records remain private.
+
+## Earlier comparison · Version 68
 
 [Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261227-68) · [Current SeqOut fields](SeqOut_fields.csv) · [Catalog guide](README.md)
 
-The table now offers **34 SeqOut columns and 15 Additional information columns**. All 14 default columns are unchanged. Open a run to see the identifiers, species and sequencing counts behind a table entry. General search still covers those values.
+Version 68 offered **34 SeqOut columns and 15 Additional information columns**. All 14 default columns are unchanged. Open a run to see the identifiers, species and sequencing counts behind a table entry. General search still covers those values.
 
 ### What changed
 
