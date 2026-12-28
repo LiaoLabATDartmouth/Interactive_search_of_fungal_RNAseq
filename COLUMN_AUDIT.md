@@ -1,8 +1,8 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-72) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-74) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
-Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 46 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
+Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 47 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
 ## Evidence and scope
 
@@ -10,7 +10,19 @@ The browser selects the most specific evidence that can be tied to the run and i
 
 Across 156,912 runs the species column has a value for 154,255 and the strain column has a value for 100,547. A strain may include the depositor’s isolate or genotype designation. We keep capitalization as reported and match names without regard to case. A missing strain does not establish the number of strains present.
 
-The browser shows at least two original source excerpts on each of 8,120 conflict cards, including linked-run disagreements. In 332 of these cards, some other references lack recoverable original wording. Those links are listed separately. The presence of a quotation does not settle the conflict.
+The run cards preserve source excerpts for 8,120 earlier disagreements, including differences between linked runs. Eight additional runs show conflicting statements about the sequencing provider. In 332 of the earlier cards, some other references lack recoverable original wording. Those links are listed separately. The presence of a quotation does not settle the conflict.
+
+## Location coverage
+
+Counts include all 156,912 runs, including duplicate copies and supplementary ENA records. Use the badges to separate an inferred site from a reported one.
+
+| Field | Reported without inference | Inferred | Unknown |
+|---|---:|---:|---:|
+| Isolate origin | 33 | 597 | 156,282 |
+| Experiment location | 559 | 75,461 | 80,892 |
+| Sequencing facility | 5,646 | 13,931 | 137,335 |
+
+Of the inferred experiment locations, 75,170 are country estimates based on author affiliations. They carry **P + I**. The paper credited experimental contributors in 14,360 cases. The remaining 60,810 estimates use correspondence information. For 7,900 runs, equally relevant affiliations spanned several countries and the location remains unknown. A facility assigned from the methods for a group of samples also carries **I**.
 
 ## Sample
 
@@ -26,6 +38,10 @@ We use the species rank in the NCBI lineage. When several fungi are reported, we
 
 We prefer the fungal strain or isolate label in the sample record. We can also use a strain explicitly named in the organism record. We mark I when extracting a strain from a title, description, genotype or combined label, or assigning a strain to a mixed record. We leave the field blank when a strain cannot be distinguished. A reference strain is not automatically the sample strain.
 
+**Isolate origin**
+
+Where the fungus was first isolated or collected. We look for a matching strain or sample in the archive, paper or supplement. A sample address alone is insufficient. We use I if the link to the isolate is inferred.
+
 **Sample composition · Composition evidence**
 
 Composition counts fungal species and strains in the RNA sample. A named strain supports a single strain unless the evidence describes pooling. Several strains in a study alone do not establish a mixture. Composition evidence shows which sources contributed. We retain disagreements in the card.
@@ -34,9 +50,9 @@ Composition counts fungal species and strains in the RNA sample. A named strain 
 
 We use the material at RNA extraction. Growth in the laboratory counts as culture, even for an isolate that originally came from a host. We distinguish host tissue from fungal cells recovered directly from a host. Spores or tissue alone do not establish a culture step.
 
-**Experiment location · Location evidence**
+**Experiment location**
 
-We look for the site where the sample was grown or treated and harvested for RNA. We prefer the archived location, then a site linked to that work in the methods. An archive location may describe collection. If the methods give no site, an experimenter’s or corresponding author’s affiliation is an estimate marked I. Location evidence gives the basis.
+Where researchers grew, treated or harvested the material for RNA. We prefer a specific site in the archive, then a site in the paper. If neither gives one, we can estimate the country from the affiliations of authors credited with the experiment, then from a corresponding author. Estimates carry P and I. Multiple plausible countries leave the site unknown.
 
 ## RNA & library
 
@@ -74,6 +90,10 @@ We use the archived experiment design and check the file and read summaries when
 
 We match the instrument to its platform and standardize spelling and model families. We use only the platform if the model cannot be determined. A paper that used several instruments must identify the relevant experiment to resolve a difference.
 
+**Sequencing facility**
+
+The facility or provider that sequenced the library. We use the experiment design, library protocol or matching RNA sequencing methods. A group assignment carries I. Multiple providers without a run match leave the facility unknown. A submitter or instrument name alone is insufficient.
+
 **Read count · Base count**
 
 We prefer a usable positive total from the matching run. Read counts may refer to individual reads or records containing a pair. We compare like units before reporting a conflict. Base count totals sequenced bases. The card retains separate SRA statistics.
@@ -102,7 +122,7 @@ Main study ID groups linked study records. Study aliases list other names for th
 
 **Submitting center · Study country code**
 
-We retain the center and country code associated with the study or submission. These can differ from where samples were grown. An estimated study code carries I.
+The submitting center supplied the archive record. The study country code concerns the study contact or organization. Neither identifies where the biological work or sequencing took place. An estimated code carries I.
 
 **First public · Last updated**
 
@@ -118,8 +138,8 @@ We match a study to publications by accession or explicit reference. Authors com
 
 **Duplicate status · Duplicate run IDs**
 
-We compare available archive file and sequencing records and link matching run IDs. Each duplicate group has a representative. Unique means no match was found in this catalog. An uncertain match stays unverified. Sharing a biological sample alone does not prove duplication.
+We compare archive links, matching file checksums and sizes, and NCBI sequence fingerprints with counts. We mark inferred read matches with I. No duplicate detected means we found no match in the available data. An inconclusive candidate is Unverified. Each group has one representative and at least one redundant copy.
 
 ## Records and downloads
 
-The table CSV follows the sections above. Its two scientific-name columns are `scientific_name_species` and `scientific_name_strain`. The detailed CSV preserves the historical evidence columns and their units. The [earlier version of the field audit](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/blob/ec8b11c06e566d1fd84ad0d4a1139b0df1178bdc/COLUMN_AUDIT.md) describes older exports.
+The table CSV follows the 47 fields in the browser and marks inferred locations in the values. The detailed CSV preserves the earlier 87 columns, including the run accession, and adds a value, badge list and source notes for each of the three location fields. Each badge list can contain P, A and I. Unknown values have an empty badge list. See the [previous field guide](https://github.com/LiaoLabATDartmouth/Interactive_search_of_fungal_RNAseq/blob/bebe657/COLUMN_AUDIT.md) for earlier exports.
