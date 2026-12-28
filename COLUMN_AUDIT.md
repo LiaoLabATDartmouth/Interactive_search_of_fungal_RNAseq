@@ -1,8 +1,8 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-79) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-80) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
-Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 43 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
+Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 40 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
 ## Evidence and scope
 
@@ -14,13 +14,15 @@ Updated December 28, 2026. The same rules are searchable in **Explanations**. Th
 
 The browser selects the most specific evidence that can be tied to the run and its experiment. A study label alone cannot resolve conflicting sample information. The card shows the original value when a display value differs. Missing values use a dash. A method or other assessment that cannot be determined is shown as unknown or unverified.
 
-Across 156,912 runs the species column has a value for 154,282 and the strain column has a value for 103,941. A strain may include the depositor’s isolate or genotype designation. We keep capitalization as reported and match names without regard to case. A missing strain does not establish the number of strains present.
+Across 156,912 runs the species column has a value for 154,282 and the strain column has a value for 106,567. A strain may include the depositor’s isolate or genotype designation. We keep capitalization as reported and match names without regard to case. A missing strain does not establish the number of strains present.
 
 The Species filter and Scientific name – Species agree across all 156,912 runs. This includes 2,630 runs with no species assignment. The archived lineage stays visible even when the submitted taxon covers only part of a mixture or uses a different name.
 
-NCBI provides a strain rank for 10,615 runs. In 8,959 runs the identifiers match, allowing for capitalization, spacing, taxonomic qualifiers or a synonym on the same NCBI node. Another 1,479 runs use different or more specific labels. We show both names and leave equivalence open. For 177 runs the sample has no usable strain label despite a strain rank in the submitted lineage. Another 93,503 runs have a sample ID without a formal strain rank. These counts describe runs, and more than one run can use the same strain.
+NCBI provides a strain rank for 10,615 runs. In 8,959 runs the identifiers match, allowing for capitalization, spacing, taxonomic qualifiers or a synonym on the same NCBI node. Another 1,479 runs use different or more specific labels. We show both names and leave equivalence open. For 177 runs the sample has no usable strain label despite a strain rank in the submitted lineage. Another 96,129 runs have a sample ID without a formal strain rank. These counts describe runs, and more than one run can use the same strain.
 
 The run cards preserve source excerpts for 8,120 earlier disagreements, including differences between linked runs. Eight additional runs show conflicting statements about the sequencing provider. In 332 of the earlier cards, some other references lack recoverable original wording. Those links are listed separately. The presence of a quotation does not settle the conflict.
+
+The paper and supplement search added 2,626 strain values. For 991 runs, a sample identifier or strain label matched a published record directly. For another 1,635 runs, we inferred the ID from the experimental group, a matched code or a reference added to that sample. These assignments carry **I**. The remaining 50,345 runs have no strain assignment.
 
 ## Location coverage
 
@@ -29,7 +31,7 @@ Counts include all 156,912 runs, including duplicate copies and supplementary EN
 | Field | Reported without inference | Inferred | Unknown |
 |---|---:|---:|---:|
 | Experiment location | 559 | 81,525 | 74,828 |
-| Sequencing facility | 5,646 | 19,124 | 132,142 |
+| Sequencing facility | 5,646 | 21,674 | 129,592 |
 
 We estimated the experiment country from author affiliations for 81,234 runs. We used the affiliations of researchers credited with experimental work for 14,360 runs, correspondence information for 61,764 runs and a country shared by all listed authors for 5,110 runs. These estimates carry **P + I**. In 6,946 runs, the relevant affiliations still pointed to multiple countries. A sequencing facility attributed to a run through a group of matching libraries also carries **I**.
 
@@ -39,14 +41,14 @@ All counts below include the 156,912 runs in this snapshot, including hidden cop
 
 - For 434 runs, Library source says Transcriptome and Cellular resolution identifies single-cell RNA sequencing. Another 251 runs measured individual host cells.
 - Among 76,384 runs labeled cDNA in Library selection, 4,961 used random primers and 4,238 used oligo(dT). The primer remains unknown for 66,551.
-- Both experiment country and submission country were available for 77,408 runs. The codes differed for 4,241. Some of these locations are estimates. A difference alone does not establish a metadata error.
+- The run card links to the repositories listing that individual accession. A submission ID can identify a transaction, and GEO or EBI can identify a repository. We do not use these values to assign the sequencing provider.
 - The 153,781 runs with a main study ID also have a study record source and an alias field. For 66,696 runs, two or more names in the alias field refer to the same ID. We display each identifier once, retaining its archive names. The remaining 3,131 runs have no linked main study record in these fields.
 
 ## Taxonomy
 
 **Run accession**
 
-Each row represents a sequencing run. We use its public accession to match the same run across archives. A sample can have several runs.
+Each row represents a sequencing run. We use its public accession to match the same run across archives. A sample can have several runs. The archives that list a run can differ from those that list its study. Look under Run accession in the card for the run links.
 
 **Scientific name – Species**
 
@@ -54,7 +56,7 @@ The Species filter uses exactly the names in this column. We use NCBI names wher
 
 **Scientific name – Strain**
 
-We keep strain and isolate IDs reported for this sample, including clinical isolates and IDs assigned by researchers. Each name is checked against the NCBI strain rank when available. We preserve different names and explain them in the card. A strain explicitly named in a sample title carries A. I marks an interpretation, such as extracting an ID from an ambiguous label. A missing rank does not disqualify an ID.
+We use strain IDs recorded for the sample, including names assigned by the authors. For missing IDs, we compare the sample and experiment to the paper and its tables. A cross ID identifies a hybrid. I marks a match inferred from an experimental group or a sample code. A reference genome or a parent strain alone cannot identify the strain in a run. We check any NCBI strain rank separately.
 
 **NCBI taxon ID · NCBI lineage**
 
@@ -64,7 +66,7 @@ These fields preserve the taxon and lineage in the archive. A submitted taxon ca
 
 **Sample composition**
 
-How many fungal species and strains contributed RNA? A strain ID supports one strain unless there is evidence of pooling. P and A show whether a paper, an archive record or both support the assessment. Open the run for the evidence.
+How many fungal species and strains contributed RNA? A strain ID supports one strain unless there is evidence of pooling. P and A show whether a paper, an archive record or both support the assessment. Open the run for the evidence. Unknown means the sources do not establish how many fungal species contributed RNA.
 
 **Fungal sample source**
 
@@ -140,19 +142,7 @@ These IDs link the run to its study, sample and sequencing experiment. We use th
 
 **Study IDs by archive**
 
-Which identifiers refer to this study? The first ID is the main study record. Its first archive supplied the study metadata. Other IDs are aliases for the same study. We group archive names when they share an ID. Open the run for the original fields.
-
-**Run archive**
-
-Which repositories list this sequencing run in the catalog snapshot? A run can appear in several. The archive that supplied the study description can be different.
-
-**Submitting organization**
-
-Which organization submitted the sequencing record? A research group, repository or data center can submit it on behalf of the researchers. The sequencing facility may be elsewhere.
-
-**Study submission country code**
-
-Which country is associated with the study submission? The two-letter code can come from a study contact, a submitting organization or a SeqOut estimate marked I. Use Experiment location to find where the biological work took place.
+Which identifiers refer to this study? The first ID is the main study record. Its first archive supplied the study metadata. Other IDs are aliases for the same study. We group archive names when they share an ID. Open the run for the original fields. The run accession card links to the archives that list the individual run.
 
 **First public · Last updated**
 
@@ -184,4 +174,4 @@ A direct match is sufficient for Yes with A. Ten runs have both a direct and an 
 
 ## Records and downloads
 
-The table CSV contains 43 fields. Duplicate detected is always Yes or No. The detailed CSV lists the main study ID, study record source and study aliases separately. Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
+The table CSV contains 40 fields. Duplicate detected is always Yes or No. The detailed CSV keeps the archived Sample strain separately from Scientific name – Strain. It includes strain badges and additional notes and links for the new paper matches. The detailed CSV lists the main study ID, study record source and study aliases separately. Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
