@@ -1,6 +1,6 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-84) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-85) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
 Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 38 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
@@ -56,7 +56,9 @@ The Species filter uses exactly the names in this column. We use NCBI names wher
 
 **Scientific name – Strain**
 
-We use strain IDs recorded for the sample, including names assigned by the authors. For missing IDs, we compare the sample and experiment to the paper and its tables. A cross ID identifies a hybrid. I marks a match inferred from an experimental group or a sample code. A reference genome or a parent strain alone cannot identify the strain in a run. We check any NCBI strain rank separately.
+We use strain IDs recorded for the sample, including names assigned by the authors. For missing IDs, we compare the sample and experiment to the paper and its tables. A cross ID identifies a hybrid. I marks a match inferred from an experimental group or a sample code. A reference genome or a parent strain alone cannot identify the strain in a run. We check any NCBI strain rank separately. The strain filter groups matching spellings within each species, ignoring capitalization. In mixed samples, the species list describes the whole run.
+
+Across all runs, 266 strain labels occur under two or more distinct species names. The default view contains 259 of those labels under multiple species. This comparison uses runs with a named strain and one identified species. The counts describe shared labels. They do not establish that two isolates are biologically identical.
 
 **NCBI taxon ID · NCBI lineage**
 
@@ -94,13 +96,15 @@ We use an explicit description of whether the library preserves strand direction
 
 We look for an explicit RNA selection or removal step. Starting from total RNA does not establish that it was sequenced without enrichment. If the method is ambiguous or incompatible across sources, we leave it unknown.
 
-**Library selection**
-
-Which preparation step did the archive report? Library selection may describe RNA capture, cDNA synthesis or amplification. The label cDNA alone gives no primer information. An oligo(dT) capture step can be followed by random priming.
-
 **cDNA priming**
 
-Which primer started the conversion of RNA to cDNA? We use the documented primer or a supported protocol inference marked I. Selecting RNA with oligo(dT) alone does not establish which primer was used.
+Which primer started the first DNA copy of the RNA? We use a reported primer or a supported protocol inference marked I. Using oligo(dT) to capture RNA or random primers for PCR does not establish how the first DNA copy was made.
+
+**Library amplification**
+
+How was the DNA amplified? We show a method only when the archive names one in Library selection. A cDNA label alone does not specify amplification. Unknown means no method was identified in that field. You can see the original label in the run card.
+
+The archive identifies an amplification method for 29,694 of 156,121 runs. It reports RT-PCR for 17,727, PCR for 9,071, random-primer PCR for 2,556, RACE for 339 and multiple displacement amplification for one. The remaining 126,427 runs are marked Unknown. This count reflects the archive field alone.
 
 **Library protocol**
 
@@ -111,6 +115,13 @@ The library protocol describes how researchers prepared this library. It can exp
 **Read layout**
 
 We use the archived experiment design and check the file and read summaries when available. A zero for complete pairs in one archive does not by itself establish single-end sequencing.
+
+| View | Paired-end | Single-end | Unknown |
+|---|---:|---:|---:|
+| Default | 101,873 | 49,887 | 0 |
+| All runs | 105,612 | 50,509 | 0 |
+
+These counts describe the reported layout. A paired-end label alone cannot verify that both reads are available for every pair.
 
 **Platform · Instrument model**
 
