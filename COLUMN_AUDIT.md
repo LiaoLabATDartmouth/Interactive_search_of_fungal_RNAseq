@@ -1,8 +1,8 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-85) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-86) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
-Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 38 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
+Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 40 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
 ## Evidence and scope
 
@@ -44,11 +44,25 @@ The study accession links to a BioProject for 156,029 runs. The remaining 92 use
 
 - Six runs from experiment SRX2134159 have conflicting project assignments. We retained the existing [ENA project](https://www.ebi.ac.uk/ena/browser/view/PRJNA341812) and flagged the [different SRA assignment](https://www.ncbi.nlm.nih.gov/sra/SRR4158212) in each card. The correct assignment remains uncertain.
 
-## Taxonomy
+## Accessions & study
 
 **Run accession**
 
 Each row represents a sequencing run. We use its public accession to match the same run across archives. A sample can have several runs. The archives that list a run can differ from those that list its study. Look under Run accession in the card for the run links.
+
+**Study accession**
+
+We show the BioProject ID (PRJ…) linked to this run. If we cannot verify a BioProject, we show the archive study ID. Open the run card for the other identifiers and their sources. Search by either ID. The study count uses the distinct accessions shown in this column.
+
+**Sample accession · Experiment accession**
+
+The sample accession identifies the material submitted to the archive. The experiment accession identifies the sequencing experiment. If a supplementary table disagrees with the archive, we keep the archive link and show both sources.
+
+**First public · Last updated**
+
+These dates come from the archive. First public is the release date of the run. Last updated is the most recent recorded change to its metadata in the snapshot.
+
+## Taxonomy
 
 **Scientific name – Species**
 
@@ -59,6 +73,19 @@ The Species filter uses exactly the names in this column. We use NCBI names wher
 We use strain IDs recorded for the sample, including names assigned by the authors. For missing IDs, we compare the sample and experiment to the paper and its tables. A cross ID identifies a hybrid. I marks a match inferred from an experimental group or a sample code. A reference genome or a parent strain alone cannot identify the strain in a run. We check any NCBI strain rank separately. The strain filter groups matching spellings within each species, ignoring capitalization. In mixed samples, the species list describes the whole run.
 
 Across all runs, 266 strain labels occur under two or more distinct species names. The default view contains 259 of those labels under multiple species. This comparison uses runs with a named strain and one identified species. The counts describe shared labels. They do not establish that two isolates are biologically identical.
+
+**Mutation type**
+
+What genetic change was reported for this strain? We check the sample and experiment labels, then linked paper tables and strain descriptions. WT means wild type. WT with only I is an assumption when we find no mutation information. It does not verify the genotype. We keep a possible mutation, an unresolved conflict or a mixture of strains as Unknown.
+
+The catalog checks archive fields, strain labels and indexed material from primary papers, including supplements. These checks are automated. A strain name alone cannot establish every genetic change. The label describes a change that the records support. A paper may list background markers separately from an experimental change. A paper or archive badge next to I identifies the source for the inference.
+
+| Mutation evidence across all runs | Runs |
+|---|---:|
+| WT supported by a record or a paper, including interpretation of strain labels | 24,496 |
+| WT assumed because the checked sources give no mutation information | 86,767 |
+| A reported change, unspecified mutant or background markers | 27,263 |
+| Unknown, including mixed and ambiguous cases | 17,595 |
 
 **NCBI taxon ID · NCBI lineage**
 
@@ -73,6 +100,12 @@ How many fungal species and strains contributed RNA? A strain ID supports one st
 **Fungal sample source**
 
 What material was used for RNA extraction? Host sample containing fungi means the researchers extracted RNA from host material that included fungi. Fungi recovered from host material means they separated the fungi before extraction. We use Culture if the researchers grew them again before harvest.
+
+**Culture medium**
+
+Which medium did researchers use for the sample culture? We use the sample’s growth record or a matching RNA method. I marks an inference from a label or a shared method. Where several media appear, we look for the one linked to the RNA sample. The card explains any uncertainty about the growth stage. Unknown also covers samples with no documented culture step.
+
+We assigned a medium to 33,807 of the 99,849 runs labeled Culture. Another 617 runs have a medium in a sample record, but the final RNA source is uncertain or is listed as spores or fungal tissue. We kept those distinctions in the sample cards. We did not use media from a host or an unrelated maintenance step. This field reports names and broad medium categories, without preparation details.
 
 **Experiment location**
 
@@ -141,20 +174,6 @@ We prefer a usable positive total from the matching run. Read counts may refer t
 
 We match each title and description to the corresponding study, sample or experiment accession. An empty field can be filled from that same archive record. We keep study-wide details separate from individual sample measurements.
 
-## Accessions & study
-
-**Study accession**
-
-We show the BioProject ID (PRJ…) linked to this run. If we cannot verify a BioProject, we show the archive study ID. Open the run card for the other identifiers and their sources. Search by either ID. The study count uses the distinct accessions shown in this column.
-
-**Sample accession · Experiment accession**
-
-The sample accession identifies the material submitted to the archive. The experiment accession identifies the sequencing experiment. If a supplementary table disagrees with the archive, we keep the archive link and show both sources.
-
-**First public · Last updated**
-
-These dates come from the archive. First public is the release date of the run. Last updated is the most recent recorded change to its metadata in the snapshot.
-
 ## Publications
 
 **Linked papers · Authors · Journal · PubMed ID · DOI**
@@ -181,4 +200,4 @@ A direct match is sufficient for Yes with A. Some groups have both direct and in
 
 ## Records and downloads
 
-The table CSV contains 38 fields. Duplicate detected is always Yes or No. The detailed CSV keeps the archived Sample strain separately from Scientific name – Strain. It includes strain badges and additional notes and links for the new paper matches. The detailed CSV preserves the original study grouping, record source and aliases. See the [NCBI definitions of BioProject and SRA study accessions](https://www.ncbi.nlm.nih.gov/sra/docs/sra-cloud-based-metadata-table/). Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
+The table CSV contains 40 fields. For Mutation type and Culture medium, the detailed CSV includes the value, badges, a note and linked sources. Filter Mutation type badges to exclude I alone when you want to omit WT assumptions. Duplicate detected is always Yes or No. The detailed CSV keeps the archived Sample strain separately from Scientific name – Strain. It includes strain badges and additional notes and links for the new paper matches. The detailed CSV preserves the original study grouping, record source and aliases. See the [NCBI definitions of BioProject and SRA study accessions](https://www.ncbi.nlm.nih.gov/sra/docs/sra-cloud-based-metadata-table/). Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
