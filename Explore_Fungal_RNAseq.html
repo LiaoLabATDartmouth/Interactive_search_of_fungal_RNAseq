@@ -729,7 +729,12 @@ td.status.Unverified span{color:#624619;background:#fff0d6}
 </style>
 <style>
 .conflict86{background:#fff7e6;border-left:3px solid #ae6411;color:#693a08;margin:.55rem 0 .2rem;padding:.65rem .85rem;border-radius:4px}
-.references86,.conflict86{overflow-wrap:anywhere}
+#details #fields dd .references86,#details #fields dd .conflict86{display:block;overflow-wrap:anywhere;min-width:0}
+#details #fields dd .references86{padding:0;border:0;background:transparent}
+#details #fields dd .conflict86{padding:10px 12px;background:#fff7e6;border:1px solid #efd6ab;border-left:3px solid #ae6411}
+#details #fields dd .conflict86 .reason{display:block;line-height:1.5;margin:6px 0 0}
+#details #fields dd .conflict86 .reason + .reason{border-top:1px solid #ecdec0;padding-top:6px}
+#details #fields dd .conflict86 a{display:block;width:fit-content;max-width:100%;margin-top:2px}
 .conflict86 strong{font-size:.92em}
 #fields .conflict86 .reason{color:#563713}
 </style></head>
