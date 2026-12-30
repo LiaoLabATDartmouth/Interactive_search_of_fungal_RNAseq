@@ -1,8 +1,8 @@
 # Fungal RNA-seq field guide
 
-[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261228-86b) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
+[Open the browser](https://liaolabatdartmouth.github.io/Interactive_search_of_fungal_RNAseq/Explore_Fungal_RNAseq.html?v=20261229-87) · [Download the field dictionary and badge counts](SeqOut_fields.csv)
 
-Updated December 28, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 40 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
+Updated December 29, 2026. The same rules are searchable in **Explanations**. The dictionary lists all 41 columns in display order with their CSV headings. The P, A and I counts overlap. A value may draw on both a paper and an archive and also require inference.
 
 ## Evidence and scope
 
@@ -156,6 +156,17 @@ We use the archived experiment design and check the file and read summaries when
 
 These counts describe the reported layout. A paired-end label alone cannot verify that both reads are available for every pair.
 
+**Read type**
+
+Read type describes the sequencing technology. We infer it from the platform and instrument recorded for this run. A study can use both technologies. We check the experiment linked to the run and leave the type unknown if the deposited data cannot be classified. Read layout tells you whether the library was sequenced from one end or both.
+
+| View | Short-read | Long-read | Unknown |
+|---|---:|---:|---:|
+| Default | 151,759 | 0 | 1 |
+| All runs | 156,120 | 0 | 1 |
+
+**A + I** indicates an inference from archive evidence. The [SRR23032351 record](https://www.ncbi.nlm.nih.gov/sra/SRR23032351) lists a short-read instrument, but the file name and length summary leave the deposited read type uncertain. The run card and detailed CSV explain the decision. We preserve the original instrument, layout and counts.
+
 **Platform · Instrument model**
 
 We match the instrument to its platform and standardize spelling and model families. We use only the platform if the model cannot be determined. A paper that used several instruments must identify the relevant experiment to resolve a difference.
@@ -200,4 +211,4 @@ A direct match is sufficient for Yes with A. Some groups have both direct and in
 
 ## Records and downloads
 
-The table CSV contains 40 fields. For Mutation type and Culture medium, the detailed CSV includes the value, badges, a note and linked sources. Filter Mutation type badges to exclude I alone when you want to omit WT assumptions. Duplicate detected is always Yes or No. The detailed CSV keeps the archived Sample strain separately from Scientific name – Strain. It includes strain badges and additional notes and links for the new paper matches. The detailed CSV preserves the original study grouping, record source and aliases. See the [NCBI definitions of BioProject and SRA study accessions](https://www.ncbi.nlm.nih.gov/sra/docs/sra-cloud-based-metadata-table/). Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
+The table CSV contains 41 fields. For Mutation type, Culture medium and Read type, the detailed CSV includes the value, badges, a note and linked sources. Filter Mutation type badges to exclude I alone when you want to omit WT assumptions. Duplicate detected is always Yes or No. The detailed CSV keeps the archived Sample strain separately from Scientific name – Strain. It includes strain badges and additional notes and links for the new paper matches. The detailed CSV preserves the original study grouping, record source and aliases. See the [NCBI definitions of BioProject and SRA study accessions](https://www.ncbi.nlm.nih.gov/sra/docs/sra-cloud-based-metadata-table/). Composition notes preserve the reasoning behind the badges. The detailed CSV retains the group representative, match evidence, notes, possible matches, and sources for both location fields. Four additional columns give the duplicate detection badges, the reason, inferred links and archive sources. The earlier labels remain in the [historical duplicate audit](Duplicate_audit.zip).
